@@ -1,0 +1,56 @@
+---
+title: "{{ video.title | replace('"', '\\"') }}"
+channel: "{{ video.channel_name or 'Unknown' }}"
+video_id: "{{ video.video_id }}"
+url: "{{ video.youtube_url }}"
+duration: "{{ video.duration_formatted }}"
+published: "{{ video.published_at.strftime('%Y-%m-%d') if video.published_at else 'Unknown' }}"
+liked_at: "{{ video.liked_at.strftime('%Y-%m-%d') if video.liked_at else 'Unknown' }}"
+category: "{{ analysis.primary_category or 'uncategorized' }}"
+subcategory: "{{ analysis.subcategory or '' }}"
+tags: {{ tags | tojson }}
+transcript_source: "{{ video.transcript_source or 'unknown' }}"
+processed_at: "{{ video.updated_at.strftime('%Y-%m-%dT%H:%M:%S') if video.updated_at else 'Unknown' }}"
+---
+
+# {{ video.title }}
+
+**Channel**: {{ video.channel_name or 'Unknown' }}
+**Duration**: {{ video.duration_formatted }}
+**Published**: {{ video.published_at.strftime('%Y-%m-%d') if video.published_at else 'Unknown' }}
+
+[Watch on YouTube]({{ video.youtube_url }})
+
+{% if analysis %}
+## Summary
+
+{{ analysis.summary or 'No summary available.' }}
+
+{% if takeaways %}
+## Key Takeaways
+
+{% for takeaway in takeaways %}
+- {{ takeaway }}
+{% endfor %}
+{% endif %}
+
+{% if topics %}
+## Topics
+
+{% for topic in topics %}
+- {{ topic }}
+{% endfor %}
+{% endif %}
+
+{% if tags %}
+## Tags
+
+{% for tag in tags %}
+`{{ tag }}`{% if not loop.last %} {% endif %}
+{% endfor %}
+{% endif %}
+{% endif %}
+
+## Full Transcript
+
+{{ transcript.content if transcript else 'No transcript available.' }}

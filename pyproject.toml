@@ -1,0 +1,69 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "youtube-shorts-transtractor"
+version = "0.1.0"
+description = "Transcribe and analyze YouTube liked videos"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "Bent André Solheim", email = "bent.andre.solheim@kodehuset.no" }
+]
+
+dependencies = [
+    # CLI
+    "typer[all]>=0.9.0",
+    "rich>=13.0.0",
+
+    # YouTube API
+    "google-api-python-client>=2.100.0",
+    "google-auth-oauthlib>=1.1.0",
+
+    # Transcript fetching
+    "youtube-transcript-api>=0.6.0",
+    "yt-dlp>=2024.1.0",
+
+    # Whisper (local transcription)
+    "faster-whisper>=0.10.0",
+
+    # LLM Analysis
+    "anthropic>=0.18.0",
+
+    # Database
+    "sqlalchemy>=2.0.0",
+
+    # Utilities
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "jinja2>=3.1.0",
+    "python-dotenv>=1.0.0",
+    "tenacity>=8.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "black",
+    "ruff",
+]
+
+[project.scripts]
+ytts = "ytts.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ytts"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
