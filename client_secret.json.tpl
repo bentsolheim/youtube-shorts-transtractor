@@ -1,0 +1,1 @@
+{{ op://Private/YouTube Transcriptor (ytts)/client_secret.json }}
