@@ -81,6 +81,110 @@ def sync(
         session.close()
 
 
+@app.command("import-csv")
+def import_csv(
+    path: Path = typer.Argument(
+        ...,
+        help="Path to yt-playlist-export CSV file",
+        exists=True,
+    ),
+    dry_run: bool = typer.Option(
+        False,
+        "--dry-run",
+        "-n",
+        help="Parse and show stats without importing",
+    ),
+    limit: Optional[int] = typer.Option(
+        None,
+        "--limit",
+        "-l",
+        help="Maximum number of videos to import",
+    ),
+):
+    """Import liked videos from yt-playlist-export CSV.
+
+    First export your liked videos using yt-playlist-export:
+        pip install yt-playlist-export
+        yt-playlist-export --browser chrome -f csv -o liked.csv "https://www.youtube.com/playlist?list=LL"
+
+    Then import:
+        ytts import-csv liked.csv
+    """
+    from rich.progress import BarColumn, TaskProgressColumn, TimeElapsedColumn
+
+    from ytts.takeout.importer import TakeoutImporter
+    from ytts.takeout.parser import TakeoutParseError, TakeoutParser
+
+    console.print("[bold]Parsing CSV file...[/bold]")
+
+    parser = TakeoutParser()
+
+    try:
+        videos = parser.parse_file(path)
+    except TakeoutParseError as e:
+        console.print(f"[red]Parse error: {e}[/red]")
+        raise typer.Exit(1)
+
+    if not videos:
+        console.print("[yellow]No videos found in file.[/yellow]")
+        raise typer.Exit(0)
+
+    console.print(f"Total videos found: [green]{len(videos)}[/green]")
+
+    if limit and limit < len(videos):
+        videos = videos[:limit]
+        console.print(f"Limited to: [yellow]{limit} videos[/yellow]")
+
+    session = get_db_session()
+
+    try:
+        importer = TakeoutImporter(session)
+        preview = importer.get_import_preview(videos)
+
+        console.print("\n[bold]Database Comparison:[/bold]")
+        console.print(f"  Already in database: {preview['already_in_database']}")
+        console.print(f"  New videos: [green]{preview['new_videos']}[/green]")
+
+        if dry_run:
+            console.print("\n[yellow]Dry run complete. Run without --dry-run to import.[/yellow]")
+            return
+
+        if preview['new_videos'] == 0:
+            console.print("\n[yellow]No new videos to import.[/yellow]")
+            return
+
+        console.print("\n[bold]Importing videos...[/bold]")
+
+        with Progress(
+            SpinnerColumn(),
+            TextColumn("[progress.description]{task.description}"),
+            BarColumn(),
+            TaskProgressColumn(),
+            TimeElapsedColumn(),
+            console=console,
+        ) as progress:
+            task = progress.add_task("Importing...", total=len(videos))
+
+            def update_progress(current, total):
+                progress.update(task, completed=current)
+
+            stats = importer.import_videos(videos, progress_callback=update_progress)
+            progress.update(task, completed=len(videos))
+
+        console.print(f"\n[green]Import complete![/green]")
+        console.print(f"  New videos: {stats.new_videos}")
+        console.print(f"  Skipped (duplicates): {stats.skipped_duplicates}")
+
+        if stats.errors:
+            console.print(f"  [yellow]Errors: {len(stats.errors)}[/yellow]")
+
+    except Exception as e:
+        console.print(f"[red]Import error: {e}[/red]")
+        raise typer.Exit(1)
+    finally:
+        session.close()
+
+
 @app.command()
 def process(
     limit: Optional[int] = typer.Option(
