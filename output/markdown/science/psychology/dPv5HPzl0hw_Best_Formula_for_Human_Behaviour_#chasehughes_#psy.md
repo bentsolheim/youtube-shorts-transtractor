@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["human behavior", "psychology", "childhood development", "adult behavior", "social development", "reward systems", "safety needs", "coping mechanisms", "subconscious", "formative years"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:41:34"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Best Formula for Human Behaviour #chasehughes #psychology#childhood

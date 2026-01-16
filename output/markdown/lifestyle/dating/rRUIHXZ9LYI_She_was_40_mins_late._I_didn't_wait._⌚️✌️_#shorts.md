@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating"
 tags: ["dating", "relationships", "punctuality", "respect", "communication", "first date", "lateness", "boundaries", "self-worth", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:44:05"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # She was 40 mins late. I didn't wait. ⌚️✌️ #shorts

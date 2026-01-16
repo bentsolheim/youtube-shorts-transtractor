@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "movie clips"
 tags: ["movie clips", "short film", "relationship dynamics", "health condition", "emotional intimacy", "interpersonal communication", "video analysis"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:40:15"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # I need you more than you need me.#video #movieclips #shorts #movie

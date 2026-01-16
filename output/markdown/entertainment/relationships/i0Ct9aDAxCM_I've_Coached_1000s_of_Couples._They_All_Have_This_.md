@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "relationships"
 tags: ["relationship advice", "couples counseling", "communication skills", "conflict management", "emotional intelligence", "marriage therapy", "This Is 40", "Joe Hudson", "Art of Accomplishment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:42:43"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # I've Coached 1000s of Couples. They All Have This Fight

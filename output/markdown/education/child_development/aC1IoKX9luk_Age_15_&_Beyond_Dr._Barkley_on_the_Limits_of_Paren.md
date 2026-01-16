@@ -10,7 +10,7 @@ category: "education"
 subcategory: "child development"
 tags: ["child development", "parenting", "psychology", "genetics", "environment", "nature vs nurture", "adolescence", "behavioral science", "family dynamics", "education"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:41:15"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Age 15 & Beyond: Dr. Barkley on the Limits of Parental Influence

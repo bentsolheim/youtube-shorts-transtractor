@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology"
 tags: ["psychology", "self-perception", "social psychology", "confirmation bias", "self-worth", "self-image", "mindset", "beliefs", "social interactions", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:41:26"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # If you believe you're not worthy, this happens... #drshadezahrai #jayshetty

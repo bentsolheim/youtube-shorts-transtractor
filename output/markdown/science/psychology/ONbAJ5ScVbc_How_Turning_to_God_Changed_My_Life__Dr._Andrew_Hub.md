@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["religion", "spirituality", "personal development", "mental health", "psychology", "self-improvement", "life-changing experiences", "belief in God", "faith", "letting go of control"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:39:53"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # How Turning to God Changed My Life | Dr. Andrew Huberman & Chris Williamson

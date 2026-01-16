@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "divorce", "relationships", "statistics", "family", "lifestyle", "societal norms", "personal finance", "commitment", "questioning traditions"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:44:57"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # 56% of Marriages End Like This #marriage #facts #divorce

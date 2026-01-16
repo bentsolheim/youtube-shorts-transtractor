@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "emotional investment", "heartbreak", "relationship advice", "love", "personal growth", "self-improvement", "interpersonal skills", "dating", "commitment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:39:29"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # 🤍 Choose Where Love Chooses You 🤍

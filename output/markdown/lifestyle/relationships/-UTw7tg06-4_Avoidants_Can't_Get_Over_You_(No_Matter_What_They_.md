@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["attachment styles", "avoidant attachment", "breakups", "relationships", "emotional processing", "psychology", "neuroscience", "dating advice", "self-improvement", "interpersonal dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:44:35"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Avoidants Can't Get Over You (No Matter What They Say)

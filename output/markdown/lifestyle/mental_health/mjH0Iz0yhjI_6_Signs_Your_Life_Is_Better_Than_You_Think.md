@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["life satisfaction", "mental health", "positivity", "gratitude", "self-awareness", "well-being", "perspective", "self-reflection", "quality of life", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:42:04"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # 6 Signs Your Life Is Better Than You Think

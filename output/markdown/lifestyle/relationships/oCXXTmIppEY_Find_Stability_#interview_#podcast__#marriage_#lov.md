@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "partner selection", "emotional stability", "personality traits", "safe harbor", "psychological well-being", "lifestyle", "marriage", "love", "new year\u0027s resolution"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:40:11"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Find Stability #interview #podcast  #marriage #love #newyear #resolution

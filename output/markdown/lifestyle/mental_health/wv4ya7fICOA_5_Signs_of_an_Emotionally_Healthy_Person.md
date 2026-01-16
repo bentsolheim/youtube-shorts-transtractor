@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["emotional health", "mental wellness", "self-improvement", "personal development", "relationships", "boundaries", "accountability", "empathy", "resilience", "therapist advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:44:15"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # 5 Signs of an Emotionally Healthy Person

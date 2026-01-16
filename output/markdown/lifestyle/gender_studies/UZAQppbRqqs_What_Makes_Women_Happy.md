@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "gender studies"
 tags: ["gender studies", "feminism", "women\u0027s issues", "motherhood", "work-life balance", "traditional values", "feminist ideals", "female identity", "gender roles", "happiness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:41:05"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # What Makes Women Happy?

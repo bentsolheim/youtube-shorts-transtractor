@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "love", "communication", "appreciation", "gratitude", "expectations", "personal growth", "lifestyle", "advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:44:24"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # “No one gonna give you more because you made them feel bad”🤔😔😳 credit @melrobbins & @jayshetty

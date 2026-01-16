@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["avoidant personality", "attachment styles", "relationships", "dating", "partner selection", "anxious-avoidant dynamic", "relationship psychology", "interpersonal behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:06"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Avoidants Only Ever Choose Three Type Of Partners

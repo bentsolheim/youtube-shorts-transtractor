@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["intimacy", "relationships", "mental load", "libido", "relationship advice", "personal desires", "relationship management", "sex and intimacy", "emotional well-being", "self-reflection"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:20"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # The mental load of intimacy #libido #relationshipadvice

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["gender differences", "communication styles", "relationships", "appreciation", "reciprocity", "mutual understanding", "relationship dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:40:07"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Why Men Don’t Listen Back (Unless You Ask) | The Queen’s Code #shorts

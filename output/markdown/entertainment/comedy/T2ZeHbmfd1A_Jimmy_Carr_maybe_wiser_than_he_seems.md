@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["Jimmy Carr", "comedy", "grief", "death", "coping", "humor", "life lessons", "emotional processing", "stand-up", "entertainment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:39:38"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Jimmy Carr maybe wiser than he seems.

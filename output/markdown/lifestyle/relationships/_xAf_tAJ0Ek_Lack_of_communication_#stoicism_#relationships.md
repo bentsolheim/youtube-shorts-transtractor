@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "communication", "emotional intelligence", "conflict resolution", "stoicism", "personal growth", "intimacy", "vulnerability", "honesty", "self-expression"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:42:58"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Lack of communication #stoicism #relationships

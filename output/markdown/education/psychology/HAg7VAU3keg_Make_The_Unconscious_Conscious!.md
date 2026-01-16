@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology"
 tags: ["unconscious mind", "subconscious", "psychological manipulation", "personal growth", "self-awareness", "Carl Jung", "psychology", "personal development", "consciousness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:40:53"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Make The Unconscious Conscious!

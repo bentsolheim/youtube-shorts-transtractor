@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["stoicism", "philosophy", "relationships", "manipulation", "communication", "transparency", "trust", "psychology", "emotional intelligence", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:43:24"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Manipulation #stoicism #animation #philosophy #relationships

@@ -10,7 +10,7 @@ category: "business"
 subcategory: "hospitality"
 tags: ["hotel management", "doormen", "automation", "hospitality industry", "customer service", "technology in business", "cost-cutting strategies", "unintended consequences", "human touch in service", "guest experience"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:43:03"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Why Hotels Should NOT Replace Doormen With Automatic Doors

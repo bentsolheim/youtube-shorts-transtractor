@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement, mindset"
 tags: ["success mindset", "self-comparison", "personal values", "self-improvement", "lifestyle", "psychology", "human behavior", "motivation", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:39:15"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # The Cup Test: How You See Success Reveals Your Core.

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["apology", "accountability", "personal development", "communication", "interpersonal relationships", "mistake", "intention", "impact", "responsibility", "lifehack"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:41:58"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Saying You Sorry Doesn't Mean You're Wrong.

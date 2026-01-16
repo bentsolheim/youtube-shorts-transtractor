@@ -10,7 +10,7 @@ category: "science"
 subcategory: "biology"
 tags: ["teen psychology", "parent-child relationships", "adolescent development", "biology of teenagers", "raising teenagers", "family dynamics", "evolutionary psychology", "child-rearing advice", "parenting tips", "human behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:38:41"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # Why Teens Don’t Listen to Parents (It’s Biology)

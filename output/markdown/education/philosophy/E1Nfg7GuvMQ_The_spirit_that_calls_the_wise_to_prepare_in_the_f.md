@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["religion", "philosophy", "spirituality", "crisis preparation", "biblical analysis", "Jordan B. Peterson", "wisdom", "sacrifice", "accountability"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:40:30"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # The spirit that calls the wise to prepare in the face of crisis

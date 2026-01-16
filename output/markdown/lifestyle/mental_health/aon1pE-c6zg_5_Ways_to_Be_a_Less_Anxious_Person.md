@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["anxiety", "mental health", "therapy", "coping strategies", "uncertainty", "emotional resilience", "self-improvement", "personal development", "lifestyle", "wellbeing"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:40:40"
+processed_at: "2026-01-16T00:46:44"
 ---
 
 # 5 Ways to Be a Less Anxious Person
