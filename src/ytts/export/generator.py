@@ -50,6 +50,7 @@ def export_videos(
         loader=PackageLoader("ytts.export", "templates"),
         autoescape=select_autoescape(),
     )
+    env.filters["from_json"] = lambda x: json.loads(x) if x else []
     template = env.get_template("video.md.j2")
 
     # Query videos to export
@@ -86,9 +87,15 @@ def export_videos(
 
         for video in videos:
             try:
-                # Get related data
-                transcript = session.query(Transcript).filter_by(video_id=video.video_id).first()
-                analysis = session.query(Analysis).filter_by(video_id=video.video_id).first()
+                # Get related data - all transcripts for the video
+                transcripts = session.query(Transcript).filter_by(video_id=video.video_id).all()
+
+                # Get the best analysis (from the highest priority transcript source)
+                analysis = None
+                for transcript in transcripts:
+                    if transcript.analysis:
+                        analysis = transcript.analysis
+                        break
 
                 # Parse JSON fields from analysis
                 takeaways = []
@@ -130,7 +137,7 @@ def export_videos(
                 # Render template
                 content = template.render(
                     video=video,
-                    transcript=transcript,
+                    transcripts=transcripts,
                     analysis=analysis,
                     takeaways=takeaways,
                     topics=topics,
@@ -179,11 +186,18 @@ def export_single(
         loader=PackageLoader("ytts.export", "templates"),
         autoescape=select_autoescape(),
     )
+    env.filters["from_json"] = lambda x: json.loads(x) if x else []
     template = env.get_template("video.md.j2")
 
-    # Get related data
-    transcript = session.query(Transcript).filter_by(video_id=video_id).first()
-    analysis = session.query(Analysis).filter_by(video_id=video_id).first()
+    # Get related data - all transcripts for the video
+    transcripts = session.query(Transcript).filter_by(video_id=video_id).all()
+
+    # Get the best analysis (from the highest priority transcript source)
+    analysis = None
+    for transcript in transcripts:
+        if transcript.analysis:
+            analysis = transcript.analysis
+            break
 
     # Parse JSON fields
     takeaways = json.loads(analysis.takeaways) if analysis and analysis.takeaways else []
@@ -207,7 +221,7 @@ def export_single(
     # Render and write
     content = template.render(
         video=video,
-        transcript=transcript,
+        transcripts=transcripts,
         analysis=analysis,
         takeaways=takeaways,
         topics=topics,

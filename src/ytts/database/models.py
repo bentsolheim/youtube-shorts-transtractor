@@ -11,6 +11,7 @@ from sqlalchemy import (
     Integer,
     String,
     Text,
+    UniqueConstraint,
     create_engine,
     event,
 )
@@ -32,6 +33,7 @@ class VideoStatus(str, Enum):
 class TranscriptSource(str, Enum):
     YOUTUBE_MANUAL = "youtube_manual"
     YOUTUBE_AUTO = "youtube_auto"
+    ELEVENLABS_API = "elevenlabs_api"
     WHISPER_LOCAL = "whisper_local"
     WHISPER_API = "whisper_api"
 
@@ -70,12 +72,24 @@ class Video(Base):
     exported_at: Mapped[Optional[datetime]] = mapped_column(DateTime)
 
     # Relationships
-    transcript: Mapped[Optional["Transcript"]] = relationship(
-        back_populates="video", uselist=False, cascade="all, delete-orphan"
+    transcripts: Mapped[list["Transcript"]] = relationship(
+        back_populates="video", cascade="all, delete-orphan"
     )
-    analysis: Mapped[Optional["Analysis"]] = relationship(
-        back_populates="video", uselist=False, cascade="all, delete-orphan"
-    )
+
+    @property
+    def transcript(self) -> Optional["Transcript"]:
+        """Get the best available transcript (for backward compatibility)."""
+        if not self.transcripts:
+            return None
+        # Priority: manual > elevenlabs > youtube_auto > whisper
+        priority = {
+            TranscriptSource.YOUTUBE_MANUAL.value: 0,
+            TranscriptSource.ELEVENLABS_API.value: 1,
+            TranscriptSource.YOUTUBE_AUTO.value: 2,
+            TranscriptSource.WHISPER_LOCAL.value: 3,
+            TranscriptSource.WHISPER_API.value: 4,
+        }
+        return min(self.transcripts, key=lambda t: priority.get(t.source, 99))
 
     @property
     def duration_formatted(self) -> str:
@@ -97,29 +111,42 @@ class Transcript(Base):
     """Transcript content (separated for large text storage)."""
 
     __tablename__ = "transcripts"
+    __table_args__ = (
+        # Allow multiple transcripts per video, but only one per source
+        UniqueConstraint("video_id", "source", name="uq_transcript_video_source"),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
     video_id: Mapped[str] = mapped_column(
-        String(20), ForeignKey("videos.video_id"), unique=True, nullable=False
+        String(20), ForeignKey("videos.video_id"), nullable=False, index=True
     )
+    source: Mapped[str] = mapped_column(String(50), nullable=False, index=True)
     content: Mapped[str] = mapped_column(Text, nullable=False)
     language: Mapped[str] = mapped_column(String(10), default="en")
     word_count: Mapped[Optional[int]] = mapped_column(Integer)
     is_auto_generated: Mapped[bool] = mapped_column(Boolean, default=False)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
 
+    # ElevenLabs-specific fields
+    speakers_detected: Mapped[Optional[int]] = mapped_column(Integer)
+    speaker_segments: Mapped[Optional[str]] = mapped_column(Text)  # JSON array
+    audio_events: Mapped[Optional[str]] = mapped_column(Text)  # JSON array
+
     # Relationship
-    video: Mapped["Video"] = relationship(back_populates="transcript")
+    video: Mapped["Video"] = relationship(back_populates="transcripts")
+    analysis: Mapped[Optional["Analysis"]] = relationship(
+        back_populates="transcript", uselist=False, cascade="all, delete-orphan"
+    )
 
 
 class Analysis(Base):
-    """LLM analysis results."""
+    """LLM analysis results - one per transcript."""
 
     __tablename__ = "analyses"
 
     id: Mapped[int] = mapped_column(primary_key=True)
-    video_id: Mapped[str] = mapped_column(
-        String(20), ForeignKey("videos.video_id"), unique=True, nullable=False
+    transcript_id: Mapped[int] = mapped_column(
+        Integer, ForeignKey("transcripts.id"), unique=True, nullable=False
     )
     primary_category: Mapped[Optional[str]] = mapped_column(String(100))
     subcategory: Mapped[Optional[str]] = mapped_column(String(100))
@@ -132,7 +159,12 @@ class Analysis(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
 
     # Relationship
-    video: Mapped["Video"] = relationship(back_populates="analysis")
+    transcript: Mapped["Transcript"] = relationship(back_populates="analysis")
+
+    @property
+    def video(self) -> "Video":
+        """Get the video this analysis belongs to (via transcript)."""
+        return self.transcript.video
 
 
 class SyncState(Base):

@@ -5,6 +5,9 @@ YOUTUBE_CLIENT_SECRET={{ op://Private/YouTube Transcriptor (ytts)/YouTube Client
 # Anthropic API - injected from 1Password
 ANTHROPIC_API_KEY={{ op://Private/YouTube Transcriptor (ytts)/Anthropic API Key }}
 
+# ElevenLabs API - injected from 1Password
+ELEVENLABS_API_KEY={{ op://Private/ElevenLabs API Key/password }}
+
 # Processing settings
 WHISPER_MODEL=base
 WHISPER_DEVICE=cpu

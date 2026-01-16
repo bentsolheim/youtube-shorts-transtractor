@@ -36,7 +36,10 @@ ENV/
 
 # Data files
 data/
-output/
+
+# Output (include markdown for version control)
+output/*
+!output/markdown/
 
 # YouTube OAuth tokens
 token.json
@@ -48,3 +51,6 @@ client_secret*.json
 
 # Logs
 *.log
+
+# macOS
+.DS_Store

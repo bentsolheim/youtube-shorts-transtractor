@@ -6,11 +6,11 @@ from typing import Optional
 from rich.console import Console
 from rich.progress import Progress, SpinnerColumn, TextColumn, BarColumn
 from sqlalchemy.orm import Session
-from tenacity import retry, stop_after_attempt, wait_exponential
 
 from ytts.analysis.analyzer import VideoAnalyzer, save_analysis
 from ytts.config import get_settings
-from ytts.database.models import Transcript, Video, VideoStatus
+import json
+from ytts.database.models import Transcript, Video, VideoStatus, TranscriptSource
 from ytts.transcripts.fetcher import TranscriptFetcher
 
 
@@ -19,13 +19,14 @@ def process_videos(
     limit: Optional[int] = None,
     video_id: Optional[str] = None,
     skip_analysis: bool = False,
+    sources: Optional[list[TranscriptSource]] = None,
     console: Optional[Console] = None,
 ) -> dict:
     """Process videos through the full pipeline.
 
     Pipeline stages:
-    1. Fetch transcripts for pending videos
-    2. Analyze transcripts with LLM
+    1. Fetch transcripts from multiple sources for pending videos
+    2. Analyze each transcript with LLM
     3. Mark as completed
 
     Args:
@@ -33,6 +34,7 @@ def process_videos(
         limit: Maximum number of videos to process.
         video_id: Process specific video only.
         skip_analysis: Skip LLM analysis step.
+        sources: Which transcript sources to fetch from. If None, uses all available.
         console: Rich console for output.
 
     Returns:
@@ -74,7 +76,7 @@ def process_videos(
 
     progress_kwargs = {"console": console} if console else {}
 
-    # Stage 1: Fetch transcripts
+    # Stage 1: Fetch transcripts from multiple sources
     pending_transcripts = [v for v in videos if v.status == VideoStatus.PENDING.value]
 
     if pending_transcripts:
@@ -94,26 +96,40 @@ def process_videos(
                 progress.update(task, description=f"Fetching: {video.title[:40]}...")
 
                 try:
-                    result = fetcher.fetch(video.video_id)
+                    # Fetch from all specified sources
+                    results = fetcher.fetch_all(video.video_id, sources=sources)
 
-                    if result:
-                        # Save transcript
-                        transcript = Transcript(
-                            video_id=video.video_id,
-                            content=result.content,
-                            language=result.language,
-                            word_count=result.word_count,
-                            is_auto_generated=result.is_auto_generated,
-                        )
-                        session.add(transcript)
+                    if results:
+                        # Save all transcripts
+                        for result in results:
+                            # Check if this source already exists for this video
+                            existing = (
+                                session.query(Transcript)
+                                .filter_by(video_id=video.video_id, source=result.source.value)
+                                .first()
+                            )
+                            if not existing:
+                                transcript = Transcript(
+                                    video_id=video.video_id,
+                                    source=result.source.value,
+                                    content=result.content,
+                                    language=result.language,
+                                    word_count=result.word_count,
+                                    is_auto_generated=result.is_auto_generated,
+                                    speakers_detected=result.speakers_detected,
+                                    speaker_segments=json.dumps(result.speaker_segments) if result.speaker_segments else None,
+                                    audio_events=json.dumps(result.audio_events) if result.audio_events else None,
+                                )
+                                session.add(transcript)
+                                stats["transcripts_fetched"] += 1
 
                         # Update video status
                         video.status = VideoStatus.TRANSCRIPT_FETCHED.value
-                        video.transcript_source = result.source.value
+                        # Store the best source for backward compatibility
+                        best_result = results[0]
+                        video.transcript_source = best_result.source.value
                         video.transcript_fetched_at = datetime.utcnow()
                         video.error_message = None
-
-                        stats["transcripts_fetched"] += 1
                     else:
                         # No transcript available
                         video.retry_count += 1
@@ -137,19 +153,21 @@ def process_videos(
 
                 progress.update(task, advance=1)
 
-    # Stage 2: LLM Analysis
+    # Stage 2: LLM Analysis for each transcript
     if not skip_analysis and analyzer:
-        # Get videos with transcripts but not analyzed
-        to_analyze = (
-            session.query(Video)
+        # Get transcripts without analysis
+        transcripts_to_analyze = (
+            session.query(Transcript)
+            .filter(Transcript.analysis == None)
+            .join(Video)
             .filter(Video.status == VideoStatus.TRANSCRIPT_FETCHED.value)
-            .limit(limit)
+            .limit(limit * 4 if limit else None)  # Allow more since multiple per video
             .all()
         )
 
-        if to_analyze:
+        if transcripts_to_analyze:
             if console:
-                console.print(f"\n[bold]Stage 2: Analyzing videos ({len(to_analyze)})...[/bold]")
+                console.print(f"\n[bold]Stage 2: Analyzing transcripts ({len(transcripts_to_analyze)})...[/bold]")
 
             with Progress(
                 SpinnerColumn(),
@@ -158,24 +176,33 @@ def process_videos(
                 TextColumn("[progress.percentage]{task.percentage:>3.0f}%"),
                 **progress_kwargs,
             ) as progress:
-                task = progress.add_task("Analyzing videos...", total=len(to_analyze))
+                task = progress.add_task("Analyzing transcripts...", total=len(transcripts_to_analyze))
 
-                for video in to_analyze:
-                    progress.update(task, description=f"Analyzing: {video.title[:40]}...")
+                for transcript in transcripts_to_analyze:
+                    video = transcript.video
+                    source_label = transcript.source.replace("_", " ").title()
+                    progress.update(
+                        task, description=f"Analyzing [{source_label}]: {video.title[:30]}..."
+                    )
 
                     try:
-                        transcript = session.query(Transcript).filter_by(video_id=video.video_id).first()
-                        if not transcript:
-                            continue
-
                         result = analyzer.analyze_single(video, transcript)
 
                         if result:
-                            save_analysis(session, video.video_id, result)
-                            video.status = VideoStatus.COMPLETED.value
-                            video.analyzed_at = datetime.utcnow()
-                            video.error_message = None
+                            save_analysis(session, transcript.id, result)
                             stats["analyzed"] += 1
+
+                            # Check if all transcripts for this video are analyzed
+                            unanalyzed = (
+                                session.query(Transcript)
+                                .filter_by(video_id=video.video_id)
+                                .filter(Transcript.analysis == None)
+                                .count()
+                            )
+                            if unanalyzed == 0:
+                                video.status = VideoStatus.COMPLETED.value
+                                video.analyzed_at = datetime.utcnow()
+                                video.error_message = None
                         else:
                             video.error_message = "Failed to parse LLM response"
                             video.retry_count += 1
@@ -235,41 +262,47 @@ def process_batch_analysis(
 
     analyzer = VideoAnalyzer()
 
-    # Get videos with transcripts but not analyzed
-    videos = (
-        session.query(Video)
+    # Get transcripts without analysis
+    transcripts = (
+        session.query(Transcript)
+        .filter(Transcript.analysis == None)
+        .join(Video)
         .filter(Video.status == VideoStatus.TRANSCRIPT_FETCHED.value)
         .limit(limit)
         .all()
     )
 
-    if not videos:
+    if not transcripts:
         if console:
-            console.print("[yellow]No videos ready for batch analysis.[/yellow]")
+            console.print("[yellow]No transcripts ready for batch analysis.[/yellow]")
         return stats
 
     # Prepare batch data
-    videos_with_transcripts = []
-    for video in videos:
-        transcript = session.query(Transcript).filter_by(video_id=video.video_id).first()
-        if transcript:
-            videos_with_transcripts.append((video, transcript))
+    transcripts_with_videos = [(t.video, t) for t in transcripts]
 
     if console:
-        console.print(f"[bold]Submitting batch of {len(videos_with_transcripts)} videos for analysis...[/bold]")
+        console.print(f"[bold]Submitting batch of {len(transcripts_with_videos)} transcripts for analysis...[/bold]")
 
     try:
-        results = analyzer.analyze_batch(videos_with_transcripts)
+        results = analyzer.analyze_batch(transcripts_with_videos)
 
-        for video, transcript in videos_with_transcripts:
-            result = results.get(video.video_id)
+        for video, transcript in transcripts_with_videos:
+            result = results.get(f"{video.video_id}_{transcript.source}")
             if result:
-                save_analysis(session, video.video_id, result)
-                video.status = VideoStatus.COMPLETED.value
-                video.analyzed_at = datetime.utcnow()
+                save_analysis(session, transcript.id, result)
                 stats["analyzed"] += 1
+
+                # Check if all transcripts for this video are analyzed
+                unanalyzed = (
+                    session.query(Transcript)
+                    .filter_by(video_id=video.video_id)
+                    .filter(Transcript.analysis == None)
+                    .count()
+                )
+                if unanalyzed == 0:
+                    video.status = VideoStatus.COMPLETED.value
+                    video.analyzed_at = datetime.utcnow()
             else:
-                video.status = VideoStatus.FAILED.value
                 video.error_message = "Batch analysis failed"
                 stats["failed"] += 1
 
@@ -278,7 +311,7 @@ def process_batch_analysis(
     except Exception as e:
         if console:
             console.print(f"[red]Batch analysis error: {e}[/red]")
-        for video, _ in videos_with_transcripts:
+        for video, _ in transcripts_with_videos:
             video.error_message = str(e)
             video.retry_count += 1
         session.commit()

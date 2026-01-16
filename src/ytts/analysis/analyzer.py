@@ -103,8 +103,10 @@ class VideoAnalyzer:
                 transcript=transcript_text,
             )
 
+            # Use video_id + source as unique key for batch results
+            custom_id = f"{video.video_id}_{transcript.source}"
             requests.append({
-                "custom_id": video.video_id,
+                "custom_id": custom_id,
                 "params": {
                     "model": self.settings.llm_model,
                     "max_tokens": 1024,
@@ -124,12 +126,12 @@ class VideoAnalyzer:
             # Process results
             results = {}
             for result in self.client.messages.batches.results(batch.id):
-                video_id = result.custom_id
+                custom_id = result.custom_id  # Format: video_id_source
                 if result.result.type == "succeeded":
                     content = result.result.message.content[0].text
-                    results[video_id] = self._parse_response(content, self.settings.llm_model)
+                    results[custom_id] = self._parse_response(content, self.settings.llm_model)
                 else:
-                    results[video_id] = None
+                    results[custom_id] = None
 
             return results
 
@@ -164,19 +166,19 @@ class VideoAnalyzer:
             return None
 
 
-def save_analysis(session: Session, video_id: str, result: AnalysisResult) -> Analysis:
+def save_analysis(session: Session, transcript_id: int, result: AnalysisResult) -> Analysis:
     """Save analysis result to database.
 
     Args:
         session: Database session.
-        video_id: YouTube video ID.
+        transcript_id: Transcript ID to link analysis to.
         result: Analysis result from LLM.
 
     Returns:
         Created or updated Analysis model.
     """
     # Check for existing analysis
-    existing = session.query(Analysis).filter_by(video_id=video_id).first()
+    existing = session.query(Analysis).filter_by(transcript_id=transcript_id).first()
 
     if existing:
         existing.primary_category = result.primary_category
@@ -190,7 +192,7 @@ def save_analysis(session: Session, video_id: str, result: AnalysisResult) -> An
         return existing
 
     analysis = Analysis(
-        video_id=video_id,
+        transcript_id=transcript_id,
         primary_category=result.primary_category,
         subcategory=result.subcategory,
         summary=result.summary,

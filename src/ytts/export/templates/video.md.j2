@@ -9,7 +9,7 @@ liked_at: "{{ video.liked_at.strftime('%Y-%m-%d') if video.liked_at else 'Unknow
 category: "{{ analysis.primary_category or 'uncategorized' }}"
 subcategory: "{{ analysis.subcategory or '' }}"
 tags: {{ tags | tojson }}
-transcript_source: "{{ video.transcript_source or 'unknown' }}"
+transcript_sources: {{ transcripts | map(attribute='source') | list | tojson }}
 processed_at: "{{ video.updated_at.strftime('%Y-%m-%dT%H:%M:%S') if video.updated_at else 'Unknown' }}"
 ---
 
@@ -51,6 +51,28 @@ processed_at: "{{ video.updated_at.strftime('%Y-%m-%dT%H:%M:%S') if video.update
 {% endif %}
 {% endif %}
 
-## Full Transcript
+## Transcripts
 
-{{ transcript.content if transcript else 'No transcript available.' }}
+{% if transcripts %}
+{% for transcript in transcripts %}
+### {{ transcript.source | replace('_', ' ') | title }}
+
+{% if transcript.speakers_detected %}
+*Speakers detected: {{ transcript.speakers_detected }}*
+
+{% endif %}
+{% if transcript.speaker_segments %}
+{% for segment in transcript.speaker_segments | from_json %}
+**{{ segment.speaker | replace('_', ' ') | title }}** ({{ "%.1f" | format(segment.start) }}s): {{ segment.text | trim }}
+
+{% endfor %}
+{% else %}
+{{ transcript.content }}
+{% endif %}
+
+---
+
+{% endfor %}
+{% else %}
+No transcripts available.
+{% endif %}

@@ -25,6 +25,7 @@ dependencies = [
     # Transcript fetching
     "youtube-transcript-api>=0.6.0",
     "yt-dlp>=2024.1.0",
+    "elevenlabs>=1.0.0",
 
     # Whisper (local transcription)
     "faster-whisper>=0.10.0",

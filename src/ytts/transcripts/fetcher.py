@@ -1,8 +1,7 @@
-"""Hybrid transcript fetcher with multiple fallback sources."""
+"""Hybrid transcript fetcher with ElevenLabs as primary source."""
 
-import os
-import tempfile
-from dataclasses import dataclass
+import json
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
 
@@ -26,22 +25,28 @@ class TranscriptResult:
     language: str
     is_auto_generated: bool
     word_count: int
+    # ElevenLabs-specific fields
+    speakers_detected: Optional[int] = None
+    speaker_segments: Optional[list[dict]] = None
+    audio_events: Optional[list[dict]] = None
 
 
 class TranscriptFetcher:
-    """Fetches transcripts using a hybrid approach with multiple fallback sources."""
+    """Fetches transcripts with ElevenLabs as primary source."""
 
     def __init__(self):
         self.settings = get_settings()
         self._whisper_model = None
+        self._elevenlabs_client = None
 
     def fetch(self, video_id: str) -> Optional[TranscriptResult]:
-        """Fetch transcript for a video using available sources.
+        """Fetch transcript using fallback chain.
 
         Tries sources in order:
-        1. YouTube manual captions
-        2. YouTube auto-generated captions
-        3. Local Whisper transcription
+        1. YouTube manual captions (free, fast)
+        2. YouTube auto-generated captions (free)
+        3. ElevenLabs API (paid, best quality, speaker diarization)
+        4. Local Whisper transcription (free, slow)
 
         Args:
             video_id: YouTube video ID.
@@ -49,52 +54,113 @@ class TranscriptFetcher:
         Returns:
             TranscriptResult if successful, None if all sources fail.
         """
-        # Try YouTube transcript API first (free, fast)
-        result = self._fetch_youtube_transcript(video_id)
-        if result:
-            return result
+        results = self.fetch_all(video_id)
+        return results[0] if results else None
 
-        # Fall back to local Whisper
-        result = self._fetch_whisper_transcript(video_id)
-        if result:
-            return result
+    def fetch_all(
+        self,
+        video_id: str,
+        sources: Optional[list[TranscriptSource]] = None,
+    ) -> list[TranscriptResult]:
+        """Fetch transcripts from multiple sources.
 
+        Args:
+            video_id: YouTube video ID.
+            sources: List of sources to try. If None, tries all available sources.
+
+        Returns:
+            List of TranscriptResults from all successful sources.
+        """
+        if sources is None:
+            sources = [
+                TranscriptSource.YOUTUBE_MANUAL,
+                TranscriptSource.YOUTUBE_AUTO,
+                TranscriptSource.ELEVENLABS_API,
+                TranscriptSource.WHISPER_LOCAL,
+            ]
+
+        results = []
+
+        for source in sources:
+            result = self._fetch_from_source(video_id, source)
+            if result:
+                results.append(result)
+
+        return results
+
+    def _fetch_from_source(
+        self, video_id: str, source: TranscriptSource
+    ) -> Optional[TranscriptResult]:
+        """Fetch transcript from a specific source."""
+        if source == TranscriptSource.YOUTUBE_MANUAL:
+            return self._fetch_youtube_transcript(video_id, manual_only=True)
+        elif source == TranscriptSource.YOUTUBE_AUTO:
+            return self._fetch_youtube_transcript(video_id, auto_only=True)
+        elif source == TranscriptSource.ELEVENLABS_API:
+            return self._fetch_elevenlabs_transcript(video_id)
+        elif source == TranscriptSource.WHISPER_LOCAL:
+            return self._fetch_whisper_transcript(video_id)
         return None
 
-    def _fetch_youtube_transcript(self, video_id: str) -> Optional[TranscriptResult]:
+    def _fetch_youtube_transcript(
+        self,
+        video_id: str,
+        manual_only: bool = False,
+        auto_only: bool = False,
+    ) -> Optional[TranscriptResult]:
         """Fetch transcript from YouTube captions."""
         try:
-            # Try to get transcript list
             transcript_list = YouTubeTranscriptApi.list_transcripts(video_id)
 
-            # Prefer manual transcripts
-            try:
-                transcript = transcript_list.find_manually_created_transcript(["en", "en-US"])
-                is_auto = False
-                source = TranscriptSource.YOUTUBE_MANUAL
-            except NoTranscriptFound:
-                # Fall back to auto-generated
+            transcript = None
+            is_auto = False
+            source = TranscriptSource.YOUTUBE_AUTO
+
+            if manual_only:
+                try:
+                    transcript = transcript_list.find_manually_created_transcript(["en", "en-US"])
+                    is_auto = False
+                    source = TranscriptSource.YOUTUBE_MANUAL
+                except NoTranscriptFound:
+                    return None
+            elif auto_only:
                 try:
                     transcript = transcript_list.find_generated_transcript(["en", "en-US"])
                     is_auto = True
                     source = TranscriptSource.YOUTUBE_AUTO
                 except NoTranscriptFound:
-                    # Try any available transcript and translate
+                    # Try any transcript and translate
                     try:
-                        transcript = transcript_list.find_transcript(
+                        available = (
                             list(transcript_list._manually_created_transcripts.keys())
                             + list(transcript_list._generated_transcripts.keys())
                         )
-                        transcript = transcript.translate("en")
-                        is_auto = True
-                        source = TranscriptSource.YOUTUBE_AUTO
+                        if available:
+                            transcript = transcript_list.find_transcript(available)
+                            transcript = transcript.translate("en")
+                            is_auto = True
+                            source = TranscriptSource.YOUTUBE_AUTO
                     except Exception:
                         return None
+            else:
+                # Original behavior: prefer manual, fall back to auto
+                try:
+                    transcript = transcript_list.find_manually_created_transcript(["en", "en-US"])
+                    is_auto = False
+                    source = TranscriptSource.YOUTUBE_MANUAL
+                except NoTranscriptFound:
+                    try:
+                        transcript = transcript_list.find_generated_transcript(["en", "en-US"])
+                        is_auto = True
+                        source = TranscriptSource.YOUTUBE_AUTO
+                    except NoTranscriptFound:
+                        return None
+
+            if transcript is None:
+                return None
 
             # Fetch the transcript content
             transcript_data = transcript.fetch()
-
-            # Combine all text segments
             content = " ".join(item["text"] for item in transcript_data)
             word_count = len(content.split())
 
@@ -109,6 +175,101 @@ class TranscriptFetcher:
         except (TranscriptsDisabled, VideoUnavailable, NoTranscriptFound):
             return None
         except Exception:
+            return None
+
+    def _fetch_elevenlabs_transcript(self, video_id: str) -> Optional[TranscriptResult]:
+        """Fetch transcript from ElevenLabs Scribe API with speaker diarization."""
+        if not self.settings.elevenlabs_api_key:
+            return None
+
+        try:
+            # Download audio first (reuse existing method)
+            audio_path = self._download_audio(video_id)
+            if not audio_path:
+                return None
+
+            # Lazy load ElevenLabs client
+            if self._elevenlabs_client is None:
+                from elevenlabs import ElevenLabs
+
+                self._elevenlabs_client = ElevenLabs(api_key=self.settings.elevenlabs_api_key)
+
+            # Transcribe with speaker diarization and audio event tagging
+            with open(audio_path, "rb") as f:
+                result = self._elevenlabs_client.speech_to_text.convert(
+                    model_id="scribe_v1",
+                    file=f,
+                    diarize=True,
+                    tag_audio_events=True,
+                    timestamps_granularity="word",
+                )
+
+            if not result or not result.text:
+                return None
+
+            # Extract full text
+            content = result.text
+            word_count = len(content.split())
+
+            # Extract speaker segments
+            speaker_segments = []
+            speakers_detected = set()
+
+            if hasattr(result, "words") and result.words:
+                current_speaker = None
+                current_segment = {"speaker": None, "text": "", "start": None, "end": None}
+
+                for word in result.words:
+                    speaker_id = getattr(word, "speaker_id", None)
+                    if speaker_id is not None:
+                        speakers_detected.add(speaker_id)
+
+                    if speaker_id != current_speaker:
+                        # Save previous segment if it has content
+                        if current_segment["text"]:
+                            speaker_segments.append(current_segment)
+                        # Start new segment
+                        current_segment = {
+                            "speaker": speaker_id,
+                            "text": getattr(word, "text", ""),
+                            "start": getattr(word, "start", None),
+                            "end": getattr(word, "end", None),
+                        }
+                        current_speaker = speaker_id
+                    else:
+                        # Continue current segment
+                        current_segment["text"] += " " + getattr(word, "text", "")
+                        current_segment["end"] = getattr(word, "end", None)
+
+                # Don't forget the last segment
+                if current_segment["text"]:
+                    speaker_segments.append(current_segment)
+
+            # Extract audio events
+            audio_events = []
+            if hasattr(result, "audio_events") and result.audio_events:
+                for event in result.audio_events:
+                    audio_events.append({
+                        "type": getattr(event, "type", "unknown"),
+                        "start": getattr(event, "start", None),
+                        "end": getattr(event, "end", None),
+                    })
+
+            return TranscriptResult(
+                content=content,
+                source=TranscriptSource.ELEVENLABS_API,
+                language=getattr(result, "language_code", "en") or "en",
+                is_auto_generated=True,
+                word_count=word_count,
+                speakers_detected=len(speakers_detected) if speakers_detected else None,
+                speaker_segments=speaker_segments if speaker_segments else None,
+                audio_events=audio_events if audio_events else None,
+            )
+
+        except Exception as e:
+            # Log error for debugging but don't raise
+            import sys
+            print(f"ElevenLabs error: {e}", file=sys.stderr)
             return None
 
     def _fetch_whisper_transcript(self, video_id: str) -> Optional[TranscriptResult]:

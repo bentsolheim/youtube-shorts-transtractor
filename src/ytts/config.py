@@ -25,6 +25,9 @@ class Settings(BaseSettings):
     # Anthropic API
     anthropic_api_key: Optional[str] = Field(default=None, description="Anthropic API key")
 
+    # ElevenLabs API
+    elevenlabs_api_key: Optional[str] = Field(default=None, description="ElevenLabs API key")
+
     # Processing settings
     whisper_model: str = Field(
         default="base",
