@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["suits", "tv show", "comedy", "improv", "behind the scenes", "harvey specter", "louis litt", "nazi joke", "knock-knock joke", "entertainment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:05:51"
+processed_at: "2026-01-16T00:07:31"
 ---
 
 # Gabriel Macht’s “Louis” Improv During Suits Filming Was Meant to Be Included
