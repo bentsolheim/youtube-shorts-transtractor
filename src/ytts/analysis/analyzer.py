@@ -140,30 +140,121 @@ class VideoAnalyzer:
 
     def _parse_response(self, content: str, model: str) -> Optional[AnalysisResult]:
         """Parse JSON response from LLM."""
+        import re
+
+        original_content = content
+        content = content.strip()
+
+        # Normalize curly/smart quotes to straight quotes (Claude sometimes outputs these)
+        content = content.replace('"', '"').replace('"', '"')
+        content = content.replace(''', "'").replace(''', "'")
+
+        # Strategy 1: Try direct JSON parse
         try:
-            # Try to extract JSON from response
-            content = content.strip()
-
-            # Handle markdown code blocks
-            if content.startswith("```"):
-                lines = content.split("\n")
-                content = "\n".join(lines[1:-1])
-
             data = json.loads(content)
-
-            return AnalysisResult(
-                primary_category=data.get("primary_category", "other"),
-                subcategory=data.get("subcategory", ""),
-                summary=data.get("summary", ""),
-                takeaways=data.get("takeaways", []),
-                topics=data.get("topics", []),
-                tags=data.get("tags", []),
-                raw_response=content,
-                model_used=model,
-            )
-
+            return self._build_result(data, original_content, model)
         except json.JSONDecodeError:
+            pass
+
+        # Strategy 2: Extract from markdown code block (```json ... ```)
+        code_block_match = re.search(r'```(?:json)?\s*\n(.*?)\n```', content, re.DOTALL)
+        if code_block_match:
+            try:
+                data = json.loads(code_block_match.group(1).strip())
+                return self._build_result(data, original_content, model)
+            except json.JSONDecodeError:
+                pass
+
+        # Strategy 3: Find JSON object anywhere in response
+        json_match = re.search(r'\{[^{}]*"primary_category"[^{}]*\}', content, re.DOTALL)
+        if json_match:
+            # Try to find the full JSON object by matching braces
+            start = content.find('{')
+            if start != -1:
+                brace_count = 0
+                end = start
+                for i, char in enumerate(content[start:], start):
+                    if char == '{':
+                        brace_count += 1
+                    elif char == '}':
+                        brace_count -= 1
+                        if brace_count == 0:
+                            end = i + 1
+                            break
+                try:
+                    data = json.loads(content[start:end])
+                    return self._build_result(data, original_content, model)
+                except json.JSONDecodeError:
+                    pass
+
+        # Strategy 4: Try to repair JSON with unescaped quotes
+        repaired = self._repair_json_quotes(content)
+        if repaired:
+            try:
+                data = json.loads(repaired)
+                return self._build_result(data, original_content, model)
+            except json.JSONDecodeError:
+                pass
+
+        return None
+
+    def _repair_json_quotes(self, content: str) -> Optional[str]:
+        """Try to repair JSON with unescaped quotes inside string values."""
+        import re
+
+        # Find the JSON object
+        start = content.find('{')
+        end = content.rfind('}')
+        if start == -1 or end == -1:
             return None
+
+        json_str = content[start:end + 1]
+
+        # Use a state machine approach to find and fix unescaped quotes
+        result = []
+        i = 0
+        in_string = False
+        string_start = -1
+
+        while i < len(json_str):
+            char = json_str[i]
+
+            if char == '"' and (i == 0 or json_str[i - 1] != '\\'):
+                if not in_string:
+                    # Starting a string
+                    in_string = True
+                    string_start = i
+                    result.append(char)
+                else:
+                    # Check if this is the end of the string or an unescaped internal quote
+                    # Look ahead to see if this looks like end of string
+                    rest = json_str[i + 1:].lstrip()
+                    if rest and rest[0] in ',}]:\n':
+                        # This is the end of the string
+                        in_string = False
+                        result.append(char)
+                    else:
+                        # This is an internal quote that needs escaping
+                        result.append('\\"')
+            else:
+                result.append(char)
+
+            i += 1
+
+        return ''.join(result)
+
+    def _build_result(self, data: dict, raw_response: str, model: str) -> AnalysisResult:
+        """Build AnalysisResult from parsed data."""
+        return AnalysisResult(
+            primary_category=data.get("primary_category", "other"),
+            subcategory=data.get("subcategory", ""),
+            summary=data.get("summary", ""),
+            takeaways=data.get("takeaways", []),
+            topics=data.get("topics", []),
+            tags=data.get("tags", []),
+            raw_response=raw_response,
+            model_used=model,
+        )
 
 
 def save_analysis(session: Session, transcript_id: int, result: AnalysisResult) -> Analysis:

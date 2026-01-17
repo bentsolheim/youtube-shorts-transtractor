@@ -25,6 +25,8 @@ Guidelines:
 - Extract 3-5 key takeaways
 - Identify 3-5 main topics/themes
 - Generate 5-10 relevant tags for searchability
+- IMPORTANT: Properly escape any double quotes inside string values with backslash (e.g., "He said \\"hello\\"")
+- Use single quotes for emphasis within text instead of double quotes when possible
 
 Respond with only the JSON object, no additional text."""
 
