@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationships", "dating", "spouse selection", "male psychology", "complementary strengths", "love and compatibility", "relationship dynamics", "gender studies", "social commentary"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:39:55"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Qualifier for Men to Get Married

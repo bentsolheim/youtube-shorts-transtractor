@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "health, fitness"
 tags: ["sitting posture", "deep groin", "adductors", "hip flexors", "squat exercises", "mobility", "flexibility", "posture improvement", "fitness", "health"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:13:47"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Difference In Sitting Posture @lowbackability #usa #usashorts #usatrending

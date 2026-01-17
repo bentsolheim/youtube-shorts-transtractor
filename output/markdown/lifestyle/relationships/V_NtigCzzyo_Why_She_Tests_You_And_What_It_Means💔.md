@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "masculinity", "confidence", "dating advice", "emotional intelligence", "self-improvement", "personal development", "communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:49:03"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why She Tests You And What It Means💔

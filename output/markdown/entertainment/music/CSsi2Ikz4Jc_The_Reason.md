@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["music", "relationship", "forgiveness", "personal growth", "emotional", "apology", "change", "mellow", "singer-songwriter", "lyrics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:12:08"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Reason

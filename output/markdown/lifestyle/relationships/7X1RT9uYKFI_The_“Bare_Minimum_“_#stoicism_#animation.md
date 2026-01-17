@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "finances", "emotional needs", "communication", "compromise", "work-life balance", "stoicism", "animation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:09:12"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The “Bare Minimum “ #stoicism #animation

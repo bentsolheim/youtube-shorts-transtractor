@@ -10,7 +10,7 @@ category: "business"
 subcategory: "personal development"
 tags: ["gratitude", "emotional intelligence", "personal development", "mindfulness", "visualization", "self-improvement", "relationships", "business success", "life coaching", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:00"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Train this one emotion first #shorts

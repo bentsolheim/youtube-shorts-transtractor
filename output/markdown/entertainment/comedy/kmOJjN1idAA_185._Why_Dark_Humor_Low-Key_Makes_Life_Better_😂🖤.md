@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["dark humor", "melancholy", "pessimism", "cultural differences", "British culture", "American culture", "psychological benefits", "perspective on life", "comedy", "entertainment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:27:01"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 185. Why Dark Humor Low-Key Makes Life Better 😂🖤

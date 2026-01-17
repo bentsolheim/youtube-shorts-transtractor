@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating and relationships"
 tags: ["dating", "relationships", "friend-zone", "sexual attraction", "male-female dynamics", "romance", "self-improvement", "motivation", "interpersonal skills", "social dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:25:59"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Are You Being Friend Zoned?

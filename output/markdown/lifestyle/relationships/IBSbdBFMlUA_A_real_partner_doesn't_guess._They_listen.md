@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "dating", "communication", "gender dynamics", "household responsibilities", "partner expectations", "listening", "relationship advice", "marriage", "partnership"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:13:20"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # A real partner doesn't guess. They listen.

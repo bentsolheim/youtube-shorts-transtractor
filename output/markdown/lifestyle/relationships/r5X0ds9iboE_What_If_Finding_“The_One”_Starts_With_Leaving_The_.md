@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "dating", "love", "rejection", "self-improvement", "personal growth", "motivation", "tips", "advice", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:41:04"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # What If Finding “The One” Starts With Leaving The Wrong One? 💭

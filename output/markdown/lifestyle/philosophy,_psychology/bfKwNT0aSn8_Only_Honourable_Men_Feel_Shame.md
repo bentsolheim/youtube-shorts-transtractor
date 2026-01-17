@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "philosophy, psychology"
 tags: ["shame", "honor", "philosophy", "psychology", "character", "morality", "self-reflection", "self-awareness", "spirit", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:24:30"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Only Honourable Men Feel Shame

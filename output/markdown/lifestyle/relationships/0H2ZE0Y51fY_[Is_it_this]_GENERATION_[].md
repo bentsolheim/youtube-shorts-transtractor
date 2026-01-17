@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["dating", "relationships", "gender roles", "social media", "technology", "pursuit", "initiative", "effort", "romantic dynamics", "dating strategies"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:08:59"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # [Is it this] GENERATION [?]

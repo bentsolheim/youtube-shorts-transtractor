@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating and relationships"
 tags: ["dating advice", "attractiveness", "relationships", "kindness", "physical appearance", "mating strategies", "gender dynamics", "social psychology", "lifestyle", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:32:58"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Being Nice Doesn’t Make You Attractive (The REAL Reason)

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "compatibility", "intimacy", "emotional intelligence", "communication", "timing", "location", "personal growth", "self-improvement", "motivational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:29:46"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Secret Rule That Makes Relationships Last | Nobody Talks About This 😳

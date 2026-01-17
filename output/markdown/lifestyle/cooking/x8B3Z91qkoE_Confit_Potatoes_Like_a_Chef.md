@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["confit potatoes", "potato recipes", "holiday side dishes", "crispy potatoes", "buttery potatoes", "bacon and garlic potatoes", "chef techniques", "cooking tutorials", "festive cooking", "holiday cooking"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:29:12"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Confit Potatoes Like a Chef

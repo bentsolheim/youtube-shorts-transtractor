@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["software engineering", "programming", "conference talks", "public speaking", "introversion", "extroversion", "Spring Boot", "developer culture", "job satisfaction", "coding preferences"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:43"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # You don't have to present at a conference to love Spring Boot

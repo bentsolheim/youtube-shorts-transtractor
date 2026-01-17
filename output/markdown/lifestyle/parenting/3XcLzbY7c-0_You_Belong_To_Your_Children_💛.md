@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["parenting", "work-life balance", "quality time", "child development", "family time", "technology use", "prioritizing children", "work less earn more", "parent-child relationship", "family-focused lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:07"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # You Belong To Your Children 💛

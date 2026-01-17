@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["GT package", "Quarto", "Typst", "PDF generation", "table formatting", "R programming", "Lua filters", "HTML to Typst translation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:24:04"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How to Finally Bring Your Tables into Typst PDFs (using {gt})

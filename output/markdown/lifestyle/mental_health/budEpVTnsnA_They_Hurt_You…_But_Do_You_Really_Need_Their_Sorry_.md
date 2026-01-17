@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["emotional healing", "moving on", "self-growth", "personal development", "mental health", "relationships", "apology", "closure", "motivation", "inspiration"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:47:55"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # They Hurt You… But Do You Really Need Their Sorry To Move On? 💔

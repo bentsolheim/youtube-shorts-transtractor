@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["parenting", "fatherhood", "child development", "infant care", "family dynamics", "work-life balance", "physical play", "trust-building", "Jordan Peterson", "relationship advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:37:00"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Role of a Husband After Having a Baby | Jordan Peterson

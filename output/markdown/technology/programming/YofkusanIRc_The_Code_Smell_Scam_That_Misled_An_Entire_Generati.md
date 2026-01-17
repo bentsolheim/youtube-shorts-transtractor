@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["code smell", "speculative generality", "future-proofing", "over-engineering", "software design patterns", "technical debt", "refactoring", "software development best practices", "pragmatic programming", "software architecture"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:11:45"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Code Smell Scam That Misled An Entire Generation Of Developers

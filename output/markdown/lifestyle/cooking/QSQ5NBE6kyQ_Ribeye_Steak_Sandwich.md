@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["ribeye steak", "steak sandwich", "cooking tutorial", "grilling", "food preparation", "meat recipes", "sandwich making", "culinary skills", "foodie", "kitchen tips"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:40:37"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Ribeye Steak Sandwich

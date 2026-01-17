@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["friendship", "personal development", "social relationships", "life advice", "jordan peterson", "true friends", "support system", "self-improvement", "interpersonal skills", "social intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:14:32"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Jordan Peterson Reveals How to Spot Real Friends

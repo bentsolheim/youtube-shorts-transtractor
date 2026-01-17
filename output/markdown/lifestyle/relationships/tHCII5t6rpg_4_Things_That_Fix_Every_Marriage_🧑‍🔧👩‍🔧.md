@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage advice", "relationship tips", "intimacy", "bonding", "communication", "affection", "prayer", "meditation", "eye contact", "oxytocin"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:11:14"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 4 Things That Fix Every Marriage 🧑‍🔧👩‍🔧

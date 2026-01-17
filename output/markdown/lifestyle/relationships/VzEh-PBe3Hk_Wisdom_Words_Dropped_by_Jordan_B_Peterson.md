@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "work-life balance", "communication skills", "household management", "emotional intelligence", "daily routine", "interpersonal dynamics", "family life", "mental health", "Jordan B Peterson"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:28:57"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

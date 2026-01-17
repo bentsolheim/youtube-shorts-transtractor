@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["philosophy", "Dostoevsky", "individual responsibility", "existential", "profound", "terrifying", "world creation", "life philosophy", "Jordan B Peterson"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:35:00"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Emotional Words Dropped by Jordan B Peterson

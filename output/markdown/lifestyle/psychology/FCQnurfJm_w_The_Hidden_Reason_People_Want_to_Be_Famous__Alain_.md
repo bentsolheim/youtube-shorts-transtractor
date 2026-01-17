@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["fame", "celebrity", "psychology", "childhood experiences", "visibility", "recognition", "self-esteem", "pathology", "personal development", "human behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:39:47"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Hidden Reason People Want to Be Famous | Alain de Botton x Chris Williamson

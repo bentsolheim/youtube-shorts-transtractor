@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["Andrea Bocelli", "The Blessing", "Religious hymn", "Fireside version", "Vocal performance", "Italian music", "Christian worship", "Instrumental accompaniment", "Bilingual lyrics", "Blessing and peace"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:15:53"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Blessing (Fireside Version)

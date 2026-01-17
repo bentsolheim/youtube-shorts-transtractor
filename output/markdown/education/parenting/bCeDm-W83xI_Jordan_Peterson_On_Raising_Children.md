@@ -10,7 +10,7 @@ category: "education"
 subcategory: "parenting"
 tags: ["parenting", "child-rearing", "risk-taking", "mistakes", "growth", "independence", "Jordan Peterson", "Ben Shapiro"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:26:41"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Jordan Peterson On Raising Children

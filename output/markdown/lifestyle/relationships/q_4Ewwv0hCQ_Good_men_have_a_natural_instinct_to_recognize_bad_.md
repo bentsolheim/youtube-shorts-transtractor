@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "interpersonal", "trust", "intuition", "instinct", "character assessment", "threat identification", "communication", "listening"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:34"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Good men have a natural instinct to recognize bad men. | The Ellen Fisher Podcast X Alison Armstrong

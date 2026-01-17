@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness"
 tags: ["farmer\u0027s walk", "grip strength", "posture", "core stability", "metabolic conditioning", "strength training", "fitness", "exercise", "full-body workout", "mindset"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:21:25"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How Farmers Walks Completely Change The Human Body

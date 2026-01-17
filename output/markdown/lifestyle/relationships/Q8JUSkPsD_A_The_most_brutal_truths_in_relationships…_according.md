@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "communication", "attachment styles", "conflict resolution", "relationship psychology", "self-awareness", "personal growth", "mental health", "interpersonal skills", "dating and romance"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:32:08"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The most brutal truths in relationships… according to ChatGPT. My 10 year anniversary is in a few mo

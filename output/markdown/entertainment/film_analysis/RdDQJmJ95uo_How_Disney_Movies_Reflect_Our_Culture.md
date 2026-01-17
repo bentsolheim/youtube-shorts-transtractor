@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "film analysis"
 tags: ["disney", "movies", "culture", "transformation", "acceptance", "film analysis", "societal expectations", "individuality", "diversity", "storytelling"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:37:15"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # How Disney Movies Reflect Our Culture...

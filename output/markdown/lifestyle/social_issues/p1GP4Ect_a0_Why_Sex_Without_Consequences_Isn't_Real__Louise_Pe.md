@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "social issues"
 tags: ["sexual revolution", "traditional values", "women\u0027s issues", "children\u0027s well-being", "cultural norms", "sexual decision-making", "birth control", "social issues", "family dynamics", "relationship dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:16:24"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Sex Without Consequences Isn't Real | Louise Perry

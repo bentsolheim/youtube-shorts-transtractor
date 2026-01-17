@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness"
 tags: ["leg workout", "bodyweight exercise", "calisthenics", "lower body strength", "fitness routine", "mobility exercises", "20 minute workout", "home workout", "no equipment workout", "leg day"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:43:41"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 20 Minute Bodyweight Leg Workout! #mobility #calisthenics

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["pork tenderloin", "stuffed pork tenderloin", "roasted vegetables", "chili sauce glaze", "cooking tutorial", "appetizing", "recipe", "meat dish", "food prep", "culinary skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:45:20"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Few people know this secret. Here's how to make the best pork tenderloin

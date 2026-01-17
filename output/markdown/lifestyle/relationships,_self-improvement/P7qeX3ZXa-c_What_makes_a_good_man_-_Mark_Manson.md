@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, self-improvement"
 tags: ["good man", "nice guy", "masculinity", "relationships", "self-improvement", "conflict resolution", "authenticity", "Mark Manson", "Alpha Discipline"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:30:35"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # What makes a good man - Mark Manson

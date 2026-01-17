@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["personal development", "masculinity", "responsibility", "pain management", "time management", "maturity", "self-improvement", "motivation", "lifestyle", "mindset"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:38:27"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 3 Brutal Truths That Separate Men from Boys

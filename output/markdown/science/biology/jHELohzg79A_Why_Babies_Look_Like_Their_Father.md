@@ -10,7 +10,7 @@ category: "science"
 subcategory: "biology"
 tags: ["baby appearance", "paternal resemblance", "evolutionary biology", "mate selection", "parental bonding", "child development", "physical features"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:34"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Babies Look Like Their Father

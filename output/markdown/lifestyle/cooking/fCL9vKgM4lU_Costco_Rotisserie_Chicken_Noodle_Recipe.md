@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["costco", "rotisserie chicken", "chicken noodle soup", "homemade recipe", "cooking tutorial", "healthy eating", "comfort food", "meal prep", "food and drink", "lifestyle vlog"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:29:28"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Costco Rotisserie Chicken Noodle Recipe

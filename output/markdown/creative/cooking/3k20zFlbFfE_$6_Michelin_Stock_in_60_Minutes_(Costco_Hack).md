@@ -10,7 +10,7 @@ category: "creative"
 subcategory: "cooking"
 tags: ["pressure cooker", "stock making", "consomm\u00e9", "roast chicken", "Fick\u0027s law", "Arrhenius equation", "gelatin", "culinary science", "professional cooking", "kitchen hacks"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:16:46"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # $6 Michelin Stock in 60 Minutes (Costco Hack)

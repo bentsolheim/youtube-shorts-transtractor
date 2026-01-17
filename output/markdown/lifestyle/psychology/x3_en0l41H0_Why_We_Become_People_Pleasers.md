@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["people pleasing", "psychology", "childhood development", "caregiver relationships", "mental health", "self-care", "personal growth", "interpersonal dynamics", "behavior analysis", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:27:27"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why We Become People Pleasers

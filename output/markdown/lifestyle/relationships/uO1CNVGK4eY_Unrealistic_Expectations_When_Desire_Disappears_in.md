@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationships", "sex", "intimacy", "desire", "biology", "psychology", "responsibility", "communication", "compromise"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:42:18"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Unrealistic Expectations: When Desire Disappears in Marriage #shorts

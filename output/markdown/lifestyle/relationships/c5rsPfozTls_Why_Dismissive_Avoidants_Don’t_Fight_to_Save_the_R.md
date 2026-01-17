@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["attachment theory", "dismissive avoidant", "securely attached", "relationship dynamics", "communication in relationships", "relationship boundaries", "healthy relationships", "personal development", "relationship advice", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:48:09"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Dismissive Avoidants Don’t Fight to Save the Relationship

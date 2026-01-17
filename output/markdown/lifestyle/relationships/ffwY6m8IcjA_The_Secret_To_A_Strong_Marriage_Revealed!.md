@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationship advice", "gender dynamics", "need for purpose", "mutual support", "traditional gender roles", "healthy relationships", "relationship goals", "marriage counseling", "intimacy"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:37:11"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Secret To A Strong Marriage Revealed!

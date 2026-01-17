@@ -10,7 +10,7 @@ category: "education"
 subcategory: "mathematics"
 tags: ["math puzzle", "visual problem-solving", "algebra", "geometry", "critical thinking", "tutorial", "height calculation", "distance-based reasoning", "logical reasoning"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:44:46"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # How High Is the Table? – Can You Solve This Viral Puzzle?

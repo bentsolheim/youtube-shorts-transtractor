@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "health, fitness"
 tags: ["body movement", "emotional regulation", "stress management", "mindfulness", "physical habits", "lifestyle tips", "self-improvement", "mental health", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:42"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Move Slower Than Everyone – Chase Hughes

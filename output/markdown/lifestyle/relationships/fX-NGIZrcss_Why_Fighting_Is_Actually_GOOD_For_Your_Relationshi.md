@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "relationship dynamics", "conflict management", "emotional intelligence", "healthy communication", "personal growth", "self-improvement", "mental health", "lifestyle", "relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Fighting Is Actually GOOD For Your Relationship ❤️‍🩹

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["men", "happiness", "emotional expression", "gender differences", "relationships", "body language", "psychology", "self-awareness", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:16:40"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Men don’t pay attention to their own happiness | Alison Armstrong

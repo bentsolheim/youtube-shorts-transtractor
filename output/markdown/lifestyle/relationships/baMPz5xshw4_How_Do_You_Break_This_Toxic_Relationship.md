@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["toxic relationships", "relationship advice", "communication in relationships", "understanding partner\u0027s needs", "ending unhealthy relationships", "healthy relationships", "relationship management", "relationship improvement", "relationship tips", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:12:24"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How Do You Break This Toxic Relationship

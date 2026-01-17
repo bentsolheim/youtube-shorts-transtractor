@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["parenting", "gender roles", "single fathers", "child rearing", "child development", "family structure", "family dynamics", "controversial claims", "gender stereotypes", "social issues"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:14:50"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Men Simply Raise Better Kids

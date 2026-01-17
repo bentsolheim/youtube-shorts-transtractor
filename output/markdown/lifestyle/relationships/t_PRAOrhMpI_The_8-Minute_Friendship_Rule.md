@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["friendship", "social support", "emotional health", "coping strategies", "self-care", "mental wellness", "relationship advice", "social connection", "personal growth", "lifestyle tips"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:28:01"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The 8-Minute Friendship Rule.

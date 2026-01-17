@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "philosophy/spirituality"
 tags: ["spirituality", "religion", "faith", "forgiveness", "repentance", "personal growth", "moral responsibility", "Matthew McConaughey", "philosophy", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:49:09"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Do We Turn To God At Our Lowest? Matthew McConaughey  #lifelessons

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fashion and style"
 tags: ["fashion", "style", "personal presentation", "social norms", "etiquette", "psychology of clothing", "Jordan Peterson", "lifestyle advice", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:47"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why You Should Dress Well - Jordan Peterson

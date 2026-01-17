@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "dating advice", "emotional connection", "partner selection", "regret", "gender dynamics", "trauma bonding", "pair bonding", "marriage"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:09"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Woman says when ladies settle for the 2nd option good man, they regret not messing with the bad guy

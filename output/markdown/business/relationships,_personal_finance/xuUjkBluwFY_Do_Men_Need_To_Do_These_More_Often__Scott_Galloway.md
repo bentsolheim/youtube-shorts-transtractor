@@ -10,7 +10,7 @@ category: "business"
 subcategory: "relationships, personal finance"
 tags: ["relationship advice", "gender differences", "gift-giving", "relationship dynamics", "relationship management", "personal finance", "romance", "communication", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:24:20"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Do Men Need To Do These More Often? | Scott Galloway

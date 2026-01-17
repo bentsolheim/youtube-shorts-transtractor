@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["life advice", "aging", "youth", "retirement", "health issues", "comedy", "Billy Crystal", "lecture", "motivational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:26:50"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Billy Crystal lecturing kids on hard life truths

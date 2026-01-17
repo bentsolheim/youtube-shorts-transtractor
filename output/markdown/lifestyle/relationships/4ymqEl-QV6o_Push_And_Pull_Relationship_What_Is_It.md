@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["push and pull relationship", "clingy partner", "emotional dependence", "relationship advice", "relationship dynamics", "managing expectations", "emotional support in relationships", "relationship counseling", "personal development", "interpersonal communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:13:00"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Push And Pull Relationship? What Is It?

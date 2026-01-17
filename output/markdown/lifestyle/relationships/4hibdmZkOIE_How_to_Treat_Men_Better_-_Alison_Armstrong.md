@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender differences", "psychology", "dating", "communication", "self-improvement", "interpersonal skills", "personal growth", "Alison Armstrong"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:24:47"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How to Treat Men Better - Alison Armstrong

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage advice", "relationship tips", "husband\u0027s role", "respect in relationships", "initiating in relationships", "saving a marriage", "Rabbi Manis Friedman", "relationship guidance", "marital counseling", "improving communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:35:52"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # How a man can save a marriage. #rabbi #marriage #relationship #relationshiptips #shorts #short

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "love", "empowerment", "communication", "societal expectations", "personal growth", "emotional intelligence", "interpersonal skills", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:24"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Men already love us | Alison Armstrong

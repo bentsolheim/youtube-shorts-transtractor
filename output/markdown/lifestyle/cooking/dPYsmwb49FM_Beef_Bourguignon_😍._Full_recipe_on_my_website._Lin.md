@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["beef", "stew", "bourguignon", "french", "recipe", "cooking", "food", "lifestyle", "culinary"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:36:42"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Beef Bourguignon 😍. Full recipe on my website. Link in bio. #recipe

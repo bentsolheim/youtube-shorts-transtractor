@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["Jordan B Peterson", "personal growth", "parenting advice", "emotional healing", "wisdom", "inspiration", "self-improvement", "family dynamics", "positive mindset", "resilience"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:44:15"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

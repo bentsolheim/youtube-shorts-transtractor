@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "partner selection", "commitment", "emotional well-being", "red flags", "personal growth", "self-care", "dating advice", "love and romance", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:27:22"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # RUN If They Won’t Choose You | Jillian Turecki

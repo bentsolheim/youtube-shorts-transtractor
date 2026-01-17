@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["conflict management", "personal development", "communication skills", "argument strategies", "self-defense", "emotional control", "interpersonal relationships", "problem-solving", "assertiveness training", "mindfulness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:13:32"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # ❌ Stop Defending Yourself: Do THIS Instead

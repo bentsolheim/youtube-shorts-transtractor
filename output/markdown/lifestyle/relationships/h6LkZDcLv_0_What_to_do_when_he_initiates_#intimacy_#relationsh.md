@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "intimacy", "desire", "communication", "relationship dynamics", "sex and relationships", "self-improvement", "personal growth", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:09:48"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # What to do when he initiates #intimacy #relationshipadvice

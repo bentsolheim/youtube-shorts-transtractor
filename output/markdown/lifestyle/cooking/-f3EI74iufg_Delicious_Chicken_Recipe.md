@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["chicken recipe", "fried chicken", "parmesan chicken", "garlic chicken", "chicken with sauce", "easy chicken dinner", "fast feast", "cooking tutorial", "recipe video", "food and lifestyle"]
 transcript_sources: ["whisper_local"]
-processed_at: "2026-01-16T10:36:49"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Delicious Chicken Recipe

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["love", "relationships", "communication", "self-reflection", "personal growth", "psychology", "motivation", "Jordan Peterson", "life experiences"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:17:14"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Definition of True Love- Jordan Peterson #shorts #love #communication #honestreview #motivation

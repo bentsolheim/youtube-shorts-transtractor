@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender", "masculinity", "criticism", "emasculation", "provider role", "protective mode", "communication", "psychology", "social dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:48"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # This is Why He Stops Providing

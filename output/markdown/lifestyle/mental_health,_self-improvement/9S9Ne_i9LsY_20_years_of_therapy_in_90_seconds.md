@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health, self-improvement"
 tags: ["therapy", "mental health", "self-improvement", "trauma healing", "boundaries", "emotions", "self-worth", "nervous system", "personal growth", "self-awareness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 20 years of therapy in 90 seconds..

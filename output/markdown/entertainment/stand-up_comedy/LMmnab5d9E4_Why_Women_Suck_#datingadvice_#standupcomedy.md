@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "stand-up comedy"
 tags: ["women", "gender", "comedy", "stand-up", "controversial", "sexism", "misogyny", "dating advice", "offensive language", "provocative"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:24"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Women Suck #datingadvice #standupcomedy

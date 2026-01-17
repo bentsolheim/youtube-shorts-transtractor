@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage advice", "relationship tips", "communication in relationships", "intimacy in marriage", "saving a marriage", "strengthening relationships", "couples counseling", "relationship dynamics", "marital issues", "improving connection"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:20:36"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Stop Reliving Problems: 4 Rules to Save a Marriage

@@ -10,7 +10,7 @@ category: "business"
 subcategory: "entrepreneurship"
 tags: ["relationships", "marriage", "financial stability", "entrepreneurship", "dating behavior", "gender dynamics", "life choices", "personal finance", "lifestyle", "decision making"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:21:59"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Don't Be Like BILLY❌️

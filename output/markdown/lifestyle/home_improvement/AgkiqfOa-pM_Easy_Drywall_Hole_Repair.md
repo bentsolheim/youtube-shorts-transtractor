@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "home improvement"
 tags: ["drywall", "home repair", "home improvement", "DIY", "hole patching", "construction", "renovation", "home maintenance", "household tips", "tutorial"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:42:37"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Easy Drywall Hole Repair

@@ -10,7 +10,7 @@ category: "business"
 subcategory: "persuasion, influence"
 tags: ["persuasion", "influence", "identity", "body language", "communication", "psychology", "business strategy", "negotiation", "personal development", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:10:23"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Secret Trick That Changes Anyone’s Identity | Chase Hughes

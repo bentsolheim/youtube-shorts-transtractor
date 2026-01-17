@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "filmmaking"
 tags: ["russell crowe", "henry cavill", "acting", "filmmaking", "inspiration", "mentorship", "chance encounters", "proof of life", "gladiator"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:39:35"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Russell Shares the Story of Meeting Henry Cavill #shorts

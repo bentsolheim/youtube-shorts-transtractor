@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "marriage", "intimacy", "emotional connection", "regret", "life lessons", "personal story", "cherish time with loved ones", "maintaining relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:09:59"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # My Wife's Last Words Changed Everything... I Wasted 41 Years

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["online dating", "relationships", "interpersonal skills", "dating culture", "compatibility", "finding the right person", "relationship dynamics", "emotional intelligence", "connection", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:41:18"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Real Reason Dating Feels So Hard

@@ -10,7 +10,7 @@ category: "education"
 subcategory: "parenting"
 tags: ["parenting", "child development", "mental toughness", "self-esteem", "problem-solving", "overprotection", "independence", "resilience", "education"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:32:54"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # We are Raising Mentally Weak Children By Doing This

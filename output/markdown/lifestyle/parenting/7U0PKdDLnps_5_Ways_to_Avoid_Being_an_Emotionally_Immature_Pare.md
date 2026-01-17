@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["parenting", "emotional maturity", "emotional intelligence", "child development", "parent-child relationship", "emotion regulation", "family dynamics", "mental health", "personal growth", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:43:56"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 5 Ways to Avoid Being an Emotionally Immature Parent

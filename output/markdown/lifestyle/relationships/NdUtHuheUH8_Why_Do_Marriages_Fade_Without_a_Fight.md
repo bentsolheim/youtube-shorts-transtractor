@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationships", "marital decline", "relationship dynamics", "relationship maintenance", "marital growth", "relationship neglect", "marital complacency", "relationship advice", "lifestyle and relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:35:47"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Do Marriages Fade Without a Fight?

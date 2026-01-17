@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["fatherhood", "parenting advice", "new parents", "child development", "family dynamics", "Jordan Peterson", "parenting tips", "pregnancy", "childbirth", "infant care"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:36:14"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Best Advice for Soon-to-be Fathers | Jordan Peterson

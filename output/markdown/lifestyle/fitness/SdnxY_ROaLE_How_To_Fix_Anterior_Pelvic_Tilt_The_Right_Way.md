@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness"
 tags: ["anterior pelvic tilt", "posture correction", "weight training", "core strengthening", "glute activation", "postural alignment", "fitness tips", "exercise demonstration", "health and wellness", "physical therapy"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:31:27"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How To Fix Anterior Pelvic Tilt The Right Way

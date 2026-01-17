@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "motivation"
 tags: ["motivation", "discipline", "success", "life advice", "relationships", "interpersonal skills", "acceptance", "wisdom", "perspective", "inspiration"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:29"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # This is advice from an 80 year old #motivation #discipline #success #success

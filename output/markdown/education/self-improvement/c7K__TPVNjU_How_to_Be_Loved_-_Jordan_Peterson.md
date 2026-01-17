@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["self-help", "personal development", "relationship advice", "positive thinking", "Jordan Peterson", "motivation", "inspiration", "growth mindset", "emotional intelligence", "social skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:12:34"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How to Be Loved - Jordan Peterson

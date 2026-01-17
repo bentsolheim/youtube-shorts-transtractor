@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["bash", "shell", "process substitution", "command-line", "file management", "performance", "scripting", "unix", "linux", "terminal"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:17:24"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # extremely cool shell trick I did not know about

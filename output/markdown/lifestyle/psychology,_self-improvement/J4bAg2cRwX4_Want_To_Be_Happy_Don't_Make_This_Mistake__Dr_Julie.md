@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology, self-improvement"
 tags: ["happiness", "self-improvement", "psychology", "environment", "toxic", "well-being", "long-term", "short-term", "breaks", "psychologist"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:20:51"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Want To Be Happy? Don't Make This Mistake | Dr Julie

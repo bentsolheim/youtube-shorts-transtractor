@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage advice", "relationship tips", "communication in relationships", "happy couples", "saying what your partner wants to hear"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:43:27"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Secrets to a Happy Marriage: Say What They Want to Hear! #shorts

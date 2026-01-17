@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["thanksgiving", "turkey", "recipe", "spatchcock", "dry brine", "compound butter", "roasting", "carving", "cooking tutorial", "holiday meal"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:46:29"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Perfect Thanksgiving Turkey

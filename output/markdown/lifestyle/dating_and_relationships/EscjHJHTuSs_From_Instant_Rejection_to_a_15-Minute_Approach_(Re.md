@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating and relationships"
 tags: ["dating advice", "social skills", "flirting techniques", "approach anxiety", "coach kyle", "in-field coaching", "relationship building", "pickup artistry", "confidence building", "dating life optimization"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:11:50"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # From Instant Rejection to a 15-Minute Approach (Real Footage)

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "marriage", "sex", "intimacy", "male sexuality", "female sexuality", "consent", "communication", "cultural narratives", "relationship advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:24:53"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 5 Lies About Men and Sex That Are Destroying Your Marriage

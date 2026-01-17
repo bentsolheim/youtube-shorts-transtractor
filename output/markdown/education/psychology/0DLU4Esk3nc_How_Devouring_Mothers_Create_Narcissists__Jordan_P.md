@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology"
 tags: ["psychology", "personality disorders", "child development", "parenting", "narcissism", "devouring mothers", "Jordan Peterson"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:35:05"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # How Devouring Mothers Create Narcissists | Jordan Peterson

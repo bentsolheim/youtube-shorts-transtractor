@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "love life", "relationship investment", "avoiding heartbreak", "emotional intelligence", "dating tips", "personal growth", "motivational", "self-improvement", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:40:24"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The One Mistake Ruining Your Love Life #relationshipadvice #love #motivation

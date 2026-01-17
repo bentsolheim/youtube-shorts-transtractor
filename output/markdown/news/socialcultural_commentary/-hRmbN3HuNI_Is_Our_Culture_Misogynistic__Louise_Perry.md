@@ -10,7 +10,7 @@ category: "news"
 subcategory: "social/cultural commentary"
 tags: ["misogyny", "gender", "culture", "bias", "women\u0027s status", "social commentary", "psychology", "feminism", "gender equality", "societal norms"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:27:51"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Is Our Culture Misogynistic? | Louise Perry

@@ -10,7 +10,7 @@ category: "science"
 subcategory: "biology"
 tags: ["animal domestication", "fox breeding experiment", "domestication syndrome", "human evolution", "self-domestication", "biological anthropology", "evolutionary biology", "genetics", "morphological changes", "Richard Wrangham"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:42:02"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # A Russian scientist domesticated foxes, and revealed something amazing | Richard Wrangham

@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["python", "programming", "developer personalities", "language comparisons", "programming communities", "software development", "technology trends", "diversity in tech", "programming languages", "software engineering"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:22:09"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Python People

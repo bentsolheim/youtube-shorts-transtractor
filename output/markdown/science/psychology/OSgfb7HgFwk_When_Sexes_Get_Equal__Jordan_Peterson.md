@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["gender differences", "personality traits", "agreeableness", "neuroticism", "gender equality", "Scandinavian countries", "cross-cultural psychology", "genetic expression", "environmental factors"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:35:58"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # When Sexes Get Equal | Jordan Peterson

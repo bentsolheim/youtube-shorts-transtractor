@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["love advice", "relationships", "difficult choices", "honesty in relationships", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:28:23"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 💔 The Hard Thing Is Usually the Loving Thing 💔

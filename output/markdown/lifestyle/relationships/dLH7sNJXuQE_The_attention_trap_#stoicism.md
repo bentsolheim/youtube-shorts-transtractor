@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "social media", "attention-seeking", "trust", "respect", "loyalty", "validation", "digital age", "personal boundaries", "stoicism"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:08:54"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The attention trap #stoicism

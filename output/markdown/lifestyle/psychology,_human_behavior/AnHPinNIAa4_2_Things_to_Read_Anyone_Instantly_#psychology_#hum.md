@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology, human behavior"
 tags: ["psychology", "human behavior", "reading people", "relationships", "personality analysis", "character traits", "emotional intelligence", "self-improvement", "interpersonal skills", "critical thinking"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:40:15"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 2 Things to Read Anyone Instantly #psychology #humanbehavior #readingpeople #relationships

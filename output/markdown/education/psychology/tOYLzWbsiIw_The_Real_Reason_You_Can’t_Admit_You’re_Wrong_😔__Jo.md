@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology"
 tags: ["psychology", "cognitive biases", "ego", "pride", "admitting mistakes", "personal growth", "self-improvement", "Jordan Peterson", "philosophy"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:41:09"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Real Reason You Can’t Admit You’re Wrong 😔 | Jordan B. Peterson

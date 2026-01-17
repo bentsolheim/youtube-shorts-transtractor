@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "health, fitness"
 tags: ["neck pain", "headache relief", "neck exercises", "cervical spine", "thoracic spine", "mobility", "health tips", "fitness tutorial", "wellness", "calisthenics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:29:23"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Eliminate neck pain and headaches

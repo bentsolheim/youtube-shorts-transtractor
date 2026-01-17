@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["dating", "relationships", "commitment", "gender dynamics", "sexual dynamics", "relationship strategies", "modern dating", "dating advice", "relationship advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:09:03"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Women must work for commitment

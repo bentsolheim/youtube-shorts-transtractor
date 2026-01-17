@@ -10,7 +10,7 @@ category: "education"
 subcategory: "parenting"
 tags: ["parenting", "child development", "socialization", "discipline", "Jordan Peterson", "childhood", "social skills", "peer acceptance", "child-rearing", "family"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:33:34"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Your Job As A Parent | Jordan Peterson

@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["psychology", "cognitive biases", "emotional regulation", "identity", "personal development", "ChatGPT", "mental health", "self-awareness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:38:08"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The most brutal truth in psychology… According to ChatGPT, all of these hit hard and remind me of ma

@@ -10,7 +10,7 @@ category: "education"
 subcategory: "parenting"
 tags: ["parenting", "admitting mistakes", "child-parent relationship", "family dynamics", "personal growth", "responsibility", "communication", "education", "psychology", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:21:55"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Can Admitting Mistakes Make You a Better Parent?

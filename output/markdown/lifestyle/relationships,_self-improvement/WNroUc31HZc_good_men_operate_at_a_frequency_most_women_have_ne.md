@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, self-improvement"
 tags: ["masculinity", "emotional maturity", "relationship dynamics", "relationship compatibility", "emotional intelligence", "self-improvement", "relationship advice", "gender differences", "emotional regulation", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:10:29"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # good men operate at a frequency most women have never experienced… #motivationalquotes 

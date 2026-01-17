@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["self-improvement", "motivation", "personal growth", "self-acceptance", "contentment", "pressure to succeed", "lifestyle", "mental health", "mindset", "inspirational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:28:14"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # You’re Going To Be Great, But You Don’t Need To Be Great

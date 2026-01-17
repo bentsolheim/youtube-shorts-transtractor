@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["cookie magic", "shorts", "parody", "humor", "social media", "viral content", "entertainment", "comedy", "food tricks"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:36:33"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Insane COOKIE MAGIC Trick 🤯🍪 #shorts @juliet_smxll

@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "artificial intelligence, programming, software development"
 tags: ["google antigravity", "ai coding", "ai-assisted programming", "software development automation", "ai development tools", "technology review", "programming tools", "artificial intelligence", "cursor ai", "gemini 3 pro"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:30:57"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How to Get Started With Google Antigravity: Beginner Guide

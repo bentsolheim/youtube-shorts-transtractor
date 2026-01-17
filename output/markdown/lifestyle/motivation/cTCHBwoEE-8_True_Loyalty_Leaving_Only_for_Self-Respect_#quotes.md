@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "motivation"
 tags: ["motivation", "life advice", "self-respect", "personal growth", "decision-making", "relationships", "career", "quotes", "inspirational", "SoulSwift"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:48:35"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # True Loyalty: Leaving Only for Self-Respect #quotes #life #motivation

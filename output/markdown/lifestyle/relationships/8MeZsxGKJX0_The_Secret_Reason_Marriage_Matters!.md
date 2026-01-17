@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationships", "oneness", "unity", "self-identity", "aloneness", "personal growth", "lifestyle", "family", "Rabbi Manis Friedman"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:46:13"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The Secret Reason Marriage Matters!

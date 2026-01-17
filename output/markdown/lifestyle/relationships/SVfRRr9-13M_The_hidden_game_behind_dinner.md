@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "communication", "decision-making", "dinner", "power dynamics", "emotional labor"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The hidden game behind dinner

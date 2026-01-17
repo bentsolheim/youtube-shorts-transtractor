@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["narcissism", "manipulation", "emotional intelligence", "conflict resolution", "psychology", "self-improvement", "communication skills", "interpersonal relationships", "mental health", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:11:28"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The "Narcissist Off Switch" That Disarms Anyone Instantly | Chase Hughes

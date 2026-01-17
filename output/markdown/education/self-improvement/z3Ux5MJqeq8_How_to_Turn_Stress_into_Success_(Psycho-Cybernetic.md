@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["stress", "success", "Psycho-Cybernetics", "Maxwell Maltz", "self-improvement", "mindset", "personal growth", "mental health", "performance", "motivation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:01"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How to Turn Stress into Success (Psycho-Cybernetics by Maxwell Maltz)

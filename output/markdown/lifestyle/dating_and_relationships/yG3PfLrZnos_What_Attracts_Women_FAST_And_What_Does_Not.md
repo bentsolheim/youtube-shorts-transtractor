@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating and relationships"
 tags: ["dating advice", "relationship dynamics", "female attraction", "male competence", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:21:46"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # What Attracts Women FAST And What Does Not

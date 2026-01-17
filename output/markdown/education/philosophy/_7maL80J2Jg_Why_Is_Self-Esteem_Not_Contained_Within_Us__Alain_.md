@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["self-esteem", "self-perception", "interpersonal relationships", "human nature", "philosophy", "Alain de Botton", "psychology", "personal development", "social dynamics", "self-awareness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Is Self-Esteem Not Contained Within Us? | Alain de Botton

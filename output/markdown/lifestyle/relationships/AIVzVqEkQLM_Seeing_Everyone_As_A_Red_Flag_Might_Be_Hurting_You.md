@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "communication", "self-improvement", "personal growth", "interpersonal dynamics", "compromise", "patience", "modesty", "red flags", "self-righteousness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:10:39"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Seeing Everyone As A Red Flag Might Be Hurting You | Alain de Botton

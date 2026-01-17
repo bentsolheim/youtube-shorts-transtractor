@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal growth"
 tags: ["personal development", "masculinity", "resilience", "vulnerability", "self-improvement", "human experience", "mental health", "emotional growth", "authenticity", "overcoming challenges"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:38:23"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 🌧️ The Beauty in a Broken Man 🌧️

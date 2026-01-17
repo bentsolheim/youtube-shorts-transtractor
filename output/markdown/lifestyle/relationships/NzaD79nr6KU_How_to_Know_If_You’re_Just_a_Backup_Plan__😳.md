@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "commitment", "backup plan", "dating advice", "personal growth", "self-worth", "emotional intelligence", "healthy mindset", "motivational", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:12:55"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How to Know If You’re Just a Backup Plan ? 😳

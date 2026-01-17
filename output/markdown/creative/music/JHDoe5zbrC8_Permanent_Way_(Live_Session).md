@@ -10,7 +10,7 @@ category: "creative"
 subcategory: "music"
 tags: ["Charlie Cunningham", "live session", "acoustic guitar", "singer-songwriter", "folk music", "personal journey", "impermanence", "emotional expression", "creative performance", "musical artistry"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:17:37"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Permanent Way (Live Session)

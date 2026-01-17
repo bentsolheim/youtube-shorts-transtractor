@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "communication skills", "receiving", "giving", "self-improvement", "dating", "romantic relationships", "personal development", "interpersonal skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:17:28"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Both men and women suck at receiving | Alison Armstrong

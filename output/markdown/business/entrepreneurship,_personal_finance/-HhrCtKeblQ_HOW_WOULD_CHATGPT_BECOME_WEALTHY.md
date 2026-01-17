@@ -10,7 +10,7 @@ category: "business"
 subcategory: "entrepreneurship, personal finance"
 tags: ["chatgpt", "financial advice", "personal finance", "investing", "skill development", "startups", "entrepreneurship", "ai trends", "wealth building", "career advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # HOW WOULD CHATGPT BECOME WEALTHY?

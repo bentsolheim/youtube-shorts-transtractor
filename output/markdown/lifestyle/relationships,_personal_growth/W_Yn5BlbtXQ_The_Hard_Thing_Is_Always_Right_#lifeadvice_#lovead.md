@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, personal growth"
 tags: ["life advice", "love advice", "relationships", "hard choices", "personal growth", "decision making", "honesty", "doing the right thing", "self-improvement", "relationship tips"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:27:37"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Hard Thing Is Always Right #lifeadvice #loveadvice #relationships #hardchoices

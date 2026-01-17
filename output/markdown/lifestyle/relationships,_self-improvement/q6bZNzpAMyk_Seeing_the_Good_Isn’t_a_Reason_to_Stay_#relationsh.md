@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, self-improvement"
 tags: ["relationship advice", "healing", "self-love", "toxic relationships", "emotional wellbeing", "personal growth", "interpersonal dynamics", "healthy boundaries", "self-awareness", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Seeing the Good Isn’t a Reason to Stay #relationshipadvice #healing #selflove

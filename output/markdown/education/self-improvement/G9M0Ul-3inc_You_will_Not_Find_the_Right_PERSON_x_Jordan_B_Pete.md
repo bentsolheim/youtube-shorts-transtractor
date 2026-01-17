@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["relationships", "self-improvement", "personal growth", "compatibility", "jordan peterson", "dating advice", "finding the right partner"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:16:08"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # You will Not Find the Right PERSON x Jordan B Peterson

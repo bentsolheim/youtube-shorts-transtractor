@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationships", "respect", "love", "divorce", "trust", "communication", "conflict resolution", "personal development", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:45:59"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # What Happens When Respect Is Lost in Marriage?

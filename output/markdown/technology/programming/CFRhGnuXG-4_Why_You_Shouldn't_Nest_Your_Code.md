@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["code nesting", "code indentation", "code refactoring", "code readability", "code maintainability", "programming best practices", "linux kernel", "software development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:17:18"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why You Shouldn't Nest Your Code

@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology"
 tags: ["child safety", "parenting", "psychology", "human behavior", "family dynamics", "abuse prevention", "step-families", "risk factors", "evolutionary psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:35:09"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The #1 Warning Sign in Families #childsafety #parenting #psychology #humanbehavior

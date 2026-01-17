@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "communication", "truth-telling", "societal expectations", "motivation", "self-improvement", "personal growth", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:11:00"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Women Reject Men's Truths  #podwork #motivation #relationship #couple #marriage #relationship

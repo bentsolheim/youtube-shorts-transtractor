@@ -10,7 +10,7 @@ category: "education"
 subcategory: "religion"
 tags: ["marriage", "husband", "Torah", "Jewish", "family", "relationships", "gender roles", "religious values", "caregiving", "giving"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:30:50"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # How Torah Defines a Great Husband!

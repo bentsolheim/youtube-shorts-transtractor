@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development, relationships"
 tags: ["self-love", "relationships", "personal development", "therapy", "self-acceptance", "partner dynamics", "balance in relationships", "introspection", "personal growth", "marriage"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:11:19"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # He Likes You More Than You Like Yourself 💛

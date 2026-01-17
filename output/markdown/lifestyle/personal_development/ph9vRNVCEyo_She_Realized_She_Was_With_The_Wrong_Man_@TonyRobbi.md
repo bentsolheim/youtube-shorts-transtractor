@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["masculinity", "gender roles", "personal development", "family values", "sacrifice", "tony robbins", "inspirational", "relationships", "life lessons", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:16:03"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # She Realized She Was With The Wrong Man @TonyRobbinsLive 

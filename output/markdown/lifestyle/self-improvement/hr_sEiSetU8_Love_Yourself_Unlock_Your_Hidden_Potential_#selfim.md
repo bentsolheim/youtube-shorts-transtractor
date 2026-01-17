@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["self-love", "self-improvement", "personal growth", "self-acceptance", "positive mindset", "motivation", "self-confidence", "personal development", "lifestyle", "inspirational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:49:18"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Love Yourself: Unlock Your Hidden Potential #selfimprovement

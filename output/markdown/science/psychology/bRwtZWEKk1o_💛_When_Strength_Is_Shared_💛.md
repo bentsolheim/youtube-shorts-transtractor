@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["religion", "spirituality", "addiction recovery", "personal growth", "psychology", "self-control", "habit breaking", "higher power", "transcendence", "self-destruction"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 💛 When Strength Is Shared 💛

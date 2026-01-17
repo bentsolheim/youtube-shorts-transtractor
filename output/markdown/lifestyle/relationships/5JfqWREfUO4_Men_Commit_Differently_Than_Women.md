@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["gender differences", "relationships", "partner selection", "complementary strengths", "male perspective", "commitment", "interpersonal dynamics", "psychology", "social dynamics", "human behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:33:30"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Men Commit Differently Than Women

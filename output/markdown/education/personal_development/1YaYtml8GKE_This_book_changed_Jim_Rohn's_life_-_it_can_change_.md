@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["personal development", "self-education", "think and grow rich", "napoleon hill", "jim rohn", "entrepreneurship", "mindset", "success principles", "book recommendations", "motivational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # This book changed Jim Rohn's life - it can change yours too!

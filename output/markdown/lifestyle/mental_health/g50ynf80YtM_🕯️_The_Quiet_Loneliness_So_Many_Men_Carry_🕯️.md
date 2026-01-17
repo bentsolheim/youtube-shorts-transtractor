@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["men\u0027s mental health", "masculinity", "loneliness", "emotional support", "male friendships", "gender and identity", "mental health awareness", "personal growth", "societal norms", "vulnerability"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:26:36"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 🕯️ The Quiet Loneliness So Many Men Carry 🕯️

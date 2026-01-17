@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["avoidant personality", "relationship patterns", "attachment styles", "breakups", "dating advice", "relationships", "psychology", "human behavior", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Avoidants Leave Then Always Come Back

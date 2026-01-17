@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["Jordan Peterson", "personal development", "goal setting", "self-improvement", "life planning", "relationship advice", "career advice", "education", "motivational", "wisdom"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:30:39"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

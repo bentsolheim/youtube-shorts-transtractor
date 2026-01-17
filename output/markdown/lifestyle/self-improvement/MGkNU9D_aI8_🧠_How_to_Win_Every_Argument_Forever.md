@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["argument strategies", "winning debates", "persuasion techniques", "emotional intelligence", "interpersonal skills", "self-improvement", "communication tips", "conflict management", "discussion tactics", "debate skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 🧠 How to Win Every Argument Forever

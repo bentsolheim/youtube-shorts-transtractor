@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["confidence", "self-belief", "self-talk", "inner voice", "childhood experiences", "personal growth", "self-improvement", "mindset", "subconscious behaviors", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Real Reason You Don't Have Confidence | Chase Hughes

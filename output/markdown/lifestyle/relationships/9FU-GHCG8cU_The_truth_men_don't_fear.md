@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "dating", "attraction", "communication", "gender differences", "social norms", "romantic preferences", "interpersonal dynamics", "lifestyle", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:22:25"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The truth men don't fear

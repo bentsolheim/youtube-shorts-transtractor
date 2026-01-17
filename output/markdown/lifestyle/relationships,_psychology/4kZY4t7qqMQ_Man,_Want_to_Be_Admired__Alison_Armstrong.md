@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, psychology"
 tags: ["gender differences", "relationships", "male psychology", "admiration", "complementary strengths", "romantic partnerships", "lifestyle", "psychology", "dating", "interpersonal dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:25:01"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Man, Want to Be Admired | Alison Armstrong

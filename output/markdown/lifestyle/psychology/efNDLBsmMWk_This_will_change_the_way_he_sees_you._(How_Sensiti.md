@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["gender differences", "criticism", "sensitivity", "communication", "relationships", "psychology", "behavior", "perception", "gender dynamics", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:08:47"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # This will change the way he sees you. (How Sensitive We are to Criticism)

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "intimacy", "communication", "vulnerability", "complacency", "resentment", "unmet needs", "sexual intimacy", "relationship advice", "relationship dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:33:39"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 4 things that kill intimacy in a relationship …#shorts

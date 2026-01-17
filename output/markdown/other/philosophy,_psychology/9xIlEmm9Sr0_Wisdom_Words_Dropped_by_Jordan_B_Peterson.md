@@ -10,7 +10,7 @@ category: "other"
 subcategory: "philosophy, psychology"
 tags: ["Jordan B Peterson", "philosophy", "psychology", "mother-infant relationship", "worship", "society", "rebellion", "life essence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:28:33"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

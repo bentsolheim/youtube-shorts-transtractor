@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness, yoga"
 tags: ["yoga", "forward fold", "mobility", "flexibility", "seated yoga", "yoga tutorial", "yoga tips", "yoga skills", "dafna flows", "flux yoga"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:41:52"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Unlock your forward fold in 5 easy steps! #mobility #yogaskills #seatedyoga #yogatips

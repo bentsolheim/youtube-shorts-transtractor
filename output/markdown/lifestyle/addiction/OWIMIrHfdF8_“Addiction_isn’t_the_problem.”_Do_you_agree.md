@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "addiction"
 tags: ["addiction", "alcoholism", "purpose", "fulfillment", "abstinence", "prohibition", "enjoyment", "excitement", "lifestyle", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:36:54"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # “Addiction isn’t the problem.” Do you agree?

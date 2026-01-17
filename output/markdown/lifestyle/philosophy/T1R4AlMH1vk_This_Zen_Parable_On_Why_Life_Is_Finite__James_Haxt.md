@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "philosophy"
 tags: ["zen philosophy", "parable", "acceptance", "impermanence", "joy", "loss", "change", "equanimity", "mindfulness", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:22:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # This Zen Parable On Why Life Is Finite | James Haxton

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "happiness", "relationships", "divorce", "personal autonomy", "connection", "well-being", "research", "psychology", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:13:16"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Marriage Doesn’t Equal Happiness 😳

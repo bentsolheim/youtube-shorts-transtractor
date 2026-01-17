@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["personal development", "resilience", "integrity", "adversity", "mindset", "Jordan Peterson", "inspiration", "motivation", "life advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Lose This, and You Lose Everything - Jordan Peterson

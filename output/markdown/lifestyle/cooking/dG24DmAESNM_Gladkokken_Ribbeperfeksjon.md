@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["pork ribs", "Christmas cooking", "crispy skin", "sauce making", "festive presentation", "holiday recipes", "cooking tutorial", "food video", "Norwegian cuisine", "Munkholm Christmas beer"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:16:53"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Gladkokken: Ribbeperfeksjon

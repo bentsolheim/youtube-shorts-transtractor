@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["sex differences", "gender psychology", "feminism", "sexual disenchantment", "sexual attitudes", "sex work", "sexual harassment", "gender studies"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:12:46"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Big Lie About Sex - Louise Perry

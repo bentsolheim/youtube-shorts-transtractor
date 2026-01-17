@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "dating", "men", "emotional maturity", "self-control", "respect", "boundaries", "communication", "psychology", "masculinity"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:18:51"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Then wonder why he walked away without a fight 🤷‍♂️ #relationshiptiktok #datingtips #MentalHealth

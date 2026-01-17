@@ -10,7 +10,7 @@ category: "science"
 subcategory: "biology"
 tags: ["testosterone", "hormones", "relationship", "marriage", "divorce", "parenting", "biology", "human behavior", "gender studies", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:32:22"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The SHOCKING Reason Men Change After Divorce 👀

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology, dating"
 tags: ["psychology", "dating", "relationships", "human emotions", "self-worth", "personal development", "philosophy of love", "emotional intelligence", "interpersonal dynamics", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:46:55"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Love Confuses And Completes Us #psychology #dating

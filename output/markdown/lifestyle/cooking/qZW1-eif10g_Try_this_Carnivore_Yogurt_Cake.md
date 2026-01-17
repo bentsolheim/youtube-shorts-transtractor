@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["yogurt cake", "protein-rich dessert", "sugar-free baking", "gluten-free baking", "healthy cake recipe", "easy dessert", "high-protein cake", "chilled cake", "baking with Greek yogurt", "carnivore diet recipe"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:43:51"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Try this Carnivore Yogurt Cake

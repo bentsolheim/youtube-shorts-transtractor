@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "health, fitness"
 tags: ["posture", "hunchback", "double chin", "rounded shoulders", "forward-leaning head", "exercises", "health", "fitness", "daily routine"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:31:02"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Goodbye bad posture - by: michaeldean2.0

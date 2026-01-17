@@ -10,7 +10,7 @@ category: "business"
 subcategory: "negotiation"
 tags: ["negotiation", "power dynamics", "conflict resolution", "composure", "interpersonal skills", "business strategy", "personal development", "psychology", "social dynamics", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:08:41"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Someone Who Cares Less ALWAYS Wins | Chase Hughes

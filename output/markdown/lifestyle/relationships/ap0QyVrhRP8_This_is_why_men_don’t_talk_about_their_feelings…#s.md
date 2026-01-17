@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["gender norms", "emotional expression", "masculinity", "relationships", "communication", "psychology", "sociology", "social norms", "men\u0027s mental health", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:29"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # This is why men don’t talk about their feelings…#shorts

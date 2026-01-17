@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "artificial intelligence"
 tags: ["artificial intelligence", "machine learning", "ai progress", "scaling", "pre-training", "research and development", "technological trends", "ilya sutskever", "ai research"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:24:41"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Era of Easy AI Progress Is Ending - Ilya Sutskever

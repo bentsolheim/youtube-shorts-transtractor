@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["recipe", "high-protein lunch", "quick lunch", "tuna", "boiled eggs", "cucumber", "pesto dressing", "homemade lunch", "simple meal ideas", "healthy eating"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:47:05"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 1-Bowl Lunch  #recipe  #highproteinlunch  #quicklunch

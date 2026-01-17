@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, self-improvement"
 tags: ["relationships", "emotional needs", "authenticity", "gender dynamics", "self-improvement", "Tony Robbins", "motivational speaker", "love", "motivation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:23:19"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # He Needs Love #motivation #love #tonyrobbins #motivationalspeaker

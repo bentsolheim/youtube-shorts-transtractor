@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["goal setting", "personal development", "self-improvement", "motivation", "growth mindset", "Jordan Peterson", "life advice", "achievement", "progress", "challenge"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:45:43"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

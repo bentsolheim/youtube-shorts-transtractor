@@ -10,7 +10,7 @@ category: "news"
 subcategory: "immigration"
 tags: ["immigration", "healthcare", "NHS", "medical education", "doctor shortage", "workforce development", "brain drain", "ethics", "public policy", "jimmy carr"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:20:56"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Are We Importing Doctors? - Jimmy Carr

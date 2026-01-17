@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["narcissism", "gaslighting", "toxic people", "mental health", "conflict resolution", "self-care", "personal development", "psychology", "interpersonal relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:45:14"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 3 Phrases That DESTROY a Narcissist 😱 #NarcissistExposed #ToxicPeople #narcissism #gaslighting

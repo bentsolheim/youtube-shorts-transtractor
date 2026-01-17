@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["comedy", "relationship", "argument", "insults", "hamster", "shorts", "reels", "couple"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:32:31"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # you fight like a hamster 😭#love #shorts #reels #ytshorts #fypシ #yt #couple

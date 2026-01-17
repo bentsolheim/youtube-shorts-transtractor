@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["fatherhood", "emotional health", "mental health", "parenting", "father-child relationships", "masculinity", "vulnerability", "family dynamics", "personal growth", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Many fathers hold pain inside so their families never have to feel it.

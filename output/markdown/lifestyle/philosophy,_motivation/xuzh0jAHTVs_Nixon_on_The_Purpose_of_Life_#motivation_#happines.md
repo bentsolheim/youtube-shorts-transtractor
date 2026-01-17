@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "philosophy, motivation"
 tags: ["nixon", "purpose", "motivation", "happiness", "philosophy", "retirement", "meaning of life", "struggle", "goal-setting"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:21:20"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Nixon on The Purpose of Life #motivation #happiness #live

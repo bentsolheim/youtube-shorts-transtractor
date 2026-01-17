@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "partnership", "communication", "forgiveness", "conflict resolution", "wisdom", "philosophy", "personal growth", "self-improvement", "interpersonal skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # we are partners not opponent s#philosophy #wisdom #relationship$

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["motivation", "mindset", "success", "emotional intelligence", "personal development", "self-improvement", "empathy", "resilience", "hurt people hurt people", "understanding behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:06"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # You’re just looking at an wounded child that never Really healed... #motivation #mindset #Success

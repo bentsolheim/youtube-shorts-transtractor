@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness"
 tags: ["glutes", "low back pain", "hip extension", "split squat", "step-down", "exercise", "fitness", "strength training", "mobility", "rehabilitation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:46:39"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Weak Glutes = Low Back Pain

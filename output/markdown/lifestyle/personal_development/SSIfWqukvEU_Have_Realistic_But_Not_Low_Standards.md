@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["relationship advice", "personal growth", "self-improvement", "dating standards", "romantic relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:13:55"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Have Realistic But Not Low Standards

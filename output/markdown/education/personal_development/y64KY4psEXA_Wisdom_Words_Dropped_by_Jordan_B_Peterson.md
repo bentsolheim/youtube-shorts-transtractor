@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["Jordan B. Peterson", "personal development", "growth mindset", "death and rebirth", "learning and change", "wisdom", "motivational", "self-improvement", "life philosophy", "human nature"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:46:18"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

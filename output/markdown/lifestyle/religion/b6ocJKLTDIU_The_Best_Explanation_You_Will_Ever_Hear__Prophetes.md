@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "religion"
 tags: ["gender roles", "religion", "biblical beliefs", "men and women", "capacity and responsibility", "rain analogy", "supporting role", "prophetess", "Christianity"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:24:36"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Best Explanation You Will Ever Hear | Prophetess Maggie Elias ✝️

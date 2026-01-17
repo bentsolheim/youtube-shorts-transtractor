@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement, psychology"
 tags: ["narcissism", "self-help", "therapy", "accountability", "personal responsibility", "psychology", "gender dynamics", "societal trends", "mental health", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:31:57"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Is Every Man Narcissist In 2025?

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology, self-improvement"
 tags: ["psychology", "self-improvement", "personal development", "childhood experiences", "desire for fame", "coping mechanisms", "self-awareness", "personal growth", "Alain De Botton"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:20:14"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # What Your Desires Now Could Say About Your Past | Alain De Botton

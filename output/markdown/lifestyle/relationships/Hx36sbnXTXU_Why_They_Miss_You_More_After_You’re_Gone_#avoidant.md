@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["avoidant attachment", "anxious attachment", "relationships", "breakups", "attachment styles", "emotional intimacy", "relationship dynamics", "relationship patterns", "post-breakup behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:39:28"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why They Miss You More After You’re Gone #avoidant #attachment #anxiousattachment  #relationships

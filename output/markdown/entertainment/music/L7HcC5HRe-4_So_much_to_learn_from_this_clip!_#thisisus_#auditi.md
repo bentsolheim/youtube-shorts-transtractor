@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["music", "auditions", "talent", "discrimination", "body positivity", "resilience", "music industry", "vocal performance", "self-confidence", "This Is Us"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:39:40"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # So much to learn from this clip! #thisisus #auditions #changeyourmindsetchangeyourlife #vocaltruth

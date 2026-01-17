@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["self-help", "personal development", "life advice", "mental health", "physical health", "relationships", "decision-making", "goal-setting", "Mark Manson", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:43:32"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # 20 Rules for a Better Life

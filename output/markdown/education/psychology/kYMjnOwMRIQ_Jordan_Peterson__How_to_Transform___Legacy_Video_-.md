@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology"
 tags: ["personality", "psychology", "self-improvement", "moral philosophy", "temperament", "narrative cognition", "transformation", "being and becoming", "value structures"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:31:08"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Jordan Peterson | How to Transform _ Legacy Video -

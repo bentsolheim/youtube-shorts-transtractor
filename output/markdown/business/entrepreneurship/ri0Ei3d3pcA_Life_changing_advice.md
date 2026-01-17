@@ -10,7 +10,7 @@ category: "business"
 subcategory: "entrepreneurship"
 tags: ["motivation", "self-improvement", "entrepreneurship", "goal-setting", "personal development", "initiative", "responsibility", "dreams", "business planning", "action-oriented"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:45:34"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Life changing advice

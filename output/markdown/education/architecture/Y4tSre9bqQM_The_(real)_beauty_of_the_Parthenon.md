@@ -10,7 +10,7 @@ category: "education"
 subcategory: "architecture"
 tags: ["parthenon", "ancient greece", "architecture", "golden ratio", "optical illusion", "construction", "engineering", "design principles", "myth debunking", "education"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:45:29"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # The (real) beauty of the Parthenon

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "balance", "attention", "independence", "purpose", "codependency", "intimacy", "dynamics", "lifestyle", "advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:20:46"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # When Too Much Attention Becomes a Problem

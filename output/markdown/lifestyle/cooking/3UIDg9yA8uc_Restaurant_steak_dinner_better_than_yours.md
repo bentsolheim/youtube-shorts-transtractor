@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["steak dinner", "cooking techniques", "Brussel sprouts", "home cooking", "restaurant-quality", "pan searing", "dry brining", "deglazing", "beef fat", "flavor development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:47:30"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Restaurant steak dinner better than yours?

@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming, AI/ML"
 tags: ["motion graphics", "animation", "AI", "Claude Opus", "Remotion", "React", "video editing", "no-code", "prototyping", "visualization"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:27:17"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Crazy Simple: Motion Graphics with Claude Opus 4.5

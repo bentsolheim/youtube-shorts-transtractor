@@ -10,7 +10,7 @@ category: "news"
 subcategory: "social issues"
 tags: ["fatherlessness", "inequality", "boys", "incarceration", "depression", "family dynamics", "social issues", "gender differences", "parenting", "societal trends"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:28:48"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Is Fatherlessness The Real Inequality? | Tucker Carlson

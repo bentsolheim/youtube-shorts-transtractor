@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["avoidant attachment", "relationship dynamics", "emotional intimacy", "commitment issues", "relationship readiness", "relationship advice", "mental health", "personal growth", "self-awareness", "interpersonal skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:14:22"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Part 29 | 5 Signs They’re Not Ready For Love  #avoidantattachment  #shorts #Y.S #dismissiveavoidant

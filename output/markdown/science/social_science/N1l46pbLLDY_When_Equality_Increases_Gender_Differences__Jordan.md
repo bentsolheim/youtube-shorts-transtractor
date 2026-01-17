@@ -10,7 +10,7 @@ category: "science"
 subcategory: "social science"
 tags: ["gender studies", "social science", "equality", "opportunity", "outcomes", "Scandinavia", "policy", "Jordan Peterson"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:32:18"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # When Equality Increases Gender Differences | Jordan Peterson

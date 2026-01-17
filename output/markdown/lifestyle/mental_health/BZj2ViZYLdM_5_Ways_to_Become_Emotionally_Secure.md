@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["emotional intelligence", "mental health", "personal development", "psychology", "self-improvement", "therapy", "coping strategies", "resilience", "emotional regulation", "mindset"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # 5 Ways to Become Emotionally Secure

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["men", "care", "relationships", "caregiving", "appreciation", "fulfillment", "family", "parenting", "emotional needs", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:19:19"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Men care deeply about the needs of the people they love | Alison Armstrong

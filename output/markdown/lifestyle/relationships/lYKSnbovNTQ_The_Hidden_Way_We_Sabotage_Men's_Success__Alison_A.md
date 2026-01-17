@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "authenticity", "vulnerability", "communication", "gender roles", "men\u0027s success", "partnership", "interpersonal dynamics", "self-awareness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:10:56"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Hidden Way We Sabotage Men's Success | Alison Armstrong

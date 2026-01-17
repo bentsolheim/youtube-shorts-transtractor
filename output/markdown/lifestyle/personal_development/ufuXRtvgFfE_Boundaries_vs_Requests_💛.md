@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["boundaries", "requests", "communication", "parenting", "personal development", "conflict resolution", "emotional intelligence", "self-advocacy", "self-awareness", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Boundaries vs Requests 💛

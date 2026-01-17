@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["personal development", "self-improvement", "guilt", "shame", "self-forgiveness", "self-compassion", "emotional intelligence", "mindset", "leadership", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:22:39"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # ❌ Stop Believing Guilt Makes You a Good Person!

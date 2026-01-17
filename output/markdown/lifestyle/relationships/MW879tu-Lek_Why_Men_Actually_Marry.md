@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "marriage", "gender dynamics", "male perspectives", "partner selection", "complementary strengths", "love and marriage"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:11:04"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Men Actually Marry.

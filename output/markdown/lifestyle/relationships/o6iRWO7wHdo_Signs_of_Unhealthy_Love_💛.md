@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "love and mental health", "unhealthy love", "relationship red flags", "self-improvement", "personal growth", "healthy relationships", "emotional wellbeing", "relationship dynamics", "relationship psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:48:53"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Signs of Unhealthy Love 💛

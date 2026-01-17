@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["persian", "iran", "breakfast", "scrambled eggs", "recipe", "cooking tutorial", "food", "lifestyle", "kitchen"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:37:06"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # persian scrambled eggs 🍳🍅 #recipe #recipes #breakfast #breakfastrecipe #persian #iran

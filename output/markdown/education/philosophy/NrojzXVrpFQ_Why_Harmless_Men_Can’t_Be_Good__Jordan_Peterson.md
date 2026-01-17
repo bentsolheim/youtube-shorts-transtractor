@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["jordan peterson", "philosophy", "morality", "virtue", "violence", "self-control", "power", "weakness", "strength", "goodness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:22:55"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why Harmless Men Can’t Be Good | Jordan Peterson

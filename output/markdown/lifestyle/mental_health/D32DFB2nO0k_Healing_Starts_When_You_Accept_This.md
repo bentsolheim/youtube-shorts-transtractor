@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["emotional healing", "breakup advice", "self-talk", "personal growth", "mental wellness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:42:48"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Healing Starts When You Accept This

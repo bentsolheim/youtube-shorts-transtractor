@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["rag\u00f9", "Italian cuisine", "cooking tutorial", "chef techniques", "meat sauce", "soffritto", "umami", "slow-cooking", "dairy in sauces", "flavor development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # The Best Ragu You’ll Ever Make

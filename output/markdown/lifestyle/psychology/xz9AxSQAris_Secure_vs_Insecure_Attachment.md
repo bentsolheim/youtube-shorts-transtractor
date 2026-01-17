@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["attachment theory", "psychology", "interpersonal relationships", "emotional intelligence", "self-improvement", "personal growth", "mental health", "secure attachment", "insecure attachment", "communication skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:33:25"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Secure vs Insecure Attachment

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["stovetop brownie", "nutella brownie", "no-bake brownie", "quick brownie recipe", "easy brownie recipe", "camping brownies", "RV cooking", "convenient baking", "stovetop dessert", "hazelnut spread recipes"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:46:23"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Stovetop brownie !

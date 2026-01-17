@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["motivation", "self-improvement", "personal development", "mindset", "Jordan B Peterson", "inspirational", "self-worth", "potential", "overcoming challenges", "transformational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:31:32"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Motivation Dropped by Jordan B Peterson

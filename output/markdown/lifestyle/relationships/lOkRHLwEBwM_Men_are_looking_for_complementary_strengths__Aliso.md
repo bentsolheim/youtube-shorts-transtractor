@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender differences", "complementary strengths", "partner selection", "personal growth", "self-improvement", "dating", "mating", "marriage"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:14:37"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Men are looking for complementary strengths | Alison Armstrong

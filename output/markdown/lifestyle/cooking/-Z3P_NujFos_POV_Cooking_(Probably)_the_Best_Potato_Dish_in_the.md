@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["potato dish", "pommes boulanger", "caramelized onions", "layered baking", "cartouche technique", "french cooking", "comfort food", "sunday dinner", "potato recipe", "chef tips"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:20:04"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # POV: Cooking (Probably) the Best Potato Dish in the World

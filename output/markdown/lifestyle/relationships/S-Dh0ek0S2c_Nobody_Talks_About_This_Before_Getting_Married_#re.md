@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "marriage", "love", "vulnerability", "masculinity", "individualism", "long-term relationships", "modern couples", "relationship dynamics", "relationship cherishing"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:08:37"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Nobody Talks About This Before Getting Married #relationshipadvice #marriage

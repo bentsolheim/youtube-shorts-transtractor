@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["anxiety", "mental health", "therapy", "coping strategies", "acceptance", "emotional regulation", "self-help", "personal development", "psychology", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:48:44"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # How to Actually Get Rid of Your Anxiety

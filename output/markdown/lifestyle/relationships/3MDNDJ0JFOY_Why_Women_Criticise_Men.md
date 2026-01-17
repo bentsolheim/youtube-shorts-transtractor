@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["gender differences", "criticism", "relationships", "self-esteem", "communication", "psychology", "sociology", "personal development", "male-female dynamics", "social behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:40:20"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Why Women Criticise Men

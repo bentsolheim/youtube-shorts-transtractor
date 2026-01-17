@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["ai", "coding", "chrome", "devtools", "mcp", "web development", "testing", "performance", "security", "automation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:01"
+processed_at: "2026-01-16T10:50:30"
 ---
 
 # Let your Coding Agent Fix Itself! (Chrome MCP)

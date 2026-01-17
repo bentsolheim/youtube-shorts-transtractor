@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal growth"
 tags: ["personal growth", "empathy", "gratitude", "genetics", "assumptions", "misjudgment", "personal development", "self-awareness", "interpersonal relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:14:55"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Why We Misjudge Other People’s Lives

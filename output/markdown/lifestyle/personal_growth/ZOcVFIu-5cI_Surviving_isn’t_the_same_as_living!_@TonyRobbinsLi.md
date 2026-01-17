@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal growth"
 tags: ["personal development", "life lessons", "parenting advice", "work-life balance", "mindfulness", "self-care", "living with intention", "fulfillment", "Tony Robbins", "inspirational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T00:46:44"
+processed_at: "2026-01-16T10:50:29"
 ---
 
 # Surviving isn’t the same as living! @TonyRobbinsLive #tonyrobbins #lifelesson #realtalk #shorts
