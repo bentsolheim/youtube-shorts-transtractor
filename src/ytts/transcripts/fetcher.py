@@ -16,6 +16,12 @@ from ytts.config import get_settings
 from ytts.database.models import TranscriptSource
 
 
+class TransientFetchError(Exception):
+    """Raised when a transcript fetch fails with a transient error that should be retried."""
+
+    pass
+
+
 @dataclass
 class TranscriptResult:
     """Result from transcript fetching."""
@@ -82,9 +88,14 @@ class TranscriptFetcher:
         results = []
 
         for source in sources:
-            result = self._fetch_from_source(video_id, source)
-            if result:
-                results.append(result)
+            try:
+                result = self._fetch_from_source(video_id, source)
+                if result:
+                    results.append(result)
+            except TransientFetchError:
+                # Transient errors should propagate - don't fall back to other sources
+                # Discard any results already collected; we want to retry this source
+                raise
 
         return results
 
@@ -267,9 +278,16 @@ class TranscriptFetcher:
             )
 
         except Exception as e:
-            # Log error for debugging but don't raise
+            error_str = str(e).lower()
+            # Transient errors should be retried, not fall back to other sources
+            if any(
+                term in error_str
+                for term in ["timeout", "timed out", "connection", "rate limit", "503", "502", "504"]
+            ):
+                raise TransientFetchError(f"ElevenLabs transient error: {e}")
+            # Non-transient errors (e.g., invalid API key, unsupported format) fall back
             import sys
-            print(f"ElevenLabs error: {e}", file=sys.stderr)
+            print(f"ElevenLabs error (non-transient): {e}", file=sys.stderr)
             return None
 
     def _fetch_whisper_transcript(self, video_id: str) -> Optional[TranscriptResult]:

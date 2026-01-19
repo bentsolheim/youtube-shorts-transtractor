@@ -190,6 +190,9 @@ def process(
     limit: Optional[int] = typer.Option(
         None, "--limit", "-l", help="Maximum number of videos to process"
     ),
+    chunk_size: int = typer.Option(
+        5, "--chunk-size", "-c", help="Videos per chunk (parallel transcription + batch analysis)"
+    ),
     video_id: Optional[str] = typer.Option(
         None, "--video-id", "-v", help="Process a specific video by ID"
     ),
@@ -197,7 +200,13 @@ def process(
         False, "--skip-analysis", help="Skip LLM analysis step"
     ),
 ):
-    """Process videos: fetch transcripts and analyze content."""
+    """Process videos: fetch transcripts and analyze content.
+
+    Videos are processed in chunks for better progress visibility:
+    1. Fetch transcripts in parallel for chunk
+    2. Batch analyze all transcripts (50% cost savings)
+    3. Mark videos as completed
+    """
     from ytts.pipeline.orchestrator import process_videos
 
     console.print("[bold]Processing videos...[/bold]")
@@ -208,12 +217,14 @@ def process(
         stats = process_videos(
             session,
             limit=limit,
+            chunk_size=chunk_size,
             video_id=video_id,
             skip_analysis=skip_analysis,
             console=console,
         )
 
         console.print(f"\n[green]Processing complete![/green]")
+        console.print(f"  Chunks processed: {stats.get('chunks_processed', 0)}")
         console.print(f"  Transcripts fetched: {stats.get('transcripts_fetched', 0)}")
         console.print(f"  Videos analyzed: {stats.get('analyzed', 0)}")
         console.print(f"  Failed: {stats.get('failed', 0)}")
