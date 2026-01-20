@@ -38,6 +38,36 @@ class TranscriptSource(str, Enum):
     WHISPER_API = "whisper_api"
 
 
+class TranscriptAvailability(str, Enum):
+    """YouTube transcript availability status (metadata, not an error)."""
+
+    AVAILABLE = "available"  # YouTube has captions for this video
+    DISABLED = "disabled"  # Uploader disabled captions
+    NOT_FOUND = "not_found"  # No captions in any language
+    UNKNOWN = "unknown"  # Haven't checked yet
+
+
+class ErrorCode(str, Enum):
+    """Processing error codes for failed videos."""
+
+    # Video access errors
+    VIDEO_UNAVAILABLE = "video_unavailable"  # Video deleted/private on YouTube
+
+    # Transcript fetching errors
+    AUDIO_DOWNLOAD_FAILED = "audio_download_failed"  # yt-dlp failed to download
+    WHISPER_FAILED = "whisper_failed"  # Whisper transcription failed
+    ELEVENLABS_FAILED = "elevenlabs_failed"  # ElevenLabs API error (non-transient)
+    ELEVENLABS_TRANSIENT = "elevenlabs_transient"  # ElevenLabs timeout/rate limit
+
+    # Analysis errors
+    ANALYSIS_FAILED = "analysis_failed"  # LLM batch analysis failed
+    ANALYSIS_PARSE_FAILED = "analysis_parse_failed"  # Failed to parse LLM response
+
+    # Generic
+    ALL_SOURCES_EXHAUSTED = "all_sources_exhausted"  # All transcript sources failed
+    UNKNOWN = "unknown"  # Catch-all for unexpected errors
+
+
 class Video(Base):
     """Core video metadata from YouTube API."""
 
@@ -59,6 +89,12 @@ class Video(Base):
         String(50), default=VideoStatus.PENDING.value, index=True
     )
     transcript_source: Mapped[Optional[str]] = mapped_column(String(50))
+
+    # YouTube transcript availability (metadata, not an error)
+    youtube_transcript_availability: Mapped[Optional[str]] = mapped_column(String(20))
+
+    # Error tracking
+    error_code: Mapped[Optional[str]] = mapped_column(String(50))
     error_message: Mapped[Optional[str]] = mapped_column(Text)
     retry_count: Mapped[int] = mapped_column(Integer, default=0)
 

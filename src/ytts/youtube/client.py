@@ -5,6 +5,7 @@ from datetime import datetime
 from typing import Optional, Tuple
 
 from googleapiclient.discovery import build
+from rich.console import Console
 from sqlalchemy.orm import Session
 
 from ytts.database.models import SyncState, Video, VideoStatus
@@ -57,6 +58,7 @@ class YouTubeClient:
         self,
         session: Session,
         limit: Optional[int] = None,
+        console: Optional[Console] = None,
     ) -> Tuple[int, int]:
         """Sync liked videos from YouTube to database.
 
@@ -66,6 +68,7 @@ class YouTubeClient:
         Args:
             session: SQLAlchemy database session.
             limit: Maximum number of videos to sync.
+            console: Optional Rich console for per-video logging.
 
         Returns:
             Tuple of (new_count, updated_count).
@@ -138,6 +141,8 @@ class YouTubeClient:
                     if liked_at:
                         existing.liked_at = liked_at
                     updated_count += 1
+                    if console:
+                        console.print(f"[dim]~ {existing.title[:60]}[/dim]")
                 else:
                     # Create new video
                     video = Video(
@@ -164,6 +169,8 @@ class YouTubeClient:
                     )
                     session.add(video)
                     new_count += 1
+                    if console:
+                        console.print(f"[dim]+ {video.title[:60]}[/dim]")
 
                 processed += 1
                 if limit and processed >= limit:

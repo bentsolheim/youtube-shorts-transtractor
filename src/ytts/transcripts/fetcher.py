@@ -16,7 +16,7 @@ from youtube_transcript_api._errors import (
 )
 
 from ytts.config import get_settings
-from ytts.database.models import TranscriptSource
+from ytts.database.models import ErrorCode, TranscriptAvailability, TranscriptSource
 
 
 class TransientFetchError(Exception):
@@ -49,6 +49,11 @@ class TranscriptFetcher:
         self._elevenlabs_client = None
         self._youtube_api = YouTubeTranscriptApi()
 
+        # Track fetch results (set during fetch_all)
+        self.youtube_availability: Optional[TranscriptAvailability] = None
+        self.error_code: Optional[ErrorCode] = None
+        self.error_message: Optional[str] = None
+
     def fetch(self, video_id: str) -> Optional[TranscriptResult]:
         """Fetch transcript using fallback chain.
 
@@ -80,7 +85,15 @@ class TranscriptFetcher:
 
         Returns:
             List of TranscriptResults from all successful sources.
+
+        After calling, check self.youtube_availability, self.error_code,
+        and self.error_message for detailed status.
         """
+        # Reset tracking attributes
+        self.youtube_availability = None
+        self.error_code = None
+        self.error_message = None
+
         if sources is None:
             sources = [
                 TranscriptSource.YOUTUBE_MANUAL,
@@ -100,6 +113,11 @@ class TranscriptFetcher:
                 # Transient errors should propagate - don't fall back to other sources
                 # Discard any results already collected; we want to retry this source
                 raise
+
+        # If no results and no error_code set, mark as all sources exhausted
+        if not results and self.error_code is None:
+            self.error_code = ErrorCode.ALL_SOURCES_EXHAUSTED
+            self.error_message = "No transcript available from any source"
 
         return results
 
@@ -178,6 +196,9 @@ class TranscriptFetcher:
             content = " ".join(item.text for item in transcript_data)
             word_count = len(content.split())
 
+            # Mark YouTube captions as available
+            self.youtube_availability = TranscriptAvailability.AVAILABLE
+
             return TranscriptResult(
                 content=content,
                 source=source,
@@ -188,15 +209,21 @@ class TranscriptFetcher:
 
         except TranscriptsDisabled:
             logger.warning(f"YouTube transcripts disabled for video")
+            self.youtube_availability = TranscriptAvailability.DISABLED
             return None
         except VideoUnavailable:
             logger.warning(f"YouTube video unavailable")
+            self.youtube_availability = TranscriptAvailability.UNKNOWN
+            self.error_code = ErrorCode.VIDEO_UNAVAILABLE
+            self.error_message = "Video is unavailable on YouTube"
             return None
         except NoTranscriptFound:
             logger.warning(f"No YouTube transcript found")
+            self.youtube_availability = TranscriptAvailability.NOT_FOUND
             return None
         except Exception as e:
             logger.warning(f"YouTube transcript fetch failed: {e}")
+            self.youtube_availability = TranscriptAvailability.UNKNOWN
             return None
 
     def _fetch_elevenlabs_transcript(self, video_id: str) -> Optional[TranscriptResult]:
@@ -295,9 +322,13 @@ class TranscriptFetcher:
                 term in error_str
                 for term in ["timeout", "timed out", "connection", "rate limit", "503", "502", "504"]
             ):
-                raise TransientFetchError(f"ElevenLabs transient error: {e}")
+                self.error_code = ErrorCode.ELEVENLABS_TRANSIENT
+                self.error_message = f"ElevenLabs transient error: {e}"
+                raise TransientFetchError(self.error_message)
             # Non-transient errors (e.g., invalid API key, unsupported format) fall back
             logger.warning(f"ElevenLabs error (non-transient): {e}")
+            self.error_code = ErrorCode.ELEVENLABS_FAILED
+            self.error_message = f"ElevenLabs error: {e}"
             return None
 
     def _fetch_whisper_transcript(self, video_id: str) -> Optional[TranscriptResult]:
@@ -325,6 +356,8 @@ class TranscriptFetcher:
 
         except Exception as e:
             logger.warning(f"Whisper transcription failed: {e}")
+            self.error_code = ErrorCode.WHISPER_FAILED
+            self.error_message = f"Whisper transcription failed: {e}"
             return None
 
     def _download_audio(self, video_id: str) -> Optional[Path]:
@@ -360,7 +393,15 @@ class TranscriptFetcher:
             return output_path if output_path.exists() else None
 
         except Exception as e:
+            error_str = str(e).lower()
             logger.warning(f"Audio download failed for {video_id}: {e}")
+            # Check if it's a video unavailable error
+            if "unavailable" in error_str or "private" in error_str or "removed" in error_str:
+                self.error_code = ErrorCode.VIDEO_UNAVAILABLE
+                self.error_message = f"Video unavailable: {e}"
+            else:
+                self.error_code = ErrorCode.AUDIO_DOWNLOAD_FAILED
+                self.error_message = f"Audio download failed: {e}"
             return None
 
     def _transcribe_with_whisper(self, audio_path: Path) -> Optional[str]:

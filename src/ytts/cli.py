@@ -195,6 +195,57 @@ def import_csv(
 
 
 @app.command()
+def update(
+    limit: Optional[int] = typer.Option(
+        None, "--limit", "-l", help="Maximum number of videos to sync from YouTube"
+    ),
+    chunk_size: int = typer.Option(
+        5, "--chunk-size", "-c", help="Videos per processing chunk"
+    ),
+    skip_analysis: bool = typer.Option(
+        False, "--skip-analysis", help="Skip LLM analysis step"
+    ),
+):
+    """Sync liked videos from YouTube and process them in one step.
+
+    1. Syncs new liked videos from YouTube
+    2. Processes all pending videos (fetch transcripts + analyze)
+    """
+    from ytts.pipeline.orchestrator import process_videos
+    from ytts.youtube.client import YouTubeClient
+
+    session = get_db_session()
+
+    try:
+        # Phase 1: Sync
+        console.print("[bold]Phase 1: Syncing liked videos from YouTube...[/bold]")
+        client = YouTubeClient()
+        new_count, updated_count = client.sync_liked_videos(session, limit=limit, console=console)
+        console.print(f"[green]Sync complete![/green] New: {new_count}, Updated: {updated_count}")
+
+        # Phase 2: Process
+        console.print("\n[bold]Phase 2: Processing pending videos...[/bold]")
+        stats = process_videos(
+            session,
+            chunk_size=chunk_size,
+            skip_analysis=skip_analysis,
+            console=console,
+        )
+
+        console.print(f"\n[green]Update complete![/green]")
+        console.print(f"  Synced: {new_count} new, {updated_count} updated")
+        console.print(f"  Processed: {stats.get('transcripts_fetched', 0)} transcripts, {stats.get('analyzed', 0)} analyzed")
+        if stats.get('failed', 0) > 0:
+            console.print(f"  [red]Failed: {stats.get('failed', 0)}[/red]")
+
+    except Exception as e:
+        console.print(f"[red]Error: {e}[/red]")
+        raise typer.Exit(1)
+    finally:
+        session.close()
+
+
+@app.command()
 def process(
     limit: Optional[int] = typer.Option(
         None, "--limit", "-l", help="Maximum number of videos to process"

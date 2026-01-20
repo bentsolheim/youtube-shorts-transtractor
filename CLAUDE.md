@@ -22,6 +22,7 @@ Run these commands after cloning or when secrets are updated.
 ```bash
 ytts auth       # Authenticate with YouTube OAuth 2.0
 ytts sync       # Sync liked videos from YouTube (max ~5,000)
+ytts update     # Sync + process in one step
 ytts import-csv # Import from yt-playlist-export CSV
 ytts process    # Fetch transcripts and analyze with Claude
 ytts status     # Show processing statistics

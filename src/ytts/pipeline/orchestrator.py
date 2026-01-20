@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 
 from ytts.analysis.analyzer import VideoAnalyzer, save_analysis
 from ytts.config import get_settings
-from ytts.database.models import Transcript, Video, VideoStatus, TranscriptSource
+from ytts.database.models import ErrorCode, Transcript, TranscriptAvailability, TranscriptSource, Video, VideoStatus
 from ytts.transcripts.fetcher import TranscriptFetcher, TranscriptResult
 
 
@@ -101,6 +101,8 @@ def process_videos(
 
         if console:
             console.print(f"\n[bold]Chunk {chunk_number}: Processing {len(chunk_videos)} videos...[/bold]")
+            for video in chunk_videos:
+                console.print(f"[dim]  → {video.title[:60]}[/dim]")
 
         # Step 1: Fetch transcripts in parallel
         chunk_results = _fetch_transcripts_parallel(
@@ -161,6 +163,10 @@ def _process_single_video(
         try:
             results = fetcher.fetch_all(video.video_id, sources=sources)
 
+            # Update YouTube transcript availability if we checked
+            if fetcher.youtube_availability:
+                video.youtube_transcript_availability = fetcher.youtube_availability.value
+
             if results:
                 for result in results:
                     existing = (
@@ -186,13 +192,15 @@ def _process_single_video(
                 video.status = VideoStatus.TRANSCRIPT_FETCHED.value
                 video.transcript_source = results[0].source.value
                 video.transcript_fetched_at = datetime.utcnow()
+                video.error_code = None
                 video.error_message = None
                 session.commit()
             else:
+                video.error_code = fetcher.error_code.value if fetcher.error_code else ErrorCode.ALL_SOURCES_EXHAUSTED.value
+                video.error_message = fetcher.error_message or "No transcript available from any source"
                 video.retry_count += 1
                 if video.retry_count >= settings.max_retries:
                     video.status = VideoStatus.FAILED.value
-                    video.error_message = "No transcript available from any source"
                     stats["failed"] += 1
                 session.commit()
                 return stats
@@ -200,6 +208,7 @@ def _process_single_video(
         except Exception as e:
             if console:
                 console.print(f"[red]Error fetching transcript: {e}[/red]")
+            video.error_code = ErrorCode.UNKNOWN.value
             video.error_message = str(e)
             video.retry_count += 1
             if video.retry_count >= settings.max_retries:
@@ -229,9 +238,14 @@ def _process_single_video(
                 if result:
                     save_analysis(session, transcript.id, result)
                     stats["analyzed"] += 1
+                else:
+                    video.error_code = ErrorCode.ANALYSIS_PARSE_FAILED.value
+                    video.error_message = "Failed to parse LLM response"
+                    stats["failed"] += 1
             except Exception as e:
                 if console:
                     console.print(f"[red]Analysis error: {e}[/red]")
+                video.error_code = ErrorCode.ANALYSIS_FAILED.value
                 video.error_message = str(e)
                 video.retry_count += 1
                 if video.retry_count >= settings.max_retries:
@@ -279,14 +293,18 @@ def _fetch_transcripts_parallel(
 
     progress_kwargs = {"console": console} if console else {}
 
-    def fetch_for_video(video: Video) -> tuple[Video, list[TranscriptResult] | None, str | None]:
-        """Fetch transcript for a single video. Returns (video, results, error)."""
+    def fetch_for_video(video: Video) -> tuple[Video, list[TranscriptResult] | None, TranscriptFetcher]:
+        """Fetch transcript for a single video. Returns (video, results, fetcher with error info)."""
         fetcher = TranscriptFetcher()
         try:
             transcript_results = fetcher.fetch_all(video.video_id, sources=sources)
-            return (video, transcript_results, None)
+            return (video, transcript_results, fetcher)
         except Exception as e:
-            return (video, None, str(e))
+            # Set error info on fetcher if not already set
+            if fetcher.error_code is None:
+                fetcher.error_code = ErrorCode.UNKNOWN
+                fetcher.error_message = str(e)
+            return (video, None, fetcher)
 
     with Progress(
         SpinnerColumn(),
@@ -302,17 +320,23 @@ def _fetch_transcripts_parallel(
             futures = {executor.submit(fetch_for_video, video): video for video in videos}
 
             for future in as_completed(futures):
-                video, transcript_results, error = future.result()
+                video, transcript_results, fetcher = future.result()
                 progress.update(task, description=f"Fetched: {video.title[:40]}...")
 
-                if error:
-                    video.error_message = error
+                # Always update YouTube transcript availability if we checked
+                if fetcher.youtube_availability:
+                    video.youtube_transcript_availability = fetcher.youtube_availability.value
+
+                if fetcher.error_code and not transcript_results:
+                    # Error occurred and no transcripts obtained
+                    video.error_code = fetcher.error_code.value
+                    video.error_message = fetcher.error_message
                     video.retry_count += 1
                     if video.retry_count >= settings.max_retries:
                         video.status = VideoStatus.FAILED.value
                         results["failed"] += 1
                     if console:
-                        console.print(f"[red]Error: {video.video_id}: {error}[/red]")
+                        console.print(f"[red]Error: {video.video_id}: {fetcher.error_message}[/red]")
 
                 elif transcript_results:
                     # Save all transcripts to database
@@ -347,6 +371,7 @@ def _fetch_transcripts_parallel(
                     video.status = VideoStatus.TRANSCRIPT_FETCHED.value
                     video.transcript_source = transcript_results[0].source.value
                     video.transcript_fetched_at = datetime.utcnow()
+                    video.error_code = None
                     video.error_message = None
 
                     # Add to successful list for batch analysis
@@ -355,10 +380,11 @@ def _fetch_transcripts_parallel(
 
                 else:
                     # No transcript available
+                    video.error_code = fetcher.error_code.value if fetcher.error_code else ErrorCode.ALL_SOURCES_EXHAUSTED.value
+                    video.error_message = fetcher.error_message or "No transcript available from any source"
                     video.retry_count += 1
                     if video.retry_count >= settings.max_retries:
                         video.status = VideoStatus.FAILED.value
-                        video.error_message = "No transcript available from any source"
                         results["failed"] += 1
 
                 progress.update(task, advance=1)
@@ -409,8 +435,10 @@ def _batch_analyze_chunk(
                 if unanalyzed == 0:
                     video.status = VideoStatus.COMPLETED.value
                     video.analyzed_at = datetime.utcnow()
+                    video.error_code = None
                     video.error_message = None
             else:
+                video.error_code = ErrorCode.ANALYSIS_FAILED.value
                 video.error_message = "Batch analysis failed for this video"
                 video.retry_count += 1
                 if video.retry_count >= settings.max_retries:
@@ -426,6 +454,7 @@ def _batch_analyze_chunk(
             console.print(f"[red]Batch analysis error: {e}[/red]")
 
         for video, _ in transcripts_with_videos:
+            video.error_code = ErrorCode.ANALYSIS_FAILED.value
             video.error_message = str(e)
             video.retry_count += 1
             if video.retry_count >= settings.max_retries:
