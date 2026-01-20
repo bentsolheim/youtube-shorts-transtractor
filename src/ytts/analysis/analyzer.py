@@ -149,9 +149,6 @@ class VideoAnalyzer:
         content = content.replace('"', '"').replace('"', '"')
         content = content.replace(''', "'").replace(''', "'")
 
-        # Fix single-quoted string values (e.g., "key": 'value' -> "key": "value")
-        content = self._fix_single_quoted_values(content)
-
         # Strategy 1: Try direct JSON parse
         try:
             data = json.loads(content)
@@ -245,26 +242,6 @@ class VideoAnalyzer:
             i += 1
 
         return ''.join(result)
-
-    def _fix_single_quoted_values(self, content: str) -> str:
-        """Fix JSON with single-quoted string values (e.g., "key": 'value' -> "key": "value")."""
-        import re
-
-        # Pattern to match: "key": 'value' (single-quoted value after a colon)
-        # This handles the case where the LLM outputs single quotes as string delimiters
-        def replace_single_quoted(match):
-            key_part = match.group(1)  # The "key": part
-            value = match.group(2)  # The content inside single quotes
-            # Escape any double quotes inside the value
-            value = value.replace('"', '\\"')
-            return f'{key_part}"{value}"'
-
-        # Match "key": 'value' patterns, handling escaped single quotes inside
-        # The value can contain escaped single quotes (\') which should be preserved
-        pattern = r'("[\w_]+":\s*)\'((?:[^\'\\]|\\.)*)\'(?=\s*[,}\]])'
-        content = re.sub(pattern, replace_single_quoted, content)
-
-        return content
 
     def _build_result(self, data: dict, raw_response: str, model: str) -> AnalysisResult:
         """Build AnalysisResult from parsed data."""

@@ -9,7 +9,7 @@ Duration: {duration}
 Transcript:
 {transcript}
 
-Provide your analysis in the following JSON format:
+Provide your analysis as valid JSON in this exact format:
 {{
   "primary_category": "one of: technology, education, entertainment, business, science, lifestyle, news, creative, other",
   "subcategory": "more specific subcategory within the primary category",
@@ -25,8 +25,8 @@ Guidelines:
 - Extract 3-5 key takeaways
 - Identify 3-5 main topics/themes
 - Generate 5-10 relevant tags for searchability
-- IMPORTANT: Properly escape any double quotes inside string values with backslash (e.g., "He said \\"hello\\"")
-- Use single quotes for emphasis within text instead of double quotes when possible
+
+CRITICAL: Return ONLY valid JSON. All strings MUST use double quotes ("), never single quotes (').
 
 Respond with only the JSON object, no additional text."""
 
