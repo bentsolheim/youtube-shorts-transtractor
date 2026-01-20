@@ -232,6 +232,11 @@ def _process_single_video(
             except Exception as e:
                 if console:
                     console.print(f"[red]Analysis error: {e}[/red]")
+                video.error_message = str(e)
+                video.retry_count += 1
+                if video.retry_count >= settings.max_retries:
+                    video.status = VideoStatus.FAILED.value
+                stats["failed"] += 1
 
         # Mark completed if all transcripts analyzed
         unanalyzed = (
@@ -410,6 +415,8 @@ def _batch_analyze_chunk(
                 video.retry_count += 1
                 if video.retry_count >= settings.max_retries:
                     video.status = VideoStatus.FAILED.value
+                if console:
+                    console.print(f"[red]Analysis failed for {video.video_id}: No result from batch[/red]")
                 stats["failed"] += 1
 
         session.commit()

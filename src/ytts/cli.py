@@ -1,15 +1,24 @@
 """CLI interface for YouTube Liked Videos Transcription & Analysis."""
 
+import logging
 from pathlib import Path
 from typing import Optional
 
 import typer
 from rich.console import Console
+from rich.logging import RichHandler
 from rich.progress import Progress, SpinnerColumn, TextColumn
 from rich.table import Table
 
 from ytts.config import get_settings
 from ytts.database.models import VideoStatus, get_session, init_db
+
+# Configure logging to show warnings and errors via Rich
+logging.basicConfig(
+    level=logging.WARNING,
+    format="%(message)s",
+    handlers=[RichHandler(console=Console(stderr=True), show_path=False, show_time=False)],
+)
 
 app = typer.Typer(
     name="ytts",

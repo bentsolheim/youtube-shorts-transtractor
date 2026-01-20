@@ -1,9 +1,12 @@
 """Hybrid transcript fetcher with ElevenLabs as primary source."""
 
 import json
+import logging
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
+
+logger = logging.getLogger(__name__)
 
 from youtube_transcript_api import YouTubeTranscriptApi
 from youtube_transcript_api._errors import (
@@ -44,6 +47,7 @@ class TranscriptFetcher:
         self.settings = get_settings()
         self._whisper_model = None
         self._elevenlabs_client = None
+        self._youtube_api = YouTubeTranscriptApi()
 
     def fetch(self, video_id: str) -> Optional[TranscriptResult]:
         """Fetch transcript using fallback chain.
@@ -121,7 +125,7 @@ class TranscriptFetcher:
     ) -> Optional[TranscriptResult]:
         """Fetch transcript from YouTube captions."""
         try:
-            transcript_list = YouTubeTranscriptApi.list_transcripts(video_id)
+            transcript_list = self._youtube_api.list(video_id)
 
             transcript = None
             is_auto = False
@@ -142,16 +146,15 @@ class TranscriptFetcher:
                 except NoTranscriptFound:
                     # Try any transcript and translate
                     try:
-                        available = (
-                            list(transcript_list._manually_created_transcripts.keys())
-                            + list(transcript_list._generated_transcripts.keys())
-                        )
+                        # Get all available language codes by iterating the transcript list
+                        available = [t.language_code for t in transcript_list]
                         if available:
                             transcript = transcript_list.find_transcript(available)
                             transcript = transcript.translate("en")
                             is_auto = True
                             source = TranscriptSource.YOUTUBE_AUTO
-                    except Exception:
+                    except Exception as e:
+                        logger.warning(f"YouTube translation fallback failed: {e}")
                         return None
             else:
                 # Original behavior: prefer manual, fall back to auto
@@ -172,7 +175,7 @@ class TranscriptFetcher:
 
             # Fetch the transcript content
             transcript_data = transcript.fetch()
-            content = " ".join(item["text"] for item in transcript_data)
+            content = " ".join(item.text for item in transcript_data)
             word_count = len(content.split())
 
             return TranscriptResult(
@@ -183,9 +186,17 @@ class TranscriptFetcher:
                 word_count=word_count,
             )
 
-        except (TranscriptsDisabled, VideoUnavailable, NoTranscriptFound):
+        except TranscriptsDisabled:
+            logger.warning(f"YouTube transcripts disabled for video")
             return None
-        except Exception:
+        except VideoUnavailable:
+            logger.warning(f"YouTube video unavailable")
+            return None
+        except NoTranscriptFound:
+            logger.warning(f"No YouTube transcript found")
+            return None
+        except Exception as e:
+            logger.warning(f"YouTube transcript fetch failed: {e}")
             return None
 
     def _fetch_elevenlabs_transcript(self, video_id: str) -> Optional[TranscriptResult]:
@@ -286,8 +297,7 @@ class TranscriptFetcher:
             ):
                 raise TransientFetchError(f"ElevenLabs transient error: {e}")
             # Non-transient errors (e.g., invalid API key, unsupported format) fall back
-            import sys
-            print(f"ElevenLabs error (non-transient): {e}", file=sys.stderr)
+            logger.warning(f"ElevenLabs error (non-transient): {e}")
             return None
 
     def _fetch_whisper_transcript(self, video_id: str) -> Optional[TranscriptResult]:
@@ -313,7 +323,8 @@ class TranscriptFetcher:
                 word_count=word_count,
             )
 
-        except Exception:
+        except Exception as e:
+            logger.warning(f"Whisper transcription failed: {e}")
             return None
 
     def _download_audio(self, video_id: str) -> Optional[Path]:
@@ -348,7 +359,8 @@ class TranscriptFetcher:
 
             return output_path if output_path.exists() else None
 
-        except Exception:
+        except Exception as e:
+            logger.warning(f"Audio download failed for {video_id}: {e}")
             return None
 
     def _transcribe_with_whisper(self, audio_path: Path) -> Optional[str]:
@@ -374,7 +386,8 @@ class TranscriptFetcher:
             content = " ".join(segment.text.strip() for segment in segments)
             return content
 
-        except Exception:
+        except Exception as e:
+            logger.warning(f"Whisper model transcription failed: {e}")
             return None
 
     def cleanup_audio(self, video_id: str) -> None:
