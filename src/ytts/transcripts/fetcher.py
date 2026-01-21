@@ -45,7 +45,6 @@ class TranscriptFetcher:
 
     def __init__(self):
         self.settings = get_settings()
-        self._whisper_model = None
         self._elevenlabs_client = None
         self._youtube_api = YouTubeTranscriptApi()
 
@@ -405,27 +404,15 @@ class TranscriptFetcher:
             return None
 
     def _transcribe_with_whisper(self, audio_path: Path) -> Optional[str]:
-        """Transcribe audio file with faster-whisper."""
+        """Transcribe audio file with faster-whisper (uses shared singleton model)."""
         try:
-            from faster_whisper import WhisperModel
+            from ytts.transcripts.whisper_singleton import transcribe_audio
 
-            # Lazy load model
-            if self._whisper_model is None:
-                self._whisper_model = WhisperModel(
-                    self.settings.whisper_model,
-                    device=self.settings.whisper_device,
-                    compute_type="int8" if self.settings.whisper_device == "cpu" else "float16",
-                )
-
-            segments, info = self._whisper_model.transcribe(
-                str(audio_path),
-                beam_size=5,
-                language="en",
+            return transcribe_audio(
+                audio_path,
+                self.settings.whisper_model,
+                self.settings.whisper_device,
             )
-
-            # Combine all segments
-            content = " ".join(segment.text.strip() for segment in segments)
-            return content
 
         except Exception as e:
             logger.warning(f"Whisper model transcription failed: {e}")
