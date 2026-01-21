@@ -1,11 +1,14 @@
 """LLM-based video content analysis using Claude API."""
 
+import asyncio
 import json
-import time
+import logging
 from dataclasses import dataclass
 from typing import Optional
 
 import anthropic
+
+logger = logging.getLogger(__name__)
 from sqlalchemy.orm import Session
 
 from ytts.analysis.prompts import ANALYSIS_PROMPT
@@ -35,6 +38,7 @@ class VideoAnalyzer:
         if not self.settings.anthropic_api_key:
             raise ValueError("ANTHROPIC_API_KEY not set in environment")
         self.client = anthropic.Anthropic(api_key=self.settings.anthropic_api_key)
+        self.async_client = anthropic.AsyncAnthropic(api_key=self.settings.anthropic_api_key)
 
     def analyze_single(self, video: Video, transcript: Transcript) -> Optional[AnalysisResult]:
         """Analyze a single video transcript.
@@ -73,70 +77,88 @@ class VideoAnalyzer:
         except anthropic.APIError as e:
             raise RuntimeError(f"Anthropic API error: {e}")
 
+    async def _analyze_single_async(
+        self,
+        video: Video,
+        transcript: Transcript,
+    ) -> tuple[str, Optional[AnalysisResult]]:
+        """Analyze a single video transcript asynchronously.
+
+        Args:
+            video: Video model instance.
+            transcript: Transcript model instance.
+
+        Returns:
+            Tuple of (custom_id, AnalysisResult or None).
+        """
+        max_transcript_chars = 20000
+        transcript_text = transcript.content[:max_transcript_chars]
+        if len(transcript.content) > max_transcript_chars:
+            transcript_text += "... [truncated]"
+
+        prompt = ANALYSIS_PROMPT.format(
+            title=video.title,
+            channel=video.channel_name or "Unknown",
+            duration=video.duration_formatted,
+            transcript=transcript_text,
+        )
+
+        custom_id = f"{video.video_id}_{transcript.source}"
+
+        try:
+            response = await self.async_client.messages.create(
+                model=self.settings.llm_model,
+                max_tokens=1024,
+                messages=[{"role": "user", "content": prompt}],
+            )
+            content = response.content[0].text
+            result = self._parse_response(content, self.settings.llm_model)
+            return (custom_id, result)
+        except anthropic.APIError as e:
+            logger.error(f"API error for {video.video_id}: {e}")
+            return (custom_id, None)
+
     def analyze_batch(
         self,
         videos_with_transcripts: list[tuple[Video, Transcript]],
     ) -> dict[str, Optional[AnalysisResult]]:
-        """Analyze multiple videos using Message Batches API.
+        """Analyze multiple videos using parallel async API calls.
 
         Args:
             videos_with_transcripts: List of (Video, Transcript) tuples.
 
         Returns:
-            Dict mapping video_id to AnalysisResult.
+            Dict mapping custom_id (video_id_source) to AnalysisResult.
         """
         if not videos_with_transcripts:
             return {}
 
-        # Prepare batch requests
-        requests = []
-        for video, transcript in videos_with_transcripts:
-            max_transcript_chars = 20000
-            transcript_text = transcript.content[:max_transcript_chars]
-            if len(transcript.content) > max_transcript_chars:
-                transcript_text += "... [truncated]"
+        async def run_all():
+            semaphore = asyncio.Semaphore(10)  # Limit to 10 concurrent requests
 
-            prompt = ANALYSIS_PROMPT.format(
-                title=video.title,
-                channel=video.channel_name or "Unknown",
-                duration=video.duration_formatted,
-                transcript=transcript_text,
-            )
+            async def bounded_analyze(video: Video, transcript: Transcript):
+                async with semaphore:
+                    return await self._analyze_single_async(video, transcript)
 
-            # Use video_id + source as unique key for batch results
-            custom_id = f"{video.video_id}_{transcript.source}"
-            requests.append({
-                "custom_id": custom_id,
-                "params": {
-                    "model": self.settings.llm_model,
-                    "max_tokens": 1024,
-                    "messages": [{"role": "user", "content": prompt}],
-                },
-            })
+            tasks = [
+                bounded_analyze(video, transcript)
+                for video, transcript in videos_with_transcripts
+            ]
+            return await asyncio.gather(*tasks, return_exceptions=True)
 
-        try:
-            # Submit batch
-            batch = self.client.messages.batches.create(requests=requests)
+        logger.info(f"Analyzing {len(videos_with_transcripts)} transcripts in parallel...")
+        results_list = asyncio.run(run_all())
 
-            # Poll for completion
-            while batch.processing_status != "ended":
-                time.sleep(30)  # Check every 30 seconds
-                batch = self.client.messages.batches.retrieve(batch.id)
+        # Convert list of tuples to dict, filtering out exceptions
+        results = {}
+        for item in results_list:
+            if isinstance(item, Exception):
+                logger.error(f"Analysis failed: {item}")
+            elif item is not None:
+                custom_id, result = item
+                results[custom_id] = result
 
-            # Process results
-            results = {}
-            for result in self.client.messages.batches.results(batch.id):
-                custom_id = result.custom_id  # Format: video_id_source
-                if result.result.type == "succeeded":
-                    content = result.result.message.content[0].text
-                    results[custom_id] = self._parse_response(content, self.settings.llm_model)
-                else:
-                    results[custom_id] = None
-
-            return results
-
-        except anthropic.APIError as e:
-            raise RuntimeError(f"Anthropic Batch API error: {e}")
+        return results
 
     def _parse_response(self, content: str, model: str) -> Optional[AnalysisResult]:
         """Parse JSON response from LLM."""
