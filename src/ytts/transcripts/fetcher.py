@@ -177,7 +177,7 @@ class TranscriptFetcher:
                             is_auto = True
                             source = TranscriptSource.YOUTUBE_AUTO
                     except Exception as e:
-                        logger.warning(f"YouTube translation fallback failed: {e}")
+                        logger.warning(f"YouTube translation fallback failed: {type(e).__name__}")
                         return None
             else:
                 # Original behavior: prefer manual, fall back to auto
@@ -213,21 +213,23 @@ class TranscriptFetcher:
             )
 
         except TranscriptsDisabled:
-            logger.warning(f"YouTube transcripts disabled for video")
+            logger.warning(f"YouTube transcripts disabled for {video_id}")
             self.youtube_availability = TranscriptAvailability.DISABLED
             return None
         except VideoUnavailable:
-            logger.warning(f"YouTube video unavailable")
+            logger.warning(f"YouTube video unavailable: {video_id}")
             self.youtube_availability = TranscriptAvailability.UNKNOWN
             self.error_code = ErrorCode.VIDEO_UNAVAILABLE
             self.error_message = "Video is unavailable on YouTube"
             return None
         except NoTranscriptFound:
-            logger.warning(f"No YouTube transcript found")
+            logger.warning(f"No YouTube transcript found for {video_id}")
             self.youtube_availability = TranscriptAvailability.NOT_FOUND
             return None
         except Exception as e:
-            logger.warning(f"YouTube transcript fetch failed: {e}")
+            # Extract just the error type, not the full verbose message
+            error_type = type(e).__name__
+            logger.warning(f"YouTube transcript failed for {video_id}: {error_type}")
             self.youtube_availability = TranscriptAvailability.UNKNOWN
             return None
 
@@ -405,7 +407,7 @@ class TranscriptFetcher:
 
         except Exception as e:
             error_str = str(e).lower()
-            logger.warning(f"Audio download failed for {video_id}: {e}")
+            logger.warning(f"Audio download failed for {video_id}")
             # Check if it's a video unavailable error
             if "unavailable" in error_str or "private" in error_str or "removed" in error_str:
                 self.error_code = ErrorCode.VIDEO_UNAVAILABLE
@@ -427,7 +429,7 @@ class TranscriptFetcher:
             )
 
         except Exception as e:
-            logger.warning(f"Whisper model transcription failed: {e}")
+            logger.warning(f"Whisper transcription failed: {type(e).__name__}")
             return None
 
     def cleanup_audio(self, video_id: str) -> None:
