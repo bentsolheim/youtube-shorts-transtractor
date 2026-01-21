@@ -58,6 +58,7 @@ class ErrorCode(str, Enum):
     WHISPER_FAILED = "whisper_failed"  # Whisper transcription failed
     ELEVENLABS_FAILED = "elevenlabs_failed"  # ElevenLabs API error (non-transient)
     ELEVENLABS_TRANSIENT = "elevenlabs_transient"  # ElevenLabs timeout/rate limit
+    ELEVENLABS_QUOTA_EXCEEDED = "elevenlabs_quota_exceeded"  # ElevenLabs quota exhausted
 
     # Analysis errors
     ANALYSIS_FAILED = "analysis_failed"  # LLM batch analysis failed

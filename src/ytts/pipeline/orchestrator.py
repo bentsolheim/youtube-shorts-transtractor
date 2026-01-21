@@ -12,7 +12,7 @@ from sqlalchemy.orm import Session
 from ytts.analysis.analyzer import VideoAnalyzer, save_analysis
 from ytts.config import get_settings
 from ytts.database.models import ErrorCode, Transcript, TranscriptAvailability, TranscriptSource, Video, VideoStatus
-from ytts.transcripts.fetcher import TranscriptFetcher, TranscriptResult
+from ytts.transcripts.fetcher import TranscriptFetcher, TranscriptResult, QuotaExceededError
 
 
 def process_videos(
@@ -105,9 +105,16 @@ def process_videos(
                 console.print(f"[dim]  → {video.title[:60]}[/dim]")
 
         # Step 1: Fetch transcripts in parallel
-        chunk_results = _fetch_transcripts_parallel(
-            session, chunk_videos, sources, console, settings
-        )
+        try:
+            chunk_results = _fetch_transcripts_parallel(
+                session, chunk_videos, sources, console, settings
+            )
+        except QuotaExceededError as e:
+            if console:
+                console.print(f"\n[red bold]ElevenLabs quota exceeded - stopping process.[/red bold]")
+                console.print(f"[red]{e}[/red]")
+            stats["quota_exceeded"] = True
+            return stats
 
         stats["transcripts_fetched"] += chunk_results["transcripts_fetched"]
         stats["failed"] += chunk_results["failed"]
@@ -299,6 +306,9 @@ def _fetch_transcripts_parallel(
         try:
             transcript_results = fetcher.fetch_all(video.video_id, sources=sources)
             return (video, transcript_results, fetcher)
+        except QuotaExceededError:
+            # Quota exceeded - propagate to stop the process
+            raise
         except Exception as e:
             # Set error info on fetcher if not already set
             if fetcher.error_code is None:
@@ -320,7 +330,13 @@ def _fetch_transcripts_parallel(
             futures = {executor.submit(fetch_for_video, video): video for video in videos}
 
             for future in as_completed(futures):
-                video, transcript_results, fetcher = future.result()
+                try:
+                    video, transcript_results, fetcher = future.result()
+                except QuotaExceededError:
+                    # Cancel remaining futures and propagate error
+                    for f in futures:
+                        f.cancel()
+                    raise
                 progress.update(task, description=f"Fetched: {video.title[:40]}...")
 
                 # Always update YouTube transcript availability if we checked

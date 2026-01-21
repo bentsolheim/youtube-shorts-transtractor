@@ -25,6 +25,12 @@ class TransientFetchError(Exception):
     pass
 
 
+class QuotaExceededError(Exception):
+    """Raised when ElevenLabs quota is exceeded - process should exit."""
+
+    pass
+
+
 @dataclass
 class TranscriptResult:
     """Result from transcript fetching."""
@@ -316,6 +322,12 @@ class TranscriptFetcher:
 
         except Exception as e:
             error_str = str(e).lower()
+            # Quota exceeded - fatal error, process should exit
+            if "quota_exceeded" in error_str:
+                self.error_code = ErrorCode.ELEVENLABS_QUOTA_EXCEEDED
+                self.error_message = f"ElevenLabs quota exceeded: {e}"
+                logger.error(f"ElevenLabs quota exceeded - stopping process")
+                raise QuotaExceededError(self.error_message)
             # Transient errors should be retried, not fall back to other sources
             if any(
                 term in error_str
