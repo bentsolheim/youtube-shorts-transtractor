@@ -244,6 +244,7 @@ def _process_single_video(
                 result = analyzer.analyze_single(video, transcript)
                 if result:
                     save_analysis(session, transcript.id, result)
+                    session.flush()  # Ensure analysis is visible to the count query
                     stats["analyzed"] += 1
                 else:
                     video.error_code = ErrorCode.ANALYSIS_PARSE_FAILED.value
@@ -431,36 +432,55 @@ def _batch_analyze_chunk(
         console.print(f"  [bold]Batch analyzing {len(transcripts_with_videos)} transcripts...[/bold]")
 
     try:
-        # Call batch analysis
+        # Call batch analysis - returns dict[custom_id, (result, error_info)]
         batch_results = analyzer.analyze_batch(transcripts_with_videos)
 
         for video, transcript in transcripts_with_videos:
-            result = batch_results.get(f"{video.video_id}_{transcript.source}")
+            custom_id = f"{video.video_id}_{transcript.source}"
+            result_tuple = batch_results.get(custom_id)
+
+            if result_tuple:
+                result, error_info = result_tuple
+            else:
+                result, error_info = None, {"type": "missing", "error": "No result from batch"}
 
             if result:
                 save_analysis(session, transcript.id, result)
                 stats["analyzed"] += 1
 
-                # Check if all transcripts for this video are analyzed
-                unanalyzed = (
-                    session.query(Transcript)
-                    .filter_by(video_id=video.video_id)
-                    .filter(Transcript.analysis == None)
-                    .count()
-                )
-                if unanalyzed == 0:
-                    video.status = VideoStatus.COMPLETED.value
-                    video.analyzed_at = datetime.utcnow()
-                    video.error_code = None
-                    video.error_message = None
+                # Mark video as completed - we only analyze the best transcript per video
+                video.status = VideoStatus.COMPLETED.value
+                video.analyzed_at = datetime.utcnow()
+                video.error_code = None
+                video.error_message = None
             else:
-                video.error_code = ErrorCode.ANALYSIS_FAILED.value
-                video.error_message = "Batch analysis failed for this video"
-                video.retry_count += 1
-                if video.retry_count >= settings.max_retries:
+                # Determine error code based on error_info
+                error_type = error_info.get("type") if error_info else None
+
+                if error_type == "payload_too_large":
+                    video.error_code = ErrorCode.PAYLOAD_TOO_LARGE.value
+                    video.error_message = "Transcript exceeds API token limits"
+                    # Don't retry payload too large - it's a permanent failure
                     video.status = VideoStatus.FAILED.value
-                if console:
-                    console.print(f"[red]Analysis failed for {video.video_id}: No result from batch[/red]")
+                    if console:
+                        console.print(f"[red]Analysis failed for {video.video_id}: Payload too large[/red]")
+                elif error_type in ("rate_limit", "overloaded"):
+                    video.error_code = ErrorCode.ANALYSIS_FAILED.value
+                    video.error_message = error_info.get("error", f"API {error_type} - retry exhausted")
+                    video.retry_count += 1
+                    if video.retry_count >= settings.max_retries:
+                        video.status = VideoStatus.FAILED.value
+                    if console:
+                        console.print(f"[red]Analysis failed for {video.video_id}: API {error_type}[/red]")
+                else:
+                    video.error_code = ErrorCode.ANALYSIS_FAILED.value
+                    video.error_message = error_info.get("error", "Batch analysis failed") if error_info else "No result from batch"
+                    video.retry_count += 1
+                    if video.retry_count >= settings.max_retries:
+                        video.status = VideoStatus.FAILED.value
+                    if console:
+                        console.print(f"[red]Analysis failed for {video.video_id}: {video.error_message}[/red]")
+
                 stats["failed"] += 1
 
         session.commit()
