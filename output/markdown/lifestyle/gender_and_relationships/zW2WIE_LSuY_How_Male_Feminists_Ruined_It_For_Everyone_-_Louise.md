@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "gender and relationships"
 tags: ["gender dynamics", "masculinity", "feminism", "social trends", "evolutionary psychology", "human behavior", "relationships", "sexual dynamics", "culture analysis", "social commentary"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # How Male Feminists Ruined It For Everyone - Louise Perry & Mary Harrington

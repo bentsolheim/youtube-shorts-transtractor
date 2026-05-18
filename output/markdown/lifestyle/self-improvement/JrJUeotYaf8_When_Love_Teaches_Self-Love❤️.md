@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["self-love", "relationships", "personal development", "emotional intelligence", "self-improvement", "inspirational", "lifestyle", "love", "self-acceptance", "emotional growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # When Love Teaches Self-Love❤️

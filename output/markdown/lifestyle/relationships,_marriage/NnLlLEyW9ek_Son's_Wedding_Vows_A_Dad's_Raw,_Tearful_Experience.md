@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, marriage"
 tags: ["wedding", "vows", "father", "son", "marriage", "relationship", "emotions", "growth", "appreciation", "family"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:42"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Son's Wedding Vows A Dad's Raw, Tearful Experience #divorce #lawyer #marriage #couple #relationship

@@ -10,7 +10,7 @@ category: "business"
 subcategory: "finance"
 tags: ["S\u0026P 500", "stock market", "finance", "investing", "valuation", "price-to-earnings ratio", "market performance", "investment strategy"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Howard Marks: The S&P500 Is a Bad Bet Right Now

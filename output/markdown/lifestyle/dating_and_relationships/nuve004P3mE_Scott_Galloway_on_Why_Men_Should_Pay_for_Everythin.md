@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating and relationships"
 tags: ["dating", "relationships", "gender", "marriage", "romance", "commitment", "sex differences", "social norms", "widowhood", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:00"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Scott Galloway on Why Men Should Pay for Everything When They’re on a Date With a Woman

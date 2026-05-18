@@ -11,7 +11,7 @@ ELEVENLABS_API_KEY={{ op://Private/ElevenLabs API Key/password }}
 # Processing settings
 WHISPER_MODEL=base
 WHISPER_DEVICE=cpu
-LLM_MODEL=claude-3-haiku-20240307
+LLM_MODEL=claude-haiku-4-5
 
 # Paths (optional, defaults shown)
 DATABASE_PATH=./data/ytts.db

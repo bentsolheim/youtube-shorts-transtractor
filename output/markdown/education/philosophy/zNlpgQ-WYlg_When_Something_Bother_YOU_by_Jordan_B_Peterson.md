@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["problem solving", "personal development", "philosophy", "Jordan Peterson", "mindset", "opportunities", "destiny", "self-improvement", "motivational", "life advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # When Something Bother YOU by Jordan B Peterson

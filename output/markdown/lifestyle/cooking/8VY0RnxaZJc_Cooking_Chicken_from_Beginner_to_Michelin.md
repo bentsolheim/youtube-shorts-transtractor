@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["chicken recipes", "cooking tutorials", "pan sauces", "stuffed chicken", "sous vide cooking", "Michelin-level cooking", "kitchen skills", "meal ideas", "food preparation", "culinary techniques"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Cooking Chicken from Beginner to Michelin

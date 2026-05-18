@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["IQ", "intelligence", "pride", "Lucifer", "intellectual humility", "cognitive abilities", "Jordan Peterson", "philosophy", "moral psychology", "spirituality"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:20"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Why High IQ Leads To Pride - Jordan Peterson

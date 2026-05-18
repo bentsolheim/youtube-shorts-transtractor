@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["chicken salad", "avocado", "healthy recipe", "fitness app", "meal prep", "food video", "cooking tutorial", "lifestyle content", "nutrition", "health and wellness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Chicken Salad Stuffed Avocado. WeRise App to train with me and meal plans 4 ur goals 👉 Iink in BIO

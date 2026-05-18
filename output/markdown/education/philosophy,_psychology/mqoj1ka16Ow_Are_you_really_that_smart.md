@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy, psychology"
 tags: ["critical thinking", "psychology", "philosophy", "human cognition", "communication", "Jordan Peterson", "mental processes", "intellectual discourse", "active learning", "active listening"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:58"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Are you really that smart?

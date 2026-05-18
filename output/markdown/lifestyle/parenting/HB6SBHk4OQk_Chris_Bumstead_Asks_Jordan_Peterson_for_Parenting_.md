@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["parenting", "fatherhood", "newborn", "relationship", "work-life balance", "Jordan Peterson", "Chris Bumstead", "advice", "lifestyle", "family"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Chris Bumstead Asks Jordan Peterson for Parenting Advice

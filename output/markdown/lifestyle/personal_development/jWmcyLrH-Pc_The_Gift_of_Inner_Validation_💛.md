@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["inner validation", "self-worth", "parenting", "personal development", "self-esteem", "contentment", "relationships", "social media", "fame", "recognition"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The Gift of Inner Validation 💛

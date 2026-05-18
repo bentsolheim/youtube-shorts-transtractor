@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "couples", "communication", "quality time", "date night", "relationship advice", "lifestyle", "personal development", "self-improvement", "healthy relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The Relationship Rule Most Couples Ignore | Then Wonder Why It Fails 💔

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["grief", "loss", "coping", "emotional resilience", "mental health", "personal growth", "metaphor", "emotional experiences", "lifestyle", "self-help"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:26"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Grief is like a stone

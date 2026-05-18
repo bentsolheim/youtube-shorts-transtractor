@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "masculinity", "emotional intelligence", "gender dynamics", "relationship compatibility", "emotional regulation", "self-respect", "stability", "responsibility", "partnership"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # good men operate at a frequency most women have never experienced... and it terrifies them #marriage

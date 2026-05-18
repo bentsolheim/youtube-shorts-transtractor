@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "motivation"
 tags: ["jordan peterson", "motivation", "self-improvement", "personal development", "goal-setting", "overcoming obstacles", "incremental progress", "mental models", "lifestyle design", "motivational speech"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Reduce The Gap | Jordan Peterson Motivational Speech

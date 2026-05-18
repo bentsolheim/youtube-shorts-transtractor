@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology, self-improvement"
 tags: ["people-pleasing", "self-improvement", "self-acceptance", "authenticity", "mental health", "interpersonal relationships", "psychology", "personal growth", "self-care", "mindfulness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The Root of People Pleasing 💛

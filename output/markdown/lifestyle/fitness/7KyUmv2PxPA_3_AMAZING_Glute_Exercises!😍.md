@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness"
 tags: ["glute exercises", "hip hinge", "single leg training", "lower body workout", "fitness tips", "strength training", "exercise demonstration", "athletic performance"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # 3 AMAZING Glute Exercises!😍

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["avoidant", "relationship", "learned helplessness", "emotional regulation", "attachment style", "mental health", "relationships", "psychology", "self-improvement", "dating"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The Most Dangerous Thing About Avoidants

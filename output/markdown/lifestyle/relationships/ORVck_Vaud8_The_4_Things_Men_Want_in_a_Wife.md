@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "marriage", "partner preferences", "gender dynamics", "dating advice", "self-improvement", "authenticity", "passion", "receptivity", "social commentary"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # The 4 Things Men Want in a Wife

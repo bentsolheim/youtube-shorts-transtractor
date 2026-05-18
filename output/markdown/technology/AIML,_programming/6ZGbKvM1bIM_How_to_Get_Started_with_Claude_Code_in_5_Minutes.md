@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "AI/ML, programming"
 tags: ["Claude Code", "AI programming assistant", "coding tutorial", "terminal-based AI", "AI-powered development", "getting started with AI coding", "AI-generated code", "AI for software development", "AI pair programmer", "AI coding tools"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # How to Get Started with Claude Code in 5 Minutes

@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["writing skills", "communication", "personal development", "articulation", "success strategies", "self-improvement", "productivity", "education", "humanities"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:05"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Writing Makes You UNSTOPPABLE.

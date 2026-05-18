@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "cloud computing"
 tags: ["aws", "cloud computing", "career advice", "skill development", "cloud practitioner certification", "aws projects", "well-architected framework", "github portfolio", "linkedin profile", "tech career transition"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:45"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # How I’d Land a 6-Figure AWS Job in 90 Days (From Zero)

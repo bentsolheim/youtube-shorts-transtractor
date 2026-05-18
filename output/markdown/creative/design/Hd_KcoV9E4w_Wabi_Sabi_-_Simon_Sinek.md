@@ -10,7 +10,7 @@ category: "creative"
 subcategory: "design"
 tags: ["wabi-sabi", "Japanese design", "imperfection", "beauty", "handmade", "ceramics", "natural materials", "acceptance", "love", "human qualities"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Wabi Sabi - Simon Sinek

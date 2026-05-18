@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology, interpersonal relationships"
 tags: ["gender differences", "self-revelation", "impression management", "interpersonal communication", "social psychology", "connection building", "vulnerability", "posturing", "boasting"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Women Open Up. Men Armor Up.

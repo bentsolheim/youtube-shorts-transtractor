@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "film analysis"
 tags: ["beauty and the beast", "disney analysis", "gender roles", "narcissism", "masculinity", "film criticism", "romantic relationships", "character analysis", "entertainment commentary", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:49"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # The Beauty and BEAST

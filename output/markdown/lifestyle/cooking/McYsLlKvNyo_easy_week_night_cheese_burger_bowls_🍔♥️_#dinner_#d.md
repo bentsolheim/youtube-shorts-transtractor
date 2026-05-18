@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["easy recipe", "dinner recipe", "cheeseburger bowl", "protein-rich", "weeknight meal", "ground beef", "quick and healthy", "customizable", "dinner ideas", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # easy week night cheese burger bowls 🍔♥️ #dinner #dinnerrecipe #easyrecipe #recipe #protein #burger

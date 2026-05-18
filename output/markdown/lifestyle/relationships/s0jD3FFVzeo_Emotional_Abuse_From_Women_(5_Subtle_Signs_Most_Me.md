@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["emotional abuse", "relationship dynamics", "signs of abuse", "male abuse", "controlling behavior", "relationship advice", "masculinity", "personal growth", "self-awareness", "healthy relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Emotional Abuse From Women (5 Subtle Signs Most Men Miss)

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["parenting", "child discipline", "father\u0027s role", "mother-father dynamics", "family relationships", "child development", "Jordan Peterson", "family dynamics", "parenting advice", "gender roles in parenting"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Mothers need to let the Fathers Discipline the Children | Jordan Peterson

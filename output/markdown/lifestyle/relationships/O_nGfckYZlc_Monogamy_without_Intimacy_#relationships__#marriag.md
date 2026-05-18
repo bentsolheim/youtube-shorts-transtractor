@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "marriage advice", "monogamy", "marriage issues", "intimacy", "sexual desire", "communication", "emotional abuse", "consent", "sexuality"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Monogamy without Intimacy? #relationships  #marriageadvice  #monogamy  #marriageissues #intimacy

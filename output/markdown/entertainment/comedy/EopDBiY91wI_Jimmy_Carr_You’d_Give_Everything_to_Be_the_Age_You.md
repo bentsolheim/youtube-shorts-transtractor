@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["comedy", "quality of life", "perspective", "historical comparison", "modern comforts", "health", "longevity", "materialism"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:39"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Jimmy Carr: You’d Give Everything to Be the Age You Are Today

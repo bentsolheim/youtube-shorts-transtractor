@@ -39,7 +39,7 @@ def get_db_session():
 @app.command()
 def auth():
     """Authenticate with YouTube using OAuth 2.0."""
-    from ytts.youtube.auth import authenticate
+    from ytts.youtube.auth import AuthenticationError, authenticate
 
     console.print("[bold]Starting YouTube OAuth 2.0 authentication...[/bold]")
 
@@ -50,8 +50,14 @@ def auth():
         else:
             console.print("[red]Authentication failed.[/red]")
             raise typer.Exit(1)
+    except AuthenticationError as e:
+        console.print(f"[red]Authentication failed: {e}[/red]")
+        raise typer.Exit(1)
+    except ValueError as e:
+        console.print(f"[red]Configuration error: {e}[/red]")
+        raise typer.Exit(1)
     except Exception as e:
-        console.print(f"[red]Authentication error: {e}[/red]")
+        console.print(f"[red]Unexpected error: {e}[/red]")
         raise typer.Exit(1)
 
 
@@ -67,9 +73,10 @@ def sync(
     console.print("[bold]Syncing liked videos from YouTube...[/bold]")
 
     session = get_db_session()
-    client = YouTubeClient()
 
     try:
+        client = YouTubeClient()
+
         with Progress(
             SpinnerColumn(),
             TextColumn("[progress.description]{task.description}"),
@@ -83,6 +90,9 @@ def sync(
         console.print(f"  New videos: {new_count}")
         console.print(f"  Updated: {updated_count}")
 
+    except ValueError as e:
+        console.print(f"[red]Authentication error: {e}[/red]")
+        raise typer.Exit(1)
     except Exception as e:
         console.print(f"[red]Sync error: {e}[/red]")
         raise typer.Exit(1)
@@ -206,21 +216,27 @@ def update(
         False, "--skip-analysis", help="Skip LLM analysis step"
     ),
 ):
-    """Sync liked videos from YouTube and process them in one step.
+    """Sync, process, and export in one step.
 
-    1. Syncs new liked videos from YouTube
+    1. Syncs only NEW liked videos (stops when encountering already-synced videos)
     2. Processes all pending videos (fetch transcripts + analyze)
+    3. Exports completed videos to markdown files
+
+    Use 'ytts sync' instead if you want to update metadata for existing videos.
     """
+    from ytts.export.generator import export_videos
     from ytts.pipeline.orchestrator import process_videos
     from ytts.youtube.client import YouTubeClient
 
     session = get_db_session()
 
     try:
-        # Phase 1: Sync
-        console.print("[bold]Phase 1: Syncing liked videos from YouTube...[/bold]")
+        # Phase 1: Sync (only new videos)
+        console.print("[bold]Phase 1: Syncing new liked videos from YouTube...[/bold]")
         client = YouTubeClient()
-        new_count, updated_count = client.sync_liked_videos(session, limit=limit, console=console)
+        new_count, updated_count = client.sync_liked_videos(
+            session, limit=limit, console=console, stop_on_existing=True
+        )
         console.print(f"[green]Sync complete![/green] New: {new_count}, Updated: {updated_count}")
 
         # Phase 2: Process
@@ -232,12 +248,25 @@ def update(
             console=console,
         )
 
+        # Phase 3: Export
+        console.print("\n[bold]Phase 3: Exporting to markdown...[/bold]")
+        settings = get_settings()
+        export_count = export_videos(
+            session,
+            output_dir=settings.output_dir,
+            console=console,
+        )
+
         console.print(f"\n[green]Update complete![/green]")
         console.print(f"  Synced: {new_count} new, {updated_count} updated")
         console.print(f"  Processed: {stats.get('transcripts_fetched', 0)} transcripts, {stats.get('analyzed', 0)} analyzed")
+        console.print(f"  Exported: {export_count} markdown files")
         if stats.get('failed', 0) > 0:
             console.print(f"  [red]Failed: {stats.get('failed', 0)}[/red]")
 
+    except ValueError as e:
+        console.print(f"[red]Authentication error: {e}[/red]")
+        raise typer.Exit(1)
     except Exception as e:
         console.print(f"[red]Error: {e}[/red]")
         raise typer.Exit(1)
@@ -386,6 +415,42 @@ def export(
         raise typer.Exit(1)
     finally:
         session.close()
+
+
+@app.command("test-download")
+def test_download(
+    video_id: str = typer.Argument(..., help="YouTube video ID to test"),
+):
+    """Test audio download for a specific video ID.
+
+    Useful for debugging yt-dlp issues with specific videos.
+    """
+    from ytts.transcripts.fetcher import TranscriptFetcher
+
+    console.print(f"[bold]Testing audio download for: {video_id}[/bold]")
+
+    settings = get_settings()
+    settings.ensure_dirs()
+
+    fetcher = TranscriptFetcher()
+
+    try:
+        audio_path = fetcher._download_audio(video_id)
+        if audio_path and audio_path.exists():
+            size_mb = audio_path.stat().st_size / (1024 * 1024)
+            console.print(f"[green]Success![/green]")
+            console.print(f"  Path: {audio_path}")
+            console.print(f"  Size: {size_mb:.2f} MB")
+        else:
+            console.print(f"[red]Download failed[/red]")
+            if fetcher.error_code:
+                console.print(f"  Error code: {fetcher.error_code.value}")
+            if fetcher.error_message:
+                console.print(f"  Error: {fetcher.error_message}")
+            raise typer.Exit(1)
+    except Exception as e:
+        console.print(f"[red]Error: {e}[/red]")
+        raise typer.Exit(1)
 
 
 @app.command()

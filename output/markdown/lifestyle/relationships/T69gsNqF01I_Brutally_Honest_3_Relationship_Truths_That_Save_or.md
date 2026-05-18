@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "marriage", "sex and intimacy", "communication", "desire", "conflict resolution", "mental health", "personal growth", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Brutally Honest: 3 Relationship Truths That Save or Sink Your Marriage

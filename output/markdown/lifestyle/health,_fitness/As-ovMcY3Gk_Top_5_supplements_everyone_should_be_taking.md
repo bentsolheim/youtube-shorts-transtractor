@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "health, fitness"
 tags: ["supplements", "health", "fitness", "nutrition", "creatine", "magnesium", "vitamin D", "fish oil", "electrolytes", "nutrient absorption"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:15"
 ---
 
 # Top 5 supplements everyone should be taking

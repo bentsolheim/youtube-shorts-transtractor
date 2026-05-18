@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["biblical marriage", "christian relationships", "dating advice", "personal growth", "relationship expectations", "becoming the right partner", "finding the right partner", "singleness", "marriage counseling", "religious lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # biblical marriage talk

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["psychology", "attachment theory", "fearful avoidant", "emotional intimacy", "relationship dynamics", "avoidance behavior", "emotional regulation", "mental health", "relationship advice", "interpersonal communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Psychologist Just Issued A Warning About Avoidants

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health, self-improvement"
 tags: ["affirmation", "masculinity", "self-esteem", "personal development", "relationships", "mental health", "mindfulness", "emotional support", "personal growth", "self-acceptance"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # One of the most affirming messages a person can receive regardless of gender is this. #shorts #viral

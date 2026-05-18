@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["ricky gervais", "comedy", "funny", "shorts", "celebrity interview", "whiskey", "entertainment news", "viral video", "comedy clip", "comedic personality"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:15"
 ---
 
 # RICKY GERVAIS 🐐😂 #rickygervais #shorts #comedy #funny

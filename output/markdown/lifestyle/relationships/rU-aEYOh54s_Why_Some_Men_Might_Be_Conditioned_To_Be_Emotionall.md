@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["emotional availability", "relationship dynamics", "gender roles", "dating culture", "healthy relationships", "psychology of romance", "masculinity", "social conditioning", "commitment issues", "romantic behaviors"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Why Some Men Might Be Conditioned To Be Emotionally Unavailable

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, social dynamics"
 tags: ["relationships", "gender dynamics", "dating", "social trends", "hoe-flation", "chopped man epidemic", "male-female dynamics", "self-worth", "mutual support"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Is There A "Chopped Man" Epidemic? -- Hoeflation 101 #podcast

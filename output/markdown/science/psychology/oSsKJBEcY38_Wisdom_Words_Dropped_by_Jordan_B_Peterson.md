@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["psychology", "evolutionary psychology", "fertility", "menstrual cycle", "birth control", "gender dynamics", "facial attractiveness", "masculinity", "femininity", "human behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationships", "discipline", "self-awareness", "jiu-jitsu", "personal growth", "lifestyle", "martial arts", "interpersonal skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # “Why disciplined men have better marriages.” #jamesjsexton

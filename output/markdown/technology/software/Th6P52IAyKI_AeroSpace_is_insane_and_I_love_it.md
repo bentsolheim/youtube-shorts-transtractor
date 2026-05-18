@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "software"
 tags: ["aerospace", "window tiling", "window management", "macos", "productivity", "customization", "keyboard shortcuts", "workspaces", "configuration", "power user"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # AeroSpace is insane and I love it

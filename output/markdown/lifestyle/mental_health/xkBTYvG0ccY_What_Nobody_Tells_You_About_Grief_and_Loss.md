@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["grief", "loss", "bereavement", "coping", "resilience", "mental health", "psychology", "life transitions", "emotional processing", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # What Nobody Tells You About Grief and Loss

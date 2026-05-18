@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "love", "attachment", "trauma", "psychology", "mental health", "emotional intelligence", "self-improvement", "personal growth", "family dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:29"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # The Psychology Of Why Healthy Love Feels Wrong

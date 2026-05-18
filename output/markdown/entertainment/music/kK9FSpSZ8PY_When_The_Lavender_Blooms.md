@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["The Paper Kites", "indie folk music", "when the lavender blooms", "good living", "positive change", "upbeat song", "Australian music", "indie music", "folk music", "lyrical analysis"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:09:45"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # When The Lavender Blooms

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["whipped cream", "homemade whipped cream", "whipped cream dispenser", "whipped cream recipe", "dessert topping", "holiday cooking", "cost-effective cooking", "Starbucks whipped cream", "DIY whipped cream", "cream whipping"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # How to Make Fresh Whipped Cream #whippedcream

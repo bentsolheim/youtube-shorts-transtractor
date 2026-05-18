@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "artificial intelligence"
 tags: ["GPT-5.2", "Opus 4.5", "language model", "AI benchmark", "coding task", "product requirements", "task completion", "model evaluation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # GPT-5.2 vs Opus 4.5: The Ultimate Coding Benchmark

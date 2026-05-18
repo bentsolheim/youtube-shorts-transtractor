@@ -10,7 +10,7 @@ category: "business"
 subcategory: "personal finance"
 tags: ["financial planning", "wealth management", "estate protection", "family legacy", "testamentary trust", "life insurance", "personal finance", "children\u0027s financial security", "asset preservation", "mindset for wealth building"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # How Smart Families Plan Financial Security For Their Children #mindset #wealth #money #shorts

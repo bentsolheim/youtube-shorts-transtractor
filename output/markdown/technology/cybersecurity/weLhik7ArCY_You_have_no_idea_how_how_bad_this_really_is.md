@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "cybersecurity"
 tags: ["npm", "package exploits", "supply chain attack", "cybersecurity", "malware", "credential theft", "data exfiltration", "github actions", "ci/cd security", "software supply chain security"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # You have no idea how how bad this really is.

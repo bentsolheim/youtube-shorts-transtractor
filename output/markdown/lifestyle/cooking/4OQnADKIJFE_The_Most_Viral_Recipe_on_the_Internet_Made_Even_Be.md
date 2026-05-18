@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["bacon", "potatoes", "layered dish", "viral recipe", "cooking tips", "food preparation", "texture", "chilling", "reheating", "visual appeal"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The Most Viral Recipe on the Internet Made Even Better

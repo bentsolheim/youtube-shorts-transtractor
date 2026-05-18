@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["truth", "boundaries", "agreements", "personal development", "communication", "relationships", "accountability", "non-negotiables", "shared calendar"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:27"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Hold The Line Of Truth

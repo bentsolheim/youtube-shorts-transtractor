@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "communication in relationships", "conflict resolution", "couples counseling", "personal growth", "emotional intelligence", "mental health", "self-improvement", "marriage guidance", "interpersonal skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The Conversation That Saves Your Relationship #relationshipadvice #marriage #couples

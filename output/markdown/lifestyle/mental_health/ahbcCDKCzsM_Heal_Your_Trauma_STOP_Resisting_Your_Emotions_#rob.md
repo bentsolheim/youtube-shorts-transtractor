@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["trauma", "emotions", "mental health", "mindfulness", "self-awareness", "psychology", "personal growth", "shadow work", "healing", "meditation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Heal Your Trauma: STOP Resisting Your Emotions #robinsharma

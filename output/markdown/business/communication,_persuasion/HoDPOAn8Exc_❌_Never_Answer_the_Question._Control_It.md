@@ -10,7 +10,7 @@ category: "business"
 subcategory: "communication, persuasion"
 tags: ["communication", "persuasion", "argument", "debate", "framing", "control the conversation", "avoiding manipulation", "strategic response"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # ❌ Never Answer the Question. Control It.

@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "sports"
 tags: ["Zlatan Ibrahimovi\u0107", "NAC Breda", "soccer goal", "slow motion", "sports highlight", "football", "Dutch Eredivisie", "epic shot", "athletic skills", "soccer talent"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Zlatan’s Insane Goal vs NAC Breda 🔥 (Slow Motion)

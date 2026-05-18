@@ -10,7 +10,7 @@ category: "education"
 subcategory: "mathematics"
 tags: ["a-level maths", "maths education", "probability", "geometric probability", "pi calculation", "maths concepts", "educational video", "maths memes", "a-level maths course"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # #alevel #maths #alevelcourse #memes #alevelmaths #educational #exam #mathematics #mathanswer

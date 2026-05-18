@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["narcissism", "psychological manipulation", "interpersonal conflict", "communication skills", "mental health", "self-help", "personal development", "conflict resolution", "de-escalation techniques", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Disarm Any Narcissist - Chade Hughes

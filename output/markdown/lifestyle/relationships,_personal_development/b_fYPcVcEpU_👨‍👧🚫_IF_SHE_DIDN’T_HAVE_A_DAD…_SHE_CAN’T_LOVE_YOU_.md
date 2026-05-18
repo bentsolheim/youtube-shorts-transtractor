@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, personal development"
 tags: ["relationships", "father-daughter dynamics", "attachment theory", "femininity", "personal growth", "dating advice", "relationship patterns", "emotional healing", "healthy partnerships", "self-respect"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # 👨‍👧🚫 IF SHE DIDN’T HAVE A DAD… SHE CAN’T LOVE YOU RIGHT 😈

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["gender roles", "relationships", "men\u0027s needs", "societal shifts", "value and respect", "interpersonal dynamics", "lifestyle", "self-worth", "providing and receiving"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # All Men Need THIS - Women must watch this video

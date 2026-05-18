@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology, social skills"
 tags: ["small talk", "communication", "psychology", "human connection", "social skills", "interpersonal relationships", "conversation", "social interaction", "personal development", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The Power of Small Talk #smalltalk #communication #psychology #humanconnection

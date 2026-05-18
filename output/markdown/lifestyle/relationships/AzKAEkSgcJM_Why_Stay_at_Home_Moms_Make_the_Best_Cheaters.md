@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["stay-at-home moms", "cheating", "infidelity", "household responsibilities", "gender roles", "relationships", "lifestyle", "social commentary", "controversial topics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:37"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Why Stay at Home Moms Make the Best Cheaters

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "health"
 tags: ["longevity", "life expectancy", "healthy aging", "nutrition", "diet", "whole foods", "community", "purpose", "exercise", "mobility"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:25"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Everyone Is Wrong About Longevity… Here’s the Truth 🤯

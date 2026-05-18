@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "philosophy, self-improvement"
 tags: ["mike tyson", "life purpose", "pain and suffering", "self-improvement", "personal growth", "philosophy", "motivational", "inspirational", "mindset", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Mike Tyson’s Realest Lesson About Purpose and Pain

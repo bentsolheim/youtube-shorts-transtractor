@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["comedy", "humor", "short video", "Nazi joke", "knock-knock joke", "BUCK BANDIT NETWORK", "funny", "short", "reels"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # That Time Rick Hoffman heard greatest knock knock joke of All-Time 🤣💀 #shorts #funny #short #reels

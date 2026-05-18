@@ -10,7 +10,7 @@ category: "other"
 subcategory: "philosophy"
 tags: ["philosophy", "critical thinking", "incompetence", "overconfidence", "government", "danger", "robert greene", "motivation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # What’s more dangerous — evil intentions, or foolish minds? Robert Greene

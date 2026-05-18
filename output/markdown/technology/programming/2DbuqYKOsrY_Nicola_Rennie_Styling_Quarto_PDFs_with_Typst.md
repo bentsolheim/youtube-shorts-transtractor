@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["quarto", "pdf", "typesetting", "latex", "typst", "reproducible-research", "document-styling", "quarto-extensions", "r-markdown", "technical-publishing"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Nicola Rennie: Styling Quarto PDFs with Typst

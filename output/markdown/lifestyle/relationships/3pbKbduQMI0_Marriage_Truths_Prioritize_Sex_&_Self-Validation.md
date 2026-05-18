@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage advice", "relationship tips", "sex and intimacy", "emotional maturity", "self-validation", "gender dynamics", "marital happiness", "healthy relationships", "personal growth", "communication in marriage"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Marriage Truths: Prioritize Sex & Self-Validation

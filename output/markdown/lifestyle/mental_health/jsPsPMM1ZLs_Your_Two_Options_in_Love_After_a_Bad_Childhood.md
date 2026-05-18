@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["mental health", "relationships", "childhood trauma", "self-love", "vulnerability", "emotional healing", "interpersonal dynamics", "attachment issues", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Your Two Options in Love After a Bad Childhood

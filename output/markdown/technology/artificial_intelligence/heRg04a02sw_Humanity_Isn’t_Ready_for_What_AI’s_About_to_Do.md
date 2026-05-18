@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "artificial intelligence"
 tags: ["artificial intelligence", "AI revolution", "data centers", "energy consumption", "superintelligence", "technology industry", "workforce transformation", "energy policy", "innovation leadership"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Humanity Isn’t Ready for What AI’s About to Do

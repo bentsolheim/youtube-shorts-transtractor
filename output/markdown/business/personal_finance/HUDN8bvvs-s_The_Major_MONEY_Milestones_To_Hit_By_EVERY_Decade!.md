@@ -10,7 +10,7 @@ category: "business"
 subcategory: "personal finance"
 tags: ["personal finance", "wealth-building", "financial milestones", "retirement planning", "debt management", "savings rate", "net worth targets", "risk management", "estate planning", "financial independence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # The Major MONEY Milestones To Hit By EVERY Decade!

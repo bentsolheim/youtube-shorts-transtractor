@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating and relationships"
 tags: ["dating", "relationships", "gender double standards", "sexuality", "body count", "self-control", "discretion", "high-value partner"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Body count convo TRIGGERS her?! whatever podcast

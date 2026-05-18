@@ -10,7 +10,7 @@ category: "science"
 subcategory: "physics"
 tags: ["aristotle", "time paradox", "philosophy of time", "physics", "metaphysics", "quantum physics", "science", "space exploration"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:03"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The Paradox of Time according to Aristotle #paradox #illusion #mathematics #quantumphysics #science

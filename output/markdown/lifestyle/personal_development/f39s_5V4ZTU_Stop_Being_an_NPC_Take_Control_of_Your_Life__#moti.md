@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["motivation", "personal development", "self-improvement", "mindset", "intentional living", "taking control", "non-playable character", "passive observer", "life direction", "purpose"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Stop Being an NPC Take Control of Your Life  #motivation #podwork #mindset #mindsetminute #success

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal growth"
 tags: ["emotional intelligence", "personal development", "sensitivity", "mindset", "self-acceptance", "mental health", "motivation", "inspiration", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:32"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Feeling Everything Deeply Isn’t a Curse — It’s Your Power | #shorts

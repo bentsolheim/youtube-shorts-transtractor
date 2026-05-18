@@ -1,0 +1,101 @@
+---
+title: "The REAL difference between women and men"
+channel: "Rabbi Manis Friedman"
+video_id: "GhBdK8DfShE"
+url: "https://www.youtube.com/watch?v=GhBdK8DfShE"
+duration: "12:41"
+published: "2023-06-18"
+liked_at: "2023-06-30"
+category: "lifestyle"
+subcategory: "relationships"
+tags: ["relationships", "gender differences", "marriage advice", "dating tips", "love and attraction", "Rabbi Manis Friedman"]
+transcript_sources: ["elevenlabs_api", "whisper_local"]
+processed_at: "2026-01-29T19:59:39"
+---
+
+# The REAL difference between women and men
+
+**Channel**: Rabbi Manis Friedman
+**Duration**: 12:41
+**Published**: 2023-06-18
+
+[Watch on YouTube](https://www.youtube.com/watch?v=GhBdK8DfShE)
+
+
+## Summary
+
+The video discusses the key differences between men and women, and how to identify the right partner for marriage based on how they make each other feel - secure and confident in their gender roles.
+
+
+## Key Takeaways
+
+
+- A woman should feel comfortable and secure being herself when with a potential partner, not just sexually attracted to him
+
+- A man should feel that he would be happy to take care of and provide for a woman, making her feel confident in her femininity
+
+- People often confuse lust and sexual attraction with love, and need to have a clear vision of what they are looking for in a spouse
+
+
+
+
+## Topics
+
+
+- Gender differences between men and women
+
+- Identifying the right partner for marriage
+
+- Misconceptions about love and relationships
+
+
+
+
+## Tags
+
+
+`relationships` 
+
+`gender differences` 
+
+`marriage advice` 
+
+`dating tips` 
+
+`love and attraction` 
+
+`Rabbi Manis Friedman`
+
+
+
+
+## Transcripts
+
+
+
+### Elevenlabs Api
+
+
+*Speakers detected: 1*
+
+
+
+
+**Speaker 0** (0.1s): So,   you   were   asking   what   is   the   sign   or   the   indication   that   this   is   the   right   person   for   you?   And   this   we   have   to   get   into   the   difference   between   a   man   and   a   woman.   If   a   man   asks,   "How   do   I   know?"   There's   a   different   answer   than   if   a   woman   asks,   "How   do   I   know?"   Because   men   and   women   are   different.   (bell dings)   I   know   you're   not   allowed   to   say   that   these   days,   but   they   are.   (laughs)   Strange   times   they're   finally.   Oh,   yeah.   Oh,   yeah.   Yeah.   If   a   man   says,   "I'm   a   man."   (Yiddish)   If   a   woman   says,   "I'm   a   man."   That's   a   man.   (laughs)   Hmm.   It's,   it's...   The   insanity   is,   is   mind-boggling.   So,   here's,   here's   the   difference.   A   man   is   sitting   with   a   woman,   naturally   there   is   some   sexual   energy.   Positive,   negative,   better,   worse,   but   there's   always   some   sexual   tension.   So,   a   woman   says,   "I   wanna   marry   this   guy,   because   when   I'm   sitting   with   him,   I   get   so   excited.   He   turns   me   on."   That   is   not   a   reason   to   marry   someone.   Because   there   are   a   thousand   other   women   who   would   get   just   as   turned   on   by   this   guy,   so   why   should   you   marry   him?   It's,   it's,   it's   impersonal.   But   if   a   woman   is   sitting   with   a   man,   and   suddenly   she   realizes   that   she   feels   very   good   being   herself.   She   feels   good   being   a   woman,   no   tension,   no,   no,   no   pressure,   no,   no   contest.   He   is   making   her   feel   good   about   herself   as   a   woman.   This   is   not   gonna   happen   with   just   any   good-looking   guy.   Such   a,   such   a,   a   guy,   marry   him   immediately.   On   the   other   hand,   a   man   is   sitting   with   a   woman   and   he   suddenly   feels   really   comfortable   being   a   man.   She   is   bringing   out   the   man   in   him.   It's   not   gonna   happen   with   every   pretty   girl.   With   most   girls,   you're   gonna   feel   a   little   tension,   a   little,   a   little   competition,   a   little   pressure   to   be   cute,   to   say   something   smart,   to   make   a   good   impression.   So,   if   he's   excited   about   her   sexually,   so   have   sex,   why   are   you   marrying   her?   But   if   she   makes   you   feel   like   a   man,   boy,   that's   rare.   That's   something   ...   That's   good   chemistry.   But   now   we   have   to   know   what   does   it   mean   to   feel   like   a   woman   and   what   does   it   mean   to   feel   like   a   man?   (clears throat)   So,   a   man   calls   me,   he   says,   "I'm   going   out   with   this   woman.   We've   gone   out   for   a   long   time.   She   is   the   most   amazing   woman   I   have   ever   met.   She's   got   every   virtue,   she   is   the   smartest,   she's   the   best,   she's   the   most   capable,   she's   the   life   of   the   party,   she   is   so   funny,   she's   ...   But   I   don't,   I   don't   know,   I   can't   ...   I   can't   bring   myself   to   propose   to   her.   I   don't   know   why."   I   said,   "I   know   why.   She   doesn't   need   you."   (laughs)   "There's   nothing   you   can   give   her.   She's   smarter   than   you,   stronger   than   you,   more   capable   than   you,   more   fun   than   you   (laughs) ,   better   looking   than   you.   What   are   you   w-   what   are   you   gonna   give   her   if   you   marry   her?"   A   woman   calls   and   says,   "I'm   going   out   with   a   guy.   Never   seen   such   a,   such   a   delightful,   gentle,   considerate,   kind   individual.   But   why,   why   am   I   not   marrying   him?"   I   said,   "Because   you   don't   wanna   marry   him.   You   want   to   adopt   him   and   be   his   mother."   (laughs)   That's   not   feeling   like   a   woman.   He's   so   sweet,   he's   so   gentle,   he's   so   safe.   (laughs)   So,   so   adopt   him.   To   make   a   woman   feel   like   a   woman,   she   has   to   feel   so   confident   and   so   comfortable   that   she   can   trust   this   guy   with   her   eyes   closed.   She   can   surrender   herself   to   him   and   never   have   a   doubt   or   a   worry.   That's   a,   a   feeling   of   a   woman.   She'll   follow   him   wherever   he   wants   to   go,   whatever   his   life   is,   I'll   make   it   mine.   I'm,   I'm   all   your-   I'm   all   yours,   because   you   make   me   secure,   safe.   I   trust   you.   If   a   guy   says,   "I'm   going   out   with   a   woman,   I   feel   so   safe."   (laughs)   You'll   make   a   good   wife.   (laughs)   You're,   you're   not   gonna   be   the   husband.   So,   what   should   a   man   feel?   A   man   should   feel,   "I'm   sitting   with   this   woman,   I   can't   believe   it,   but   I   would   be   happy   to   take   care   of   her   for   the   rest   of   my   life.   Whatever   she   needs-...   I'll   be   her   man.   She   makes   me   confident.   He   makes   her   secure.   She   makes   him   confident.   That's   the   difference   between   men   and   women.   And   you   need   to   feel   that   on   the   first   date?   No.   I   mean,   yeah,   if...   Halevai.   If   you   can   feel   it   on   the   first   date,   you're,   you're   blessed.   No,   the   first   date   is   always   a   little   awkward,   which   is   natural,   so   you   can't   really   tell   from   a   first   date.   By   a   third   date?   Yeah,   y-   you   could...   Many   people   after   three   times,   "Wow,"   'cause   this   is   so   different.   F-   so   you   know,   you   know,   not   any   guy   is   gonna   make   me   feel   this   way.   So,   to   say,   "Oh,   yeah.   Yeah.   He,   he's   okay,   but,   you   know,   let's   check   out   some   more   guys."   You   check,   you   can   check   out,   um,   a,   a   thousand   more   guys.   He's,   he's   not   gonna   feel   like   this.   So,   again,   we   confuse   love   with   sex.   We   confuse   sex   with,   with   lust.   Uh,   uh,   we   don't   know   anything   anymore.   We   need   definitions,   clarity.   Clarity.   "You   really   wanna   get   married?   When?   Give   me   a   date."   "Well,   whenever..."   No,   no,   no.   Don't,   don't,   don't   do   that.   You   wanna   be   married   when?   By   June?   "No,   not   this   year."   Okay.   Skip   it.   You're   not   getting   married...   Don't,   don't,   you   know,   don't   complain   to   people   you're   not   married.   You   don't   wanna   be.   If   you   can't   put   a   date   on   it,   you're   not   serious.   And   not   only   marriage,   you   see.   People   say,   "I've   been   looking.   I've   been   looking   years,   I   can't   f-"   What   are   you   looking   for?   What   are   you   looking?   (laughs)   "Oh,   I'm   looking   for   a   guy."   "I'm   looking   for   a   girl."   You   haven't   found   one   yet?   (laughs)   No,   no,   no.   I   mean,   a   special   guy.   Never   met   a   special   guy?   Okay,   so   he's   married,   but   he's   special.   (laughs)   He's   a   very   special   guy.   He   doesn't   wanna   marry   you.   But   don't   say   you've   never   met   a   special   guy.   So   then   they   say,   "Oh,   come   on.   I   mean,   um,   you,   you   know,   the   one   for   me."   I   say,   "Oh,   the   one?"   (laughs)   The   one.   Yeah,   I-   You   know   what   the   one   is   called?   There's   a   name   for   it.   It's   called   husband.   (laughs)   So   here's   a   good   idea.   Stop   looking   for   a   guy.   Don't   marry   a   guy,   'cause   guys   are   worthless.   Can't   trust   them,   can't   rely   on   them,   they   lie   to   you.   Stay   away   from   guys.   Find   your   husband,   and   you'll   be   in   heaven.   It   cuts   out   a   lot   of,   you   know,   bad   dates.   And   the   same   thing   with   a   wife.   You're   not   looking   for   a   girl.   You're   not   looking   for   a   special   girl.   You're   not   looking   for   a   beautiful   girl.   You're   looking   for   your   wife,   'cause   if   you   don't   want   a   wife,   then   you   don't   wanna   get   married.   (laughs)   So   stop   complaining   that   you   can't   get   married.   You're   getting   exactly   what   you   want.   You   want   a   date?   You   got   a   date.   If   you   wanted   marriage,   you   would   get   a   marriage.   (laughs)   So,   practical   advice.   Don't   ask   for   a,   a   date.   Like   if   you're,   if   you're   praying,   if   you're   davening,   and   you're   asking   God,   "Please,   please,   help   me   meet   somebody,"   uh,   that's   a   silly   prayer.   You're   meeting   people   all   the   time.   What   are   you,   what   are   we...   What   kind   of   prayer   is   that?   You   know,   "Help   me   meet   somebody   really   nice."   That's   not   a   good   prayer.   "Help   me   meet   my   husband."   Still   not   a   good   prayer.   You're   gonna   meet   him,   and   then   what?   (laughs)   You   don't   wanna   meet   him.   You   wanna   be   married.   That's   what   you   should   be   praying   for.   Uh,   you   don't   want,   you   don't,   don't   just   wanna   be   married.   You   wanna   have   a   family.   That's   what   you're   praying   for.   So   your   prayer   should   be,   "This   time   next   year,   I   should   have   my   own   family."   Done,   settled   into   my   own   family,   in   my   house,   with   my   husband,   and   maybe   with   a   baby.   That's   talking.   That's   real.   The   idea   is   to   start   a   family.   This   is   not   a   teenage   romance.   "Me   and   you   in   the   sunset."   No.   It's   not   me   and   you.   It's   a   family.   So   marriage   is   a   serious   business.   Take   it   seriously.   Stop   flirting   with   it.   We   have   a   Sunday   night   program   for   VIPs   that   you   might   be   interested   in.   It's   informal.   It's   questions   and   answers.   It's   conversation.   It's   really   relaxed.   It's   really   pleasant,   enjoyable,   informative,   and,   uh,   kind   of   community-like.   It's   a   Sunday   night   program.   There's   a,   um,   Wednesday   morning   program   for   the   VIPs,   and   there's   a   Wednesday   night   program.   All   of   it   just   conversation,   casual,   laid-back,   unscripted.   So   join   us.   Take   a   look.   Click,   uh,   the   link   below   and   see   which,   which   of   the   three   suits   you   best,   and   join   us   for   some   enjoyable   conversation.
+
+
+
+
+---
+
+
+### Whisper Local
+
+
+
+So you're asking, what is the sign or the indication that this is the right person for you? And this we have to get into the difference between a man and a woman. If a man asks, how do I know? There's a different answer than if a woman asks, how do I know? Because men and women are different. I know you know a lot of say that these days, but they are strange times before you go. Yeah, if a man says, I'm a man, I love Daphne. If a woman says, I'm a man, that's a man. The insanity is mind-boggling. So here's the difference. A man is sitting with a woman. Naturally, there is some sexual energy, positive, negative, better, worse, but there's always some sexual tension. So a woman says, I want to marry this guy because when I'm sitting with him, I get so excited. It turns me on. That is not a reason to marry someone. Because there are a thousand other women who would get just as turned on by this guy. So why should you marry him? It's impersonal. But if a woman is sitting with a man, and suddenly she realizes that she feels very good being herself, she feels good being a woman. No tension. No, no, no pressure. No, no contest. He is making her feel good about herself as a woman. This is not going to happen with just any good looking guy. Such a guy, marry him immediately. On the other hand, a man is sitting with a woman and he suddenly feels really comfortable being a man. She is bringing out the man in him. It's not going to happen with every pretty girl. With most girls, you're going to feel a little tension, a little competition, a little pressure to be cute, to say something smart, to make a good impression. So if he's excited about her sexually, so have sex. Why are you marrying her? But if she makes you feel like a man, boy, that's rare. That's good chemistry. But now we have to know what does it mean to feel like a woman and what does it mean to feel like a man? So a man calls me. He says, I'm going out with this woman. We've gone out for a long time. She is the most amazing woman I have ever met. She's got every virtue. She is the smartest. She's the best. She's the most capable. She's the life of the party. She is so funny. She's with, I don't know. I can't bring myself to propose to her. I don't know why. I said, I know why. She doesn't need you. There's nothing you can give her. She's smarter than you, stronger than you, more capable than you, more fun than you, better looking than you. What are you going to give her if you marry her? A woman calls and says, I'm going out with a guy, never seen such a delightful, gentle, considerate, kind individual. But why am I not marrying him? I said, because you don't want to marry him, you want to adopt him and be his mother. That's not feeling like a woman. He's so sweet. He's so gentle. He's so safe. So adopt him. To make a woman feel like a woman, she has to feel so confident and so comfortable that she can trust this guy with her eyes closed. She can surrender herself to him and never have a doubt or a worry. That's a feeling of a woman. She'll follow him wherever he wants to go, whatever his life is. I'll make it mine. I'm all yours. Because you make me secure, safe. I trust you. If a guy says, I'm going out with a woman, I feel so safe. You'll make a good wife. You're not going to be the husband. So what should a man feel? A man should feel, I'm sitting with this woman. I can't believe it. But I would be happy to take care of her for the rest of my life. Whatever she needs, I'll be her man. She makes me confident. He makes her secure. She makes him confident. That's the difference between men and women. And you need to feel that on the first date. No, I mean, if you can feel it on the first date, you're blessed. No, the first date is always a little awkward, which is natural. So you can't really tell from the first date. By a third date, yeah, many people after three times, wow, because this is so different. So you know, you know, not any guy is going to make me feel this way. So to say, yeah, he's okay, but let's check out some more guys. You can check out a thousand more guys. He's not going to feel like this. So again, we confuse, love with sex. We confuse sex with, with lust. We don't know anything anymore. We need definitions, clarity, clarity. You really want to get married? When? Give me a date. Well, whenever, no, no, no, don't do that. You want to be married when? By June? No, not this year. Okay, skip it. You're not getting married. Don't, you know, don't complain to people you're not married. You don't want to be. If you can't put a date on it, you're not serious. And not only marriage, you see? People say, I've been looking, I've been looking years. I can't, what are you looking for? What are you looking? Oh, I'm looking for a guy. I'm looking for a girl. You haven't found one yet? No, no, no, I mean a special guy. Never met a special guy. Okay, so he's married, but he's special. He's a very special guy. He doesn't want to marry you. But don't say you've never met a special guy. So then they say, oh, come on, I mean, you know, the one for me. Oh, the one, the one, you know, what the one is called? There's a name for it. It's called husband. So here's a good idea. Stop looking for a guy. Don't marry a guy. Because guys are worthless. You can't trust them. You can't rely on them. They lie to you. Stay away from guys. Find your husband and you'll be in heaven. It cuts out a lot of, you know, bad dates. And the same thing with a wife. You're not looking for a girl. You're not looking for a special girl. You're not looking for a beautiful girl. You're looking for your wife. Because if you don't want a wife, then you don't want to get married. So stop complaining that you can't get married. You're getting exactly what you want. You want a date? You got a date. If you wanted marriage, you would get a marriage. So practical advice. Don't ask for a date. Like if you're if you're praying, if you're dawdling, and you're asking God, please, please help me meet somebody. That's a silly prayer. You're meeting people all the time. What do you, what do we, what kind of prayer is that? No, help me meet somebody really nice. That's not a good prayer. Sure, help me meet my husband. Still not a good prayer. You're going to meet him and then what? You don't want to meet him. You want to be married. That's what you should be praying for. You don't know it. You don't just want to be married. You want to have a family. That's what you're praying for. So your prayer should be this time next year I should have my own family. Done, settled into my own family in my house with my husband and maybe with a baby. That's talking. That's real. The idea is to start a family. This is not a teenage romance. Me and you in the sunset. Not me and you. It's a family. So marriage is a serious business. Take it seriously. Stop flirting with it. We have a Sunday night program for VIPs that you might be interested in. It's informal. It's questions and answers. It's conversation. It's really relaxed. It's really pleasant, enjoyable, informative and kind of community-like. It's a Sunday night program. There's a Wednesday morning program for the VIPs. And there's a Wednesday night program. All of it, just conversation, casual, laid back, unscripted. So join us. Take a look, click, grab a link below and see which of the three suits you best and join us for some enjoyable conversation.
+
+
+---
+
+

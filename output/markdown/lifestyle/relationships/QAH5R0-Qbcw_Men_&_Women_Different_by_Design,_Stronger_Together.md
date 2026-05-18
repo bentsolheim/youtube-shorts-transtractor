@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender differences", "communication", "marriage", "dating", "understanding", "complementary", "connection", "productivity", "instincts"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:25"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Men & Women: Different by Design, Stronger Together #marriedlife

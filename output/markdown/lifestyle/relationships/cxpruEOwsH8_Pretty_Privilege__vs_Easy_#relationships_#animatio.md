@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "animation", "stoicism", "privilege", "flirting", "communication", "respect", "behavior", "couples"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Pretty Privilege  vs Easy #relationships #animation #stoicism

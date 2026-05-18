@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["gender differences", "focus", "productivity", "inner peace", "personal development", "relationships", "communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:27"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Being focused is peace | Alison Armstrong

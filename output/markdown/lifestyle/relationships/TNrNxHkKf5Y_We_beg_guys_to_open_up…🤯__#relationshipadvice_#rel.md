@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "emotional expression", "communication", "relationship advice", "relationship tips", "masculinity", "femininity", "vulnerability"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # We beg guys to open up…🤯  #relationshipadvice #relationshiptips #thediaryofaceo

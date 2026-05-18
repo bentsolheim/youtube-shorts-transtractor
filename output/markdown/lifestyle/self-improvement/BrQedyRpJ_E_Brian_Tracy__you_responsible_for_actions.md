@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["emotional responsibility", "self-improvement", "positive affirmations", "personal growth", "mindset and emotions", "overcoming negativity", "Brian Tracy", "motivation", "self-help", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Brian Tracy : you responsible for actions?

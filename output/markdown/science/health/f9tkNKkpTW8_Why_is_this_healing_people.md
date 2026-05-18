@@ -10,7 +10,7 @@ category: "science"
 subcategory: "health"
 tags: ["carnivore diet", "meat-only diet", "health benefits", "Vilhelm Stefansson", "Inuit diet", "scurvy", "nutrient deficiency", "health myths", "traditional diets", "disease prevention"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Why is this healing people?

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "communication in relationships", "marriage counseling", "habit formation", "personal growth", "self-improvement", "wellness", "mental health", "lifestyle tips", "couples therapy"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:34"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # The Walk That Can Rescue Your?: #winningminds #motivation #selfcare #selfimprovement #duet

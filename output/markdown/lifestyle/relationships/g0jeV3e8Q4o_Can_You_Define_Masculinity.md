@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["masculinity", "relationships", "vulnerability", "emotional expression", "gender dynamics", "partner preferences", "lifestyle", "self-improvement", "dating advice", "interpersonal communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:47"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Can You Define Masculinity?

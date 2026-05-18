@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["emotional intelligence", "relationships", "self-awareness", "accountability", "avoidance", "denial", "control", "personal growth", "interpersonal dynamics", "human behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Emotionally intelligent partners will see through you #Relationship #Love #truth #reality 

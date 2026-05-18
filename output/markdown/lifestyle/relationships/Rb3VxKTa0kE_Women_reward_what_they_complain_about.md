@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "sexual selection", "attention-seeking", "evolutionary psychology", "male behavior", "female behavior", "modern relationships", "gender roles", "sexual currency"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Women reward what they complain about

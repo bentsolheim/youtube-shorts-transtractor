@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness"
 tags: ["Copenhagen plank", "hip mobility", "groin strengthening", "adductor exercises", "fitness tips", "exercise modifications", "bodyweight training", "flexibility improvement", "strength training"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # The Huge Secret Benefit Of Copenhagen Planks

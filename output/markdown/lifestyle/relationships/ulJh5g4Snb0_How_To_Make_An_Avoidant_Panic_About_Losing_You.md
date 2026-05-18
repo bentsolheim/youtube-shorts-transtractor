@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["avoidant partner", "relationship advice", "relationship dynamics", "attachment styles", "dating strategies", "vanishing point", "getting an avoidant back", "losing an avoidant partner", "relationship psychology", "relationship tips"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:09:36"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # How To Make An Avoidant Panic About Losing You

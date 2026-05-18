@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["philosophy", "knowledge", "ignorance", "wisdom", "Socrates", "Picasso", "beginner\u0027s mindset", "intellectual humility", "personal growth", "self-awareness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:12"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Why Smart People Say They Know Nothing - Alain De Botton

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["dating advice", "relationship dynamics", "communication in relationships", "setting boundaries", "relationship responsibility", "mixed signals in dating", "making plans in relationships", "relationship red flags", "moving on from relationships", "self-awareness in relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # He Talks About Dates But Never Makes the Plans (Why & What to Do)

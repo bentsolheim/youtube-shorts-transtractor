@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["music video", "love song", "relationship", "intimacy", "Zach Webb"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Close to You

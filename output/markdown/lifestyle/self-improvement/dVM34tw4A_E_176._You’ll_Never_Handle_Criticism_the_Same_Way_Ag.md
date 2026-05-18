@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["criticism", "self-improvement", "personal growth", "forgiveness", "friendship", "confession", "personal development", "self-awareness", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:19"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # 176. You’ll Never Handle Criticism the Same Way Again

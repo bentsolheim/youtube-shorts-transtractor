@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["intelligence", "personal growth", "humility", "responsibility", "entitlement", "psychology", "Jordan Peterson", "personal development", "self-awareness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # The Biggest Enemy of an Intelligent Person | Jordan Peterson

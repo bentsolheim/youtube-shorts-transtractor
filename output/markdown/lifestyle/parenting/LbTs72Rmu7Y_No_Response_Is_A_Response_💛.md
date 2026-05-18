@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "parenting"
 tags: ["parenting", "rude behavior", "discipline", "responsibility", "communication", "child development", "conflict resolution", "family dynamics", "emotional intelligence", "self-regulation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # No Response Is A Response 💛

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["mindset", "perception", "attention", "reality", "manifestation", "personal development", "self-awareness", "positive thinking", "motivation", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # what we notice become our reality

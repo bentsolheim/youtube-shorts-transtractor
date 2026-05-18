@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["psychology", "self-awareness", "emotions", "behavior", "narcissism", "self-perception", "personal growth", "mindfulness", "human behavior", "self-discovery"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # You don’t know who you are! Robert Green #humanbehavior #psychology #narcissist

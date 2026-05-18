@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "family, parenting"
 tags: ["motherhood", "parenting", "family dynamics", "sacrifice", "archetypes", "Virgin Mary", "Jordan Peterson", "philosophy", "psychology", "human development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Jordan Peterson: Society Forgot This About the Role of a Mother

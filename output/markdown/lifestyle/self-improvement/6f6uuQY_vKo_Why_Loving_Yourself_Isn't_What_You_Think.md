@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["self-love", "ego", "self-acceptance", "self-improvement", "personal growth", "relationships", "mindfulness", "spirituality", "Rabbi Manis Friedman", "self-care"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Why Loving Yourself Isn't What You Think

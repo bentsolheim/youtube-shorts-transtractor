@@ -50,17 +50,11 @@ class VideoAnalyzer:
         Returns:
             AnalysisResult if successful, None otherwise.
         """
-        # Truncate transcript if too long (leave room for prompt and response)
-        max_transcript_chars = 20000
-        transcript_text = transcript.content[:max_transcript_chars]
-        if len(transcript.content) > max_transcript_chars:
-            transcript_text += "... [truncated]"
-
         prompt = ANALYSIS_PROMPT.format(
             title=video.title,
             channel=video.channel_name or "Unknown",
             duration=video.duration_formatted,
-            transcript=transcript_text,
+            transcript=transcript.content,
         )
 
         try:
@@ -81,54 +75,85 @@ class VideoAnalyzer:
         self,
         video: Video,
         transcript: Transcript,
-    ) -> tuple[str, Optional[AnalysisResult]]:
-        """Analyze a single video transcript asynchronously.
+    ) -> tuple[str, Optional[AnalysisResult], Optional[dict]]:
+        """Analyze a single video transcript asynchronously with retry logic.
 
         Args:
             video: Video model instance.
             transcript: Transcript model instance.
 
         Returns:
-            Tuple of (custom_id, AnalysisResult or None).
+            Tuple of (custom_id, AnalysisResult or None, error_info or None).
+            error_info contains {"type": "rate_limit"|"overloaded"|"payload_too_large", ...}
         """
-        max_transcript_chars = 20000
-        transcript_text = transcript.content[:max_transcript_chars]
-        if len(transcript.content) > max_transcript_chars:
-            transcript_text += "... [truncated]"
-
         prompt = ANALYSIS_PROMPT.format(
             title=video.title,
             channel=video.channel_name or "Unknown",
             duration=video.duration_formatted,
-            transcript=transcript_text,
+            transcript=transcript.content,
         )
 
         custom_id = f"{video.video_id}_{transcript.source}"
 
-        try:
-            response = await self.async_client.messages.create(
-                model=self.settings.llm_model,
-                max_tokens=1024,
-                messages=[{"role": "user", "content": prompt}],
-            )
-            content = response.content[0].text
-            result = self._parse_response(content, self.settings.llm_model)
-            return (custom_id, result)
-        except anthropic.APIError as e:
-            logger.error(f"API error for {video.video_id}: {e}")
-            return (custom_id, None)
+        # Check for payload too large before sending
+        from ytts.analysis.retry import (
+            is_payload_too_large,
+            is_overloaded_error,
+            is_rate_limit_error,
+            get_backoff_delay,
+            OVERLOAD_RETRY_DELAY,
+        )
+
+        if is_payload_too_large(prompt):
+            logger.warning(f"Payload too large for {video.video_id} (transcript: {len(transcript.content)} chars)")
+            return (custom_id, None, {"type": "payload_too_large"})
+
+        # Retry loop
+        attempt = 0
+        last_error = None
+
+        while True:
+            try:
+                response = await self.async_client.messages.create(
+                    model=self.settings.llm_model,
+                    max_tokens=1024,
+                    messages=[{"role": "user", "content": prompt}],
+                )
+                content = response.content[0].text
+                result = self._parse_response(content, self.settings.llm_model)
+                return (custom_id, result, None)
+
+            except anthropic.APIError as e:
+                last_error = e
+                delay = get_backoff_delay(attempt, e)
+
+                if delay is not None:
+                    error_type = "overloaded" if is_overloaded_error(e) else "rate_limit"
+                    logger.warning(f"API {error_type} for {video.video_id}, waiting {delay}s (attempt {attempt + 1})")
+                    await asyncio.sleep(delay)
+                    attempt += 1
+                else:
+                    # Max retries exceeded or non-retryable error
+                    error_type = None
+                    if is_overloaded_error(e):
+                        error_type = "overloaded"
+                    elif is_rate_limit_error(e):
+                        error_type = "rate_limit"
+                    logger.error(f"API error for {video.video_id}: {e}")
+                    return (custom_id, None, {"type": error_type, "error": str(e)})
 
     def analyze_batch(
         self,
         videos_with_transcripts: list[tuple[Video, Transcript]],
-    ) -> dict[str, Optional[AnalysisResult]]:
+    ) -> dict[str, tuple[Optional[AnalysisResult], Optional[dict]]]:
         """Analyze multiple videos using parallel async API calls.
 
         Args:
             videos_with_transcripts: List of (Video, Transcript) tuples.
 
         Returns:
-            Dict mapping custom_id (video_id_source) to AnalysisResult.
+            Dict mapping custom_id (video_id_source) to (AnalysisResult, error_info).
+            error_info is None on success, or dict with error details on failure.
         """
         if not videos_with_transcripts:
             return {}
@@ -149,14 +174,14 @@ class VideoAnalyzer:
         logger.info(f"Analyzing {len(videos_with_transcripts)} transcripts in parallel...")
         results_list = asyncio.run(run_all())
 
-        # Convert list of tuples to dict, filtering out exceptions
+        # Convert list of tuples to dict, including error info
         results = {}
         for item in results_list:
             if isinstance(item, Exception):
                 logger.error(f"Analysis failed: {item}")
             elif item is not None:
-                custom_id, result = item
-                results[custom_id] = result
+                custom_id, result, error_info = item
+                results[custom_id] = (result, error_info)
 
         return results
 

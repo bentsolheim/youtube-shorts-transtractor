@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["blue-collar", "job interview", "workplace comedy", "employee behavior", "safety protocols", "coworker relationships", "animated video", "humor", "satire", "employment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Blue collar interview 😂😂😂😂 #funny #customer #formeremployer #animation #previousemployer #employeef

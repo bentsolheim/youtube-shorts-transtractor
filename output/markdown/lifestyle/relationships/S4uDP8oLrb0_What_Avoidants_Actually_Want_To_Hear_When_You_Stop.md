@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["avoidant personality", "relationship advice", "communication skills", "psychology", "behavior modification", "interpersonal dynamics", "attachment theory", "relationship dynamics", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # What Avoidants Actually Want To Hear When You Stop Chasing Them

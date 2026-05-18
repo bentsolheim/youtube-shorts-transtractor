@@ -59,6 +59,7 @@ class YouTubeClient:
         session: Session,
         limit: Optional[int] = None,
         console: Optional[Console] = None,
+        stop_on_existing: bool = False,
     ) -> Tuple[int, int]:
         """Sync liked videos from YouTube to database.
 
@@ -69,6 +70,9 @@ class YouTubeClient:
             session: SQLAlchemy database session.
             limit: Maximum number of videos to sync.
             console: Optional Rich console for per-video logging.
+            stop_on_existing: If True, stop syncing when encountering a video
+                already in the database. Useful for incremental syncs since
+                YouTube returns videos in reverse chronological order.
 
         Returns:
             Tuple of (new_count, updated_count).
@@ -124,6 +128,19 @@ class YouTubeClient:
                 existing = session.query(Video).filter_by(video_id=video_id).first()
 
                 if existing:
+                    # Stop if we've reached videos already in the database
+                    if stop_on_existing:
+                        if console:
+                            console.print(
+                                f"[dim]Found existing video, stopping sync: {existing.title[:50]}[/dim]"
+                            )
+                        session.commit()
+                        # Update sync state before returning
+                        sync_state.last_sync_at = datetime.utcnow()
+                        sync_state.total_videos_synced = session.query(Video).count()
+                        session.commit()
+                        return new_count, updated_count
+
                     # Update existing video
                     if snippet:
                         existing.title = snippet.get("title", existing.title)

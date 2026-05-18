@@ -1,14 +1,22 @@
 """YouTube OAuth 2.0 authentication."""
 
 import json
+import logging
 from pathlib import Path
 from typing import Optional
 
+from google.auth.exceptions import RefreshError
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 
 from ytts.config import get_settings
+
+logger = logging.getLogger(__name__)
+
+
+class AuthenticationError(Exception):
+    """Raised when OAuth authentication fails."""
 
 # YouTube Data API v3 scopes
 SCOPES = ["https://www.googleapis.com/auth/youtube.readonly"]
@@ -61,13 +69,31 @@ def authenticate() -> Optional[Credentials]:
     # Refresh or get new credentials if needed
     if not credentials or not credentials.valid:
         if credentials and credentials.expired and credentials.refresh_token:
-            # Refresh existing token
-            credentials.refresh(Request())
-        else:
+            try:
+                # Refresh existing token
+                credentials.refresh(Request())
+            except RefreshError:
+                logger.warning("Refresh token expired or revoked, deleting stale token.json")
+                TOKEN_FILE.unlink(missing_ok=True)
+                credentials = None
+
+        if not credentials:
             # Get new credentials via OAuth flow
             client_config = get_client_config()
             flow = InstalledAppFlow.from_client_config(client_config, SCOPES)
-            credentials = flow.run_local_server(port=8080)
+            try:
+                credentials = flow.run_local_server(port=0)
+            except OSError as e:
+                if "address already in use" in str(e).lower():
+                    raise AuthenticationError(
+                        "Could not bind to a local port for OAuth callback."
+                    ) from e
+                raise AuthenticationError(f"OAuth server failed: {e}") from e
+            except Exception as e:
+                raise AuthenticationError(
+                    f"OAuth flow failed: {e}\n"
+                    "Check your Google Cloud Console: consent screen, test users, and redirect URIs."
+                ) from e
 
         # Save credentials for future use
         with open(TOKEN_FILE, "w") as token:
@@ -92,7 +118,13 @@ def get_credentials() -> Credentials:
 
     if not credentials.valid:
         if credentials.expired and credentials.refresh_token:
-            credentials.refresh(Request())
+            try:
+                credentials.refresh(Request())
+            except RefreshError as e:
+                raise ValueError(
+                    "Authentication expired (refresh token revoked or expired). "
+                    "Run 'ytts auth' to re-authenticate."
+                ) from e
             with open(TOKEN_FILE, "w") as token:
                 token.write(credentials.to_json())
         else:

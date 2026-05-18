@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "intimacy", "communication", "gender dynamics", "Tony Robbins", "psychology", "self-improvement", "love", "connection", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Tony Robbins Explains Why Love Isn’t Enough in Relationships

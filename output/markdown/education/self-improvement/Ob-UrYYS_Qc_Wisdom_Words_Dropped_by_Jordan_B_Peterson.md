@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["jordan b peterson", "intervention", "unintended consequences", "complex systems", "optimization", "change management", "measurement", "caution", "self-improvement", "decision making"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

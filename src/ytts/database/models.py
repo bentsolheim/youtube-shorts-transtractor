@@ -63,6 +63,7 @@ class ErrorCode(str, Enum):
     # Analysis errors
     ANALYSIS_FAILED = "analysis_failed"  # LLM batch analysis failed
     ANALYSIS_PARSE_FAILED = "analysis_parse_failed"  # Failed to parse LLM response
+    PAYLOAD_TOO_LARGE = "payload_too_large"  # Transcript exceeds API token limits
 
     # Generic
     ALL_SOURCES_EXHAUSTED = "all_sources_exhausted"  # All transcript sources failed

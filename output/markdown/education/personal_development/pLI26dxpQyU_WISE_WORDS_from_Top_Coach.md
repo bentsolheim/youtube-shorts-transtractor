@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["personal growth", "coaching advice", "motivation", "self-improvement", "redefining success", "athletics", "competition", "lifetime best", "progress over perfection", "challenge yourself"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # WISE WORDS from Top Coach.

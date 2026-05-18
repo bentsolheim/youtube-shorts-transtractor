@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "emotions", "personal development", "loss", "missing someone", "emotional maturity", "self-awareness", "vulnerability", "personal growth", "human connection"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # The Secret Power of Missing Someone  #shorts  #relationships  #loss

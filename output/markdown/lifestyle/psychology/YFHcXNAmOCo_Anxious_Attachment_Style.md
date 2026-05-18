@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["anxious attachment", "interpersonal relationships", "emotional intelligence", "psychology", "personal development", "relationship dynamics", "mental health", "self-improvement", "attachment theory", "communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Anxious Attachment Style

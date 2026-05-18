@@ -10,7 +10,7 @@ category: "education"
 subcategory: "child development"
 tags: ["child development", "parenting", "self-esteem", "emotional needs", "family dynamics", "adult life", "ordinariness", "specialness", "entitlement", "early childhood"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Why Kids Need to Feel Special 💛

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["triggered", "emotional regulation", "boundaries", "personal growth", "mental health", "coping strategies", "self-improvement", "relationships", "conflict management", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # How to Stop Getting Triggered

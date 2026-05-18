@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["self-improvement", "intellectual humility", "personal growth", "learning", "curiosity", "Jordan B. Peterson", "Joe Rogan", "wisdom", "ignorance", "sophistication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Don't be ARROGANT and RUDE x Jordan B Peterson

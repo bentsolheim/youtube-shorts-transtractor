@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "comedy"
 tags: ["comedy", "relationship", "breakup", "dark humor", "obsession", "revenge", "shorts", "tom cotter"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:51"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # I'm not bitter! 😂 #shorts #comedyshorts

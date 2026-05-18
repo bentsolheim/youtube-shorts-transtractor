@@ -10,7 +10,7 @@ category: "creative"
 subcategory: "photography"
 tags: ["photography", "analog", "long-term project", "Tahoe", "landscape", "passion", "dedication", "creative process", "technical skills", "visual art"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # It’s incredible to think I worked on this project for 15 years!

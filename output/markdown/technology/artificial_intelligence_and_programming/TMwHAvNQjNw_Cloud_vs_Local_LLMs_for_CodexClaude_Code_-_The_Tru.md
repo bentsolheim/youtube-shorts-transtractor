@@ -1,0 +1,117 @@
+---
+title: "Cloud vs Local LLMs for Codex/Claude Code - The Truth You Need To Know"
+channel: "Gary Explains"
+video_id: "TMwHAvNQjNw"
+url: "https://www.youtube.com/watch?v=TMwHAvNQjNw"
+duration: "8:37"
+published: "2026-04-30"
+liked_at: "2026-05-05"
+category: "technology"
+subcategory: "artificial intelligence and programming"
+tags: ["LLM", "local models", "Codex", "Claude", "code generation", "Qwen", "Gemma", "Ollama", "AI comparison", "GPU"]
+transcript_sources: ["elevenlabs_api", "whisper_local"]
+processed_at: "2026-05-10T20:59:17"
+---
+
+# Cloud vs Local LLMs for Codex/Claude Code - The Truth You Need To Know
+
+**Channel**: Gary Explains
+**Duration**: 8:37
+**Published**: 2026-04-30
+
+[Watch on YouTube](https://www.youtube.com/watch?v=TMwHAvNQjNw)
+
+
+## Summary
+
+Gary Simms compares the practical capabilities of local large language models (Gemma, Qwen) running on personal hardware against cloud-based AI services (OpenAI's Codex/GPT-4.5) for code generation tasks. Through testing both complex and simple programming challenges, he demonstrates that while local models excel at straightforward tasks, they struggle with complex projects due to context limitations and tendency to enter infinite loops, making cloud-based solutions superior for serious development work.
+
+
+## Key Takeaways
+
+
+- Local LLMs cannot reliably handle complex coding tasks despite recent improvements, often getting stuck in repetitive loops and failing to complete projects
+
+- Cloud-based models like OpenAI's Codex and GPT-4.5 significantly outperform local alternatives, completing a full language interpreter in 6 minutes versus local models failing after hours
+
+- Local models can successfully generate simple code snippets (100-200 lines) for basic tasks but lack the sophistication for multi-step development projects
+
+- Hardware acceleration matters significantly - RTX 5910 achieved 140 tokens/second versus Jetson 4's 36 tokens/second, though higher context windows did not compensate for performance issues
+
+- The trade-off between avoiding subscription costs and gaining reliable functionality strongly favors cloud-based solutions for serious programming work
+
+
+
+
+## Topics
+
+
+- Local vs Cloud AI Models
+
+- Code Generation with LLMs
+
+- Language Model Performance Comparison
+
+- GPU Hardware for Local LLMs
+
+- Practical AI Development Tools
+
+
+
+
+## Tags
+
+
+`LLM` 
+
+`local models` 
+
+`Codex` 
+
+`Claude` 
+
+`code generation` 
+
+`Qwen` 
+
+`Gemma` 
+
+`Ollama` 
+
+`AI comparison` 
+
+`GPU`
+
+
+
+
+## Transcripts
+
+
+
+### Elevenlabs Api
+
+
+*Speakers detected: 1*
+
+
+
+
+**Speaker 0** (0.3s): So   large   language   models   that   you   can   run   locally   on   your   PC   have   improved   vastly   over   the   last   year.   In   fact,   I've   recently   done   a   review   of   Qwen   3.6   and   Gemma   4,   and   they   are   both   pretty   impressive.   However,   that   now   leads   to   the   question,   can   I   use   these   local   models   that   I   run   on   my   PC   with   tools   like   Codex   or   Claude   Code   so   that   I   can   avoid   paying   a   large   subscription   to   OpenAI   or   whoever,   and   I   also   don't   have   this   problem   of   running   out   of   tokens   as   I'm   doing   the   coding?   Well,   that's   what   I'm   going   to   look   at   in   this   video.   So   if   you   want   to   find   out   more,   please   let   me   explain.   (upbeat music)   Okay,   so   let's   dive   into   this,   then.   So   what's   my   setup?   I've   got...   I'm   using   Ollama.   You   can   also   use   LM   Studio.   And   Ollama   comes   with   a   built-in   way   of   launching   Codex   from   OpenAI,   so   I'm   using   OpenAI's   Codex   with   Ollama   and   I...   Basically,   you   can   specify   which   model   you   want   to   use.   And   I've   been   trying   three   models.   In   fact,   I   do   try   four   in   the   end.   So   I've   got   Gemma   4,   26   billion,   running   on   an   RTX   5910   at   117   tokens   a   second   out   of   that.   I've   got   Qwen   3.6,   35   billion,   also   running   on   the   RTX   5910,   and   I   get   140   tokens   a   second   out   of   that.   And   then   I've   got   Qwen   3.6,   35   billion   parameters   again,   but   this   time   on   a   Jetson   4.   Now,   with   that,   I   only   get   36   tokens   a   second.   That's   the   difference   between   unified   memory   and,   uh,   VRAM.   But   the   reason   I   wanted   to   try   the   Jetson   4   is   it's   got   a   256K   context   window,   compared   to   64K   context   window   on   the   other   two,   and   I   wanted   to   see   if   that   made   a   difference.   So   what's   the   task?   Well,   the   task   is   to   build,   uh,   a-   a...   basically,   a-   a   s-   a   language   interpreter,   like   Python   Lua,   you   know,   but   it's   called   NuScripty,   which   I   basically   invented.   Uh,   and,   uh,   you   can   see   an,   uh,   NuScripty   here   on   the   right-hand   side,   the   way   it   works.   Very   familiar   to   other   kind   of,   um,   you   know,   um,   C-inspired,   uh,   interpreters.   And   then   basically   what   I   do   is   I   give   Codex   this   README   file,   and   then   prompt   it   basically   to,   uh,   implement   it.   So   the   project   is   a   script   interpreter   for   a   simple   language   called   NuScripty.   It's   typeless.   There   are   no   curly   brackets   and   no   semicolons.   The   end   keyword   is   used   at   the   limit   block,   so   you   get   if   end,   while   end,   et   cetera.   The   interpreter   will   be   in   C.   It   needs   a   tokenizer   and   it   needs   to   use   an   AST.   Now,   I   won't   go   into   how   you   write   interpreters   in   this   video,   but   basically,   if   you   want   one   that's   more   than   just,   you   know,   really,   really   simple,   you   need   to   be   able   to   expand   on   it   and   add   things   to   it,   you're   gonna   need   a   tokenizer   and   an   abstract   syntax   tree,   which   is   kind   of   the,   the   plumbing   that   you   need   to   get   this   working.   Here   is   an   example   script.   So   then   I   just   basically   gave   it   an   example   script,   a   longer   one   than   that   one,   uh,   'cause   I   couldn't   fit   it   all   on   the   slide,   but   it's   basically   about   twice   as   long   as   that,   which   shows   all   the   different   things   you   can,   you   can   do.   And   then   I   say,   go   a-   go   ahead   and,   and   implement   that   interpreter,   please.   Now,   I   tried   it   using   Real   Codex   with   GTP,   uh,   5.5.   Uh,   it   took   six   minutes   on   GPT   5.5,   and   it   built   a   complete   functioning   interpreter.   It   was   able   to   run   that   test   program.   I   then   prompted   it   to   write   additional   NuScript   programs   to   stress   test   various   edge   cases,   which,   uh,   it   did.   And   all   of   those   passed   and   failed   according   to   what   they   were   meant   to   do.   So,   this   is   something   that   a,   that   a   frontier   model   can   do,   uh,   and   it's   not   kind   of   a,   a   piece   of   technology   that's   unknown.   I   mean,   there   have   been   plenty   of   interpreters   written,   uh,   and   there's   plenty   of   example   source   code,   plenty   of,   uh,   documentation   out   there,   so   this   should   be   something   that   these   models   can   handle.   So   I   tried   that,   basically   that   README   file   and   a   bit   of   prompting   on   those   models   that   I   mentioned   on   my   PC.   Unfortunately,   the   results   were   not   very   good.   So,   on   Gemma   4,   26   billion,   running   on   my   PC,   I   had   to   keep   typing   in   continue.   It   would   do   something   and   then   stop,   and   I'd   say,   "Continue."   And   I'd   say,   "Continue."   And   in   the   end,   it   just   got   stuck,   uh,   a-   just   kept   saying,   you   know,   "I   will   use   shell.   I   will   use   shell.   I   will..."   and   just   kept   on   going   round,   round.   Or,   or   it   kept   saying,   "I   will   list   the   programs,   I   will   list   the   programs."   And   it   just   kept   on   getting...   So,   I   would   stop   it,   I   would   then   resume   the   session.   I   would   try   to   restart   it,   or   I   would   restart   it   and   say,   "Where   are   you   up   to?   What's   the   status?   Try   again."   I   tried   as   many   different   ways   as   I   could   to   get   it   free   of   that   loop,   uh,   but   it   just   all...   it   failed.   So   after   several   attempts,   I,   uh,   I   abandoned   and   just   said,   "No,   it   can't   do   it."   Now,   Qwen   3.6,   35   billion,   did   write   some   code,   which   was,   which   was   good.   Uh,   a   simple   NuI   Scripty   program   of,   you   know,   three   or   four   lines   that   print   this   and,   you   know,   s-   define   a   few   variables   would   work,   but   more   complicated   stuff   had   bugs.   And   what   actually   happened   is   that   the,   uh...   the   AI   knew   that,   and   it   was   trying   to   run   it   and   test   it.   It   would   then   try   to   run   it   and   see   the   bugs,   and   it   would   try   to   fix   them,   and   it   just   got   stuck   in   a   loop.   It   would...   just   kept   saying,   "So   if   A   is   equal   to   B..."   and   then   it   would   go   off   and   it   would   say,   "So   if   A   is   equal   to   B..."   and   it   would   just   go   round   and   round.   And   I   left   it   for   hours,   and   it   just   kept   on   going   round,   the   same   output   coming   out,   no   different.   Again,   tried   to   restart   it   a   few   times,   uh,   it   just   didn't   work,   basically.   Jetson   4,   similar   story,   uh,   it   got   stuck,   uh,   didn't   really   write   much   code.   Uh,   again,   I   had   to   restart   to,   uh,   get   it   to   try   to   continue   on,   and   I   just   abandoned   it   again.   So   basically,   no,   you   can't   use   it,   uh,   locally   to   do   something   that   you   can   do   with   Codex   or   Claude   Code.   It's   just   not   gonna   work.   E-   even   if   you   were   prepared   to   wait,   you   know,   rather   than   six   minutes,   you   were   prepared   to   wait   60   minutes,   or   two   hours,   or   whatever,   it-   you   can't   do   it.   They   just   get   stuck.   They   get   bogged   down.   They   just...   they   don't   know   what   they're   doing.   So   I   thought,   "Well,   what   can   they   do?   I   mean,   is   it   that   bad?"   So   I   then   went   for   Simple   NuScripty   (laughs)   okay?   And   I   said   to   it,   "I   want   the   simplest   interpreter   possible,   including   a   tokenizer,   and   that   uses   an   abstract   syntax   tree,   that   can   execute   this,   print   3   +   4."   Now,   that   may   not   seem   like   a   very   complicated   program,   but   in   here,   you've   got   to   understand   that   it's,   it's   parsing   a   keyword   print   or   a   built-in   function.   It's   able   to   handle   an   expression.   It's   got   to   know   that   you've   got   to   add   three   and   four   together.   The   result   of   that's   then   got   to   be   printed   out   on   screen.   So   it's...   although   it's   trivial   compared   to   a   full   language,   if   you...   if   you   can   do   that,   you've   actually   got   a   lot   of   the   plumbing   there   for   what   you   might   need   later   on.   That   was   the   idea.   Can   it   create   the   plumbing,   uh,   and   create   something   that   works?Well,   they   all   did   work,   so   that's   good.   You,   you   got   something   out   and   they   only   took   a   few   minutes.   So,   uh,   it...   You   know,   five,   six   minutes   and   you   would   get   some   code   out   of   it.   You're   looking   at   between   about   140   and   200   lines   of   code.   Uh,   and   for   example,   the   Gemma   just   came   up,   it   would   only   write...   Run   a   script   with   one   line,   it   had   nothing   in   there   about   processing   the   next   line   and   the   next   line.   That's   fine.   I   asked   it   for   the   most   simple   thing,   and   it   would   only   work   with   the   plus   operator.   I   then   did   ask   it   to   add,   minus,   multiply,   and   divide,   uh,   as   a   second   prompt,   and   it   did   do   that,   and   that   worked.   So,   you   can   kind   of   get   the   plumbing   going   here.   Again,   the   same   with   Qwen   3.6.   Uh,   that   worked.   170   lines   of   code.   It   actually   opted   to   go   for   plus   and   minus   in   the   first   time   around.   Uh,   again,   it   could   only   run   one   line   of   code.   Qwen   3.6,   27   billion.   That's   the   fourth   model   that   I   used.   I   thought   I'd   give   that   a   try.   Uh,   and   that   worked.   Again,   just   a   few   minutes,   140   lines   of   code.   It   supported   plus,   minus,   divide,   and   multiply,   s-   out   of   the   box,   even   though   I   didn't   ask   it   to   do   that.   But   the   precedence   was   wrong.   If   you   typed   in   a   more   complicated   one,   where,   you   know,   you   can   see   it's   tricky,   it,   it   executed   left   to   right.   It   didn't   get   it   right,   uh,   in,   in   terms   of   the,   the   precedence.   Okay,   so   there   you   have   it.   So,   not   quite   the   result   I   was   hoping   for.   Up   at   the   high   end   where   it's   more   complicated,   it   basically   didn't   work   at   all,   and   when   you   give   it   more   simple   tasks,   well,   in   fact,   they   could   have   been   one-shotted   just   using   a   prompt   in   a   normal   chat   kind   of   setup.   So,   I'm   a   bit   disappointed   to   be   honest.   Now,   I'd   love   to   hear   your   thoughts   on   this.   Is   this   something   you've   tried?   Is   this   something   you   use   yourself?   Do   share   your   software   and   hardware   configurations,   uh,   in   the   comments   below.   Okay,   that's   it.   My   name's   Gary   Simms.   This   is   Gary   Explains.   I   really   hope   you   enjoyed   this   video.   If   you   did,   please   do   give   it   a   thumbs   up.   And   if   you   like   these   kind   of   videos,   then   why   not   stick   around   by   subscribing   to   the   channel?   Okay,   that's   it.   I'll   see   you   in   the   next   one.   (outro music plays
+
+
+
+
+---
+
+
+### Whisper Local
+
+
+
+So large language models that you can run locally on your PC have improved vastly over the last year. In fact, I've really done a review of Quen 3.6 and Gemma 4 and they are both pretty impressive. Have that now leads to the question, can I use these local models that I run on my PC with tools like Codex or Claude code so that I can avoid paying a large subscription to Open AI or whoever. And I also don't have this problem of running out of tokens as I'm doing the coding. Well, that's what I want to look at in this video. So if you want to find out more, please, let me explain. Okay, so let's dive into this then. So what's my setup? I've got, I'm using Olarma, you can also use LM Studio and Olarma comes with a built-in way of launching Codex from Open AI. So I'm using Open AI's Codex with Olarma and I basically you can specify which model you want to use. And I've been trying three models and if I do try four in the end. So I've got Gemma 4, 26 billion running on an RTX 59 to get 117 tokens a second out of that. I've got Quen 3.635 billion, also running on the RTX 59 to get 140 tokens a second out of that. And then I've got Quen 3.635 billion parameters again with this time on a Jetson 4. Now without only get 36 tokens a second, that's the difference between unified memory and VRAM. But the reason I want to try the Jetson 4 is it's got a 256K context window compared to 64K context window on the other two in order to see if that made a difference. So what's the task? Well, the task is to build basically a language interpreter like Python, Lue, but it's called new scripti, which I basically invented. And you can see a new scripti here on the right hand side, the way it works, very familiar to other kind of, you know, C inspired interpreters. And then basically all it is I give Codex this readme file and then prompt it basically to implement it. So the project is a script interpreter for a simple language called new scripti. It's tight plus there are no curly brackets and no semi-colons. The end keyword is used at the limit block so you get if end while end etc. The interpreter will be in C, it needs a tokenizer and it needs to use an AST. Now I won't go into how you write interpreters in this video, but basically if you want one that's more than just, you know, really, really simple, you need to be able to expand on it and add things. So you can leave a tokenizer and an abstract syntax tree, which kind of the plumbing that you need to get this working. Here is an example script. So then I just basically gave it an example script, a longer one than that one, because I couldn't fit it all on the slide, but it's basically about twice as long as that, which shows all the different things you can, you can do. And then I say, go ahead and implement that interpreter please. Now I tried it using the real Codex with GTP 5.5. It took six minutes on GPT 5.5 and it built a complete functioning interpreter. It was able to run that test program. I then prompted it to write additional new script programs to stress test res, edge cases, which it did and all of those passing failed according to what they were meant to do. So this is something that a frontier model can do and it's not kind of a piece of technology that's unknown. I mean, there have been plenty of interpreters written and there's plenty of example source code, plenty of documentation out there. So this should be something that these models can handle. So I tried that basically that read me file and a bit of prompting on those models that I mentioned on my PC. Unfortunately, the results were not very good. So on Gemma 4, 26 billion running on my PC, I had to keep typing and continue to do something and then stop it. I'll take continue and I'll take continue. And in the end, it just got stuck. I just kept saying, you know, I will use shell, I will use shell, I will just kept on going around or it kept saying, I will list the programs, I'll list the programs, I just kept on getting. So I would stop it, I would then resume the session, I would try to restart it or I would restart it and say, where are you up to? What's the status? Try again. I tried as many different ways I could to get it free of that loop, but it just all it failed. So after several attempts, I abandoned and just said, no, he can't do it. Now, quen3.635 billion did write some code which was good. A simple new eScrippy program of three or four lines that print this and define a view of variables would work, but more complicated stuff had bugs. And what actually happened is that the AI knew that and it was trying to run it and test it, it would then try to run it and see the bugs, it would try to fix them and it just got stuck in a loop. It would just kept saying, so if A is equal to B and then it would go off and say, so if A is equal to B and it would just go around and run and I left it for hours and it just kept on going around the same output coming out, no different. Again, try to restart it a few times, it just didn't work basically. Jetson 4 similar story, it got stuck, didn't really write much code. Again, I had to restart to get it to try to continue on and I just abandoned it again. So basically, no, you can't use it locally to do some of it, you can do with codecs or Claude, codecs just not going to work. Even if you were prepared to wait, you know, rather than six minutes, you were prepared to wait 60 minutes or two hours or whatever, you can't do it. They just get stuck, they get bogged down, they just, they don't know what they're doing. So I thought, well, what can they do? I mean, is it that bad? So I then went for simple new scripting. I said to it, I want the simplest interpreter possible, including a tokenizer and that uses an abstract syntax tree that can execute this print 3 plus 4. Now, that may not seem like a very complicated program, but in here, you've got to understand that it's parsing a keyword print or a built-in function. It's able to handle an expression. It's got to know that you've got to add 3 and 4 together. The result of that thing got to be printed out. So it's, although it's trivial compared to a full language, if you can do that, you've actually got a lot of the plumbing there for what you might need later on. That was the idea. Can it create the plumbing and create something that works? Well, they all did work. So that's good. You got something out and they only took a few minutes. So it, you know, five, six minutes and you would get some code out of it. You were looking at between about 114, 200 lines of code. For example, the Gemma just came up. It would only run a script with one line. It had nothing in there about processing the next line on the next line. That's fine. I asked it for the most simple thing and it would only work with the plus operator. I then did ask it to add minus multiply and divide as a second prompt and it did do that and that worked. So you can kind of get the plumbing going here. Again, the same with Quint 3.6. That worked 170 lines of code. It actually opted to go for plus and minus in the first time around. Again, it could only run one line of code. Quint 3.6, 27 billion. That's the fourth model that I use. I thought I'd give that a try. And that worked again just a few minutes, 140 lines of code. It's supported plus minus divide and multiply out of the box, even though I didn't ask it to do that. But the president was wrong. If you typed in a more complicated one where you know you can see it's tricky. It executed left to right. It didn't get it right in terms of the the president's. Okay, so there you have it. So not quite the result I was hoping for up at the high end where it's more complicated. It basically didn't work at all. And when you give it more simple task, well, in fact, they could have been one-shotted just using a prompt and a normal check kind of setup. So I'm a bit disappointed to be honest. Now, I'd love to hear your thoughts on this. Is this something you've tried? Is this something you use yourself? Do share your software and hardware configurations in the comments below. Okay, that's it. My name's Gary Simms. This is Gary Explains. I really hope you enjoyed this video. If you did, please do give it a thumbs up. And if you like these kind of videos, then why not stick around by subscribing to the channel. Okay, that's it. I'll see you in the next one.
+
+
+---
+
+

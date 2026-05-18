@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fashion"
 tags: ["fashion", "dress code", "appropriate attire", "formal events", "personal style", "comedy", "debate", "social norms"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # There's a time and place for every outfit...

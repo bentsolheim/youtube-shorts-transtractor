@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["dating apps", "sexual revolution", "birth control", "hormonal contraception", "gender roles", "mating preferences", "psychology", "sociology", "politics", "Jordan Peterson"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Why Dating Apps Are Hurting You – Jordan Peterson

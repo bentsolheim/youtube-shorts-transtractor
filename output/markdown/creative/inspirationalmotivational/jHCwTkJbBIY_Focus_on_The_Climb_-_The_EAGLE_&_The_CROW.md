@@ -10,7 +10,7 @@ category: "creative"
 subcategory: "inspirational/motivational"
 tags: ["inspirational", "motivational", "personal growth", "criticism management", "eagle metaphor", "overcoming obstacles", "staying focused", "creative mindset", "storytelling", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Focus on The Climb - The EAGLE & The CROW

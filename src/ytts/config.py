@@ -38,7 +38,7 @@ class Settings(BaseSettings):
         description="Whisper device: cpu, cuda",
     )
     llm_model: str = Field(
-        default="claude-3-haiku-20240307",
+        default="claude-haiku-4-5",
         description="Claude model for analysis",
     )
 

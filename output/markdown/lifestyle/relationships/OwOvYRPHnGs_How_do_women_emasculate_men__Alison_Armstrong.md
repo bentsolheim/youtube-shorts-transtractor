@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["gender dynamics", "masculinity", "relationships", "communication", "appreciation", "emasculation", "power dynamics", "gender roles", "relationship advice", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # How do women emasculate men? | Alison Armstrong

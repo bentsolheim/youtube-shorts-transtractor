@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "fitness"
 tags: ["shoulder pain", "scapular winging", "shoulder blade exercises", "shoulder mobility", "ribcage mobility", "side plank", "physical therapy", "injury prevention", "fitness tutorial", "exercise demonstration"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # How To Fix Scapular Winging (easily)

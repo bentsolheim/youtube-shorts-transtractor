@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["intellectual superiority", "social manipulation", "48 laws of power", "robert greene", "jordan peterson", "self-improvement", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Jordan Peterson reads some Robert Greene

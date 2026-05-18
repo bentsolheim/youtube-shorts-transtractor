@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal growth"
 tags: ["self-development", "masculinity", "personal growth", "relationships", "motivation", "mental health", "emotional support", "self-love", "goal-setting", "introspection"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:29"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # This Is What Every Man Wants To Hear

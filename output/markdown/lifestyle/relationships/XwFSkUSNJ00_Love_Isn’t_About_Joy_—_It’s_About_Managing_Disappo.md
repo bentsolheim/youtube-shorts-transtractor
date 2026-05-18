@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "love", "expectations", "disappointment", "commitment", "personal growth", "lifestyle", "viral video", "trending", "mindfulness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Love Isn’t About Joy — It’s About Managing Disappointment #trending #viralvideo #explore #youtube

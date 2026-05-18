@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "attachment styles", "avoidant behavior", "ambivalent avoidance", "toxic relationships", "relationship dynamics", "partner compromise", "self-abandonment", "interpersonal psychology", "relationship advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The Most Toxic Avoidants In Relationships

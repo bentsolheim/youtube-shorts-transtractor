@@ -387,7 +387,9 @@ class TranscriptFetcher:
                 return output_path
 
             ydl_opts = {
-                "format": "bestaudio/best",
+                # Prefer m4a/webm audio formats that work without JS runtime
+                # 140=m4a 128k, 251=webm opus 128k, 250=webm opus 64k, 249=webm opus 48k
+                "format": "140/251/250/249/bestaudio/best",
                 "postprocessors": [
                     {
                         "key": "FFmpegExtractAudio",

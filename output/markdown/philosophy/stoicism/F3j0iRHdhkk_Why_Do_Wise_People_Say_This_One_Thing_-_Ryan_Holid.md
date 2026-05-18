@@ -10,7 +10,7 @@ category: "philosophy"
 subcategory: "stoicism"
 tags: ["stoic", "philosophy", "this too shall pass", "impermanence", "perspective", "equanimity", "buddhism", "ryan holiday", "wisdom", "life lessons"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Why Do Wise People Say This One Thing? - Ryan Holiday #stoicphilosophy

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement, mental health"
 tags: ["personal development", "mental health", "resilience", "adversity", "trauma", "purpose", "motivation", "inspiration", "self-improvement", "empowerment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Turning Pain into Purpose 💛

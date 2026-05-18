@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["Bruce Lee", "Muhammad Ali", "fear", "risk-taking", "self-improvement", "personal growth", "motivation", "inspiration", "lifestyle", "mindset"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Bruce Lee and Mohammad Ali's Golden Perspective On Fear.

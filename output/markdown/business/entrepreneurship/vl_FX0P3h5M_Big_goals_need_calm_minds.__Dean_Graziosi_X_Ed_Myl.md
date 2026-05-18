@@ -10,7 +10,7 @@ category: "business"
 subcategory: "entrepreneurship"
 tags: ["goal-setting", "mindset", "focus", "entrepreneurship", "productivity", "resilience", "self-improvement", "motivation", "personal development", "success strategies"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Big goals need calm minds. | Dean Graziosi X Ed Mylett

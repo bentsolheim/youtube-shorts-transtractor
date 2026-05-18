@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["low calorie", "cheesy chicken", "Nando\u0027s recipe", "chicken bake", "high protein", "meal prep", "easy recipe", "healthy cooking", "nutrition calculator", "macro-friendly"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Low Calorie Cheesy Nando’s Chicken Bake (46g protein) 💪 #easyrecipe #mealprep #chickenrecipe #diet

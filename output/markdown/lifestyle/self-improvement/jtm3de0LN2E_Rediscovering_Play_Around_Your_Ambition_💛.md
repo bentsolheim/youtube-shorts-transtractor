@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["play", "ambition", "growth mindset", "self-improvement", "personal development", "fear of failure", "experimentation", "risk-taking", "childhood", "freedom"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:38"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Rediscovering Play Around Your Ambition 💛

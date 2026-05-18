@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gender dynamics", "complementary strengths", "relationship advice", "partnership success", "criticism in relationships", "understanding differences", "self-awareness", "personal growth", "interpersonal skills"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The Mistake Women Make...

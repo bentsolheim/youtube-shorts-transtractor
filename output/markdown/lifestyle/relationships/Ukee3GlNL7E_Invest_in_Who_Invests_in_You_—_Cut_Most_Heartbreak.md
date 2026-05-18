@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "emotional investment", "heartbreak", "investing in others", "personal development", "self-care", "life lessons", "short video", "motivational", "inspirational"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Invest in Who Invests in You — Cut Most Heartbreak | #shorts

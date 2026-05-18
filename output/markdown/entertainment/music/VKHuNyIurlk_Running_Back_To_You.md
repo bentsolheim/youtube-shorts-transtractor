@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["music", "song", "lyrics", "redemption", "faith", "father-child relationship", "coming home", "seph schlueter", "christian music", "spiritual"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:05"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Running Back To You

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "dating/relationships"
 tags: ["dating", "relationships", "romance", "confidence", "communication", "self-improvement", "lifestyle", "dating advice", "coaching", "masculinity"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # The best dating advice you will get

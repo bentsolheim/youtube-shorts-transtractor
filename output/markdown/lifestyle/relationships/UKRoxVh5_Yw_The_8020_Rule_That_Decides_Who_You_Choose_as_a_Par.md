@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "partner selection", "dating", "compatibility", "80/20 rule", "self-improvement", "personal growth", "motivation", "lifestyle", "relationships"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # The 80/20 Rule That Decides Who You Choose as a Partner 😳

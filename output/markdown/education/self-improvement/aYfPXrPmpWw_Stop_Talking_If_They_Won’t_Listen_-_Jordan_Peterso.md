@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["conflict management", "communication skills", "interpersonal relationships", "self-improvement", "Jordan Peterson", "biblical principles", "listening skills", "personal growth", "problem-solving", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Stop Talking If They Won’t Listen - Jordan Peterson

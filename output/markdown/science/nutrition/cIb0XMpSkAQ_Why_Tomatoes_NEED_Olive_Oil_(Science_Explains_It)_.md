@@ -10,7 +10,7 @@ category: "science"
 subcategory: "nutrition"
 tags: ["tomatoes", "olive oil", "lycopene", "nutrition", "antioxidants", "brown fat", "cooking tips", "food science", "health benefits", "nutrient absorption"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:15"
 ---
 
 # Why Tomatoes NEED Olive Oil (Science Explains It) 🧠🫒

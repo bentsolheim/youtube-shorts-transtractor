@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["genius", "creativity", "self-confidence", "self-improvement", "thought process", "mindset", "personal development", "psychology", "education", "inspiration"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:10"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # 180. You’ve Had Genius Thoughts — You Just Didn’t Trust Them 😌📖

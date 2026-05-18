@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "health, nutrition"
 tags: ["seed oils", "saturated fats", "nutrition", "health", "longevity", "food processing", "industrial food", "evolutionary biology", "food safety", "dietary fats"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # The LAST Seed Oil Video You'll Ever Watch

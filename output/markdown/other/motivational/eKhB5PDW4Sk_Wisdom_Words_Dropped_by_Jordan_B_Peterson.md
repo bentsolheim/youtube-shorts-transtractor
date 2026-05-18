@@ -10,7 +10,7 @@ category: "other"
 subcategory: "motivational"
 tags: ["Jordan B Peterson", "Motivational speech", "Existential purpose", "Perseverance", "Positive mindset", "Improving the world", "Overcoming adversity", "Inspirational quotes", "Life advice", "Philosophical perspective"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:00"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Wisdom Words Dropped by Jordan B Peterson

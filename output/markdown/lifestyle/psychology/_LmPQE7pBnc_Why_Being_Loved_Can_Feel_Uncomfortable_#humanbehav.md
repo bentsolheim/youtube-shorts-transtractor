@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["human behavior", "psychology", "relationships", "self-love", "life advice", "personal growth", "therapy", "love and acceptance", "emotional intelligence", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Why Being Loved Can Feel Uncomfortable #humanbehavior #psychology #lifeadvice

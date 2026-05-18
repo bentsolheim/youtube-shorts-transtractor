@@ -10,7 +10,7 @@ category: "other"
 subcategory: "motivational/self-help"
 tags: ["motivation", "self-help", "resilience", "personal growth", "overcoming challenges", "brokenness", "rebuilding", "inspirational", "Hemingway", "philosophy"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:22"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Breaking Point Vs Breaking Apart Understanding the Difference

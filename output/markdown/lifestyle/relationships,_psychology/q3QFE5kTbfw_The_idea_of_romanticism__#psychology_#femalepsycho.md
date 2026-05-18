@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, psychology"
 tags: ["relationships", "dating", "psychology", "communication", "conflict resolution", "romanticism", "sulking", "mind reading", "female psychology", "podcast"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:09:30"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The idea of romanticism  #psychology #femalepsychology #podcast #relationship #dating

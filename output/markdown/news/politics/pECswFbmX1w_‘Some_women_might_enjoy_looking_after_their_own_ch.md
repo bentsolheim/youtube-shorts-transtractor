@@ -10,7 +10,7 @@ category: "news"
 subcategory: "politics"
 tags: ["family values", "stay-at-home mothers", "child well-being", "political ideology", "family-friendly policies", "taxation", "gender roles", "childcare options", "political discourse", "research-policy gap"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # ‘Some women might enjoy looking after their own children.’ Mary Harrington on the mother blind spot

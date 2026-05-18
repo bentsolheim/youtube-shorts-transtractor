@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["fondant potatoes", "potato cooking", "restaurant recipes", "creamy potatoes", "Yukon Gold potatoes", "potato braise", "potato techniques", "potato side dish", "vegetable cooking", "home cooking"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Potato Dish so Good Chefs Want to Keep it a Secret

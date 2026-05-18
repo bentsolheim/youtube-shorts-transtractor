@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["personal development", "motivation", "goal-setting", "risk-taking", "self-improvement", "mindset", "self-limiting beliefs", "Alain de Botton", "inspirational", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:05"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Alain De Botton - If You Knew You Couldn't Fail. #alaindebotton #chriswilliamson

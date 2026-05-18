@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology, communication"
 tags: ["conflict resolution", "communication skills", "emotional intelligence", "empathy", "constructive dialogue", "interpersonal relationships", "psychology", "personal development", "self-awareness", "emotional understanding"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Why It's Important To Recognize Both Sides | Alain de Botton

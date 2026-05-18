@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["effective thinking", "mindfulness", "productivity", "self-improvement", "environment for thinking", "overcoming distractions", "anxiety and thinking", "alain de botton", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:56"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # How To Effectively Think | Alain de Botton

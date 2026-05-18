@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["Matteo Bocelli", "Music video", "Love song", "Romantic ballad", "Emotional lyrics", "Relationship challenges", "Vocal performance", "Single version"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:02"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # To Get to Love You (Single Version)

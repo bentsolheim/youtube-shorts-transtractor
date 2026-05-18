@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "family"
 tags: ["family dynamics", "parenting advice", "adult children", "homelessness", "substance abuse", "tough love", "enabling behavior", "setting boundaries", "personal responsibility"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # He's One Step From Being Homeless

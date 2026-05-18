@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["hasselback potatoes", "potato dishes", "flavor infusion", "cooking techniques", "Yukon Gold potatoes", "chicken stock", "butter basting", "herb infusion", "glaze reduction", "potato presentation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:01"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The Best Potato Dish We’ve Ever Made

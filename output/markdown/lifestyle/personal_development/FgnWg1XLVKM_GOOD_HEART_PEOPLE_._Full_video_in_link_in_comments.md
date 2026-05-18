@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["good-hearted people", "empathy", "manipulation", "self-awareness", "personal development", "interpersonal relationships", "emotional intelligence", "mindset", "self-protection", "psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # GOOD HEART PEOPLE . Full video in link in comments #goodheart

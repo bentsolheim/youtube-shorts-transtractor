@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "music"
 tags: ["INXS", "music video", "soft rock", "loneliness", "intimacy", "nighttime", "longing", "emotional expression", "melancholy", "relationship"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:09"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # By My Side

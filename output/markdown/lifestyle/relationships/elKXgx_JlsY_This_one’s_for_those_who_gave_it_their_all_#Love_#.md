@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "gratitude", "boundaries", "self-worth", "self-care", "personal growth", "life advice", "motivation", "inspirational", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # This one’s for those who gave it their all #Love #life #Relationship #truth

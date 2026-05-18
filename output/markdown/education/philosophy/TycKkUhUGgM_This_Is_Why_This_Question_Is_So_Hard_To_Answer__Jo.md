@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["intelligence", "IQ", "ethics", "reproductive choices", "human development", "philosophy", "decision-making", "Jordan Peterson", "cognitive abilities"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # This Is Why This Question Is So Hard To Answer | Jordan Peterson

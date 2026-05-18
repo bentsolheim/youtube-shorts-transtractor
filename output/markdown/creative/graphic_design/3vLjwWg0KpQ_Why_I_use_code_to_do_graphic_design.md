@@ -10,7 +10,7 @@ category: "creative"
 subcategory: "graphic design"
 tags: ["graphic design", "types", "typesetting language", "inkscape", "youtube banner", "programming for design", "creative coding", "design workflow", "design tools", "visual design"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:49"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Why I use code to do graphic design

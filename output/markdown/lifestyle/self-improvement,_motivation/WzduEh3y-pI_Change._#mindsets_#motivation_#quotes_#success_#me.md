@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement, motivation"
 tags: ["mindset", "motivation", "self-improvement", "personal growth", "change", "success", "inspiration", "self-help", "mentality", "quotes"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Change. #mindsets #motivation #quotes #success #mentality

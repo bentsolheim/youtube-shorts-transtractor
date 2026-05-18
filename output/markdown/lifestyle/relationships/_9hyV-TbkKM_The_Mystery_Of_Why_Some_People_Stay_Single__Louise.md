@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["singleness", "dating", "relationships", "marriage", "Christianity", "social dynamics", "relationship psychology", "stereotypes", "partner selection", "commitment issues"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:18"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # The Mystery Of Why Some People Stay Single | Louise Perry & Mary Harrington

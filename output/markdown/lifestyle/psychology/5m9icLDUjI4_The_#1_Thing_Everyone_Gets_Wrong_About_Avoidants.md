@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["avoidant attachment", "attachment styles", "relationship psychology", "human behavior", "relationship dynamics", "personal development", "psychology", "self-improvement", "interpersonal relationships", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:15"
 ---
 
 # The #1 Thing Everyone Gets Wrong About Avoidants

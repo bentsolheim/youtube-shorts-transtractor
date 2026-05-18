@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal growth, relationships"
 tags: ["Jordan Peterson", "relationships", "love", "personal development", "self-actualization", "Catholicism", "marriage", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # When Jordan Peterson Fell in Love

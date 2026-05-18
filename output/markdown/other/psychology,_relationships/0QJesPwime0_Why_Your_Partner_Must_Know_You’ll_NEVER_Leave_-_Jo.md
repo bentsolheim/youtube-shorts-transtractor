@@ -10,7 +10,7 @@ category: "other"
 subcategory: "psychology, relationships"
 tags: ["relationships", "marriage", "commitment", "vulnerability", "self-acceptance", "psychology", "jordan peterson", "personal growth", "interpersonal dynamics", "human behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Why Your Partner Must Know You’ll NEVER Leave - Jordan Peterson

@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy"
 tags: ["philosophy", "quotes", "wisdom", "self-improvement", "mindfulness", "stoicism", "buddhism", "consciousness", "perception", "reality"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # The Most Powerful Quotes From History's Greatest Philosophers

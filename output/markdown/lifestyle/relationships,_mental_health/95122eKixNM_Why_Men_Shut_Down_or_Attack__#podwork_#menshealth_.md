@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, mental health"
 tags: ["men\u0027s health", "relationships", "communication", "gender dynamics", "self-protection", "masculinity", "mental health", "behavior patterns", "couple dynamics", "emotional intelligence"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Why Men Shut Down or Attack  #podwork #menshealth #relationship #relationships  #mindset #couple

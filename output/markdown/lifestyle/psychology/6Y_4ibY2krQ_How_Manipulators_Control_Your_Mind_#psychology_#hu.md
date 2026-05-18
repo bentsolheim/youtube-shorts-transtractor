@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["manipulation", "psychology", "human behavior", "cognitive dissonance", "self-awareness", "identity", "influence", "persuasion"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:07"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # How Manipulators Control Your Mind #psychology #humanbehavior #manipulation #selfawareness

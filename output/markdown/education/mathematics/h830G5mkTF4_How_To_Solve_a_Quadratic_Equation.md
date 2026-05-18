@@ -10,7 +10,7 @@ category: "education"
 subcategory: "mathematics"
 tags: ["quadratic equations", "negative numbers", "ancient mathematics", "completing the square", "geometric algebra", "mathematical history", "mathematical problem solving", "mathematical education", "Veritasium", "mathematics tutorial"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:47"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # How To Solve a Quadratic Equation

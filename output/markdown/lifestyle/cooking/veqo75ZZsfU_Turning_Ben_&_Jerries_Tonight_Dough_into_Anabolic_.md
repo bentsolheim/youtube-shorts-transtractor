@@ -1,0 +1,109 @@
+---
+title: "Turning Ben & Jerries Tonight Dough into Anabolic Protein Ice-Cream (w. chocolate & caramel chips)"
+channel: "Pernilla"
+video_id: "veqo75ZZsfU"
+url: "https://www.youtube.com/watch?v=veqo75ZZsfU"
+duration: "8:13"
+published: "2021-04-28"
+liked_at: "2021-04-28"
+category: "lifestyle"
+subcategory: "cooking"
+tags: ["protein ice cream", "Ben \u0026 Jerry\u0027s copycat", "healthier dessert", "high-protein low-calorie", "recipe modification", "xanthan gum", "protein powder", "Build Bar", "sugar-free jello"]
+transcript_sources: ["elevenlabs_api", "whisper_local"]
+processed_at: "2026-01-29T19:59:47"
+---
+
+# Turning Ben & Jerries Tonight Dough into Anabolic Protein Ice-Cream (w. chocolate & caramel chips)
+
+**Channel**: Pernilla
+**Duration**: 8:13
+**Published**: 2021-04-28
+
+[Watch on YouTube](https://www.youtube.com/watch?v=veqo75ZZsfU)
+
+
+## Summary
+
+The video demonstrates how to make a high-protein, low-calorie ice cream using Ben & Jerry's The Tonight Dough ice cream as inspiration. The creator uses a variety of protein powders, sugar-free jello, and chopped up protein bars to create a healthier alternative that still captures the flavors of the original.
+
+
+## Key Takeaways
+
+
+- Use a combination of protein powders to replicate the flavors of the original ice cream
+
+- Add sugar-free jello and xanthan gum to create a creamy, high-protein ice cream texture
+
+- Incorporate chopped up protein bars to mimic the cookie dough and caramel swirls
+
+- The end result is a 300-calorie ice cream that is high in protein and lower in sugar compared to the original
+
+
+
+
+## Topics
+
+
+- Healthy ice cream recipe development
+
+- Protein powder and ingredient substitutions
+
+- Recreating indulgent flavors in a nutritious way
+
+
+
+
+## Tags
+
+
+`protein ice cream` 
+
+`Ben & Jerry's copycat` 
+
+`healthier dessert` 
+
+`high-protein low-calorie` 
+
+`recipe modification` 
+
+`xanthan gum` 
+
+`protein powder` 
+
+`Build Bar` 
+
+`sugar-free jello`
+
+
+
+
+## Transcripts
+
+
+
+### Elevenlabs Api
+
+
+*Speakers detected: 1*
+
+
+
+
+**Speaker 0** (0.1s): This   Ben   and   Jerry   ice   cream   has   1,200   calories   and   not   that   much   protein   and   a   lot   of   sugar.   But   this   protein   ice   cream   has   only   300   calories.   It's   packed   with   deliciousness   and   it   has   the   same,   like,   chocolate   chip,   salted   caramel,   vanilla,   chocolate,   peanut   butter,   coconut   flavor.   It's   absolutely   delicious,   so   I'm   excited   to   share   it   with   you.   (bell dinging)   Hey,   guys.   Welcome   back   to   my   channel.   Today   we're   gonna   be   making   or   recreating   this   Ben   and   Jerry's   The   Tonight   Dough   ice   cream.   This   recipe   I   just   kind   of   mixed   together   last   night,   and   it   was   just   kind   of   a   mess   of   a   bunch   of   different   things.   And   it   turned   out   really   good,   so   I   thought,   "We   gotta   make   this   on   YouTube."   And   I   think   you're   gonna   love   it   too.   If   you've   watched   my   channel   before,   you   know   that   I   love   Greg   Doucett   protein   ice   cream   creation.   And   I   love   to   play   around   with   different   recipes   using   the   xanthan   gum   to   get   that   explosive   feel   of   a   nice,   delicious,   creamy   ice   cream.   This   recipe   is   really   fun.   It   takes   one   minute   to   mix   together,   so   let's   get   into   this.   But   before   we   do   that,   please   give   me   a   thumbs   up,   hit   that   subscribe   button,   check   out   my   e-book,   check   out   my   app   if   you   want.   Let's   do   this.   Today   we're   just   gonna   mix   it   together   as   quick   as   possible,   so   we're   just   gonna   get   it   right   into   the   blender   straightaway.   That's   what   I   do   most   of   the   time   when   I   do   it   by   myself,   so   why   do   we   have   to   be   fancy   on   YouTube   when   we   can   really   just   do   what's   real?   Do   what   I   actually   would   do.   Or   would   you   guys   rather   that   I   do   it   the   right   way?   We're   gonna   do   it   this   way.   Today   we're   gonna   start   off   with   some   ice.   I   don't   usually   weigh   my   ice,   but   for   the   sake   of   this   video,   let's   do   it   anyway.   (ice cubes rattling)   Nice.   (container clanking)   Now   we   got   ice   everywhere.   (ice cubes rattling)   I   just   cleaned   the   table.   Is   this   disgusting?   I   don't   think   it   is.   We'll   do   it.   (ice cubes rattling)   That   should   be   good.   700   grams.   The   Tonight   Dough,   there   is   a   bunch   of   things.   There's   caramel   chocolate   ice   cream   with   chocolate   cookie   swirl,   gobs   of   chocolate   chip   cookie   dough,   and   peanut   butter   dough.   A   bunch   of   things.   So   what   we're   gonna   do   is   we're   gonna   use   three   different   protein   powders.   You   can   use   whatever   protein   powders   that   you   just   have   available   to   you.   This   is   supposed   to   be   easy.   We're   just   gonna   mix   and   match   with   what   we   have,   and   I   think   what   I   like   about   cooking   is   being   creative,   trying   different   things.   And   sometimes   it   doesn't   turn   out   that   well,   but   that's   when   we   learn,   right?   It's   just   like   life.   When   we   screw   up,   we   learn,   we   grow,   we   get   better,   and   then   the   next   time,   we   are   just   gonna   keep   growing.   And   my   point   on   that   entire   rant   is   that   we   are   going   to   use   three   different   protein   powders.   And   I   just   mix   and   match.   We're   gonna   use   a   vanilla,   and   chocolate   peanut   butter   blast,   and   a   coconut   flavor.   They   have   so   many   different   flavors   in   this,   I   thought   these   three   would   be   a   good   mix.   And   you   know   what?   It   turned   out   they   work.   But   you   use   whatever   protein   powders   that   you   have   available   to   you.   Just   have   fun   with   it.   And   in   total,   we   need   one   scoop,   so   that   means   I'm   gonna   use   a   third   of   each   of   these   scoops.   I'm   using   OneUp   Nutrition.   They're   delicious.   They're   awesome   to   make   these   recipes   with.   But   you   use   whatever   protein   powder   you   got.   Perfect.   We   only   got,   like,   three   ingredients   just   left   and   we're   good.   Like   I   said,   it's   so   easy.   Next   up,   we   got   our   sugar-free,   fat-free   jello,   and   usually   I   use   vanilla   because   I   love   it,   but   today   we're   mixing   it   up.   We're   gonna   use   white   chocolate.   I   think   seven   gram.   Whoa,   that   was   spot   on.   Nailed   it.   Now   we   need   half   a   teaspoon   of   vanilla   extract,   and   this   is   a   quarter   because   I   can't   find   my   half.   We're   gonna   add   some   sweetener,   and   I'm   gonna   use   Truvia   stevia   because   it's   delicious.   Like   I   always   say,   if   you're   using   something   different,   the   sweetness   level   may   be   different,   so   just   be   aware   of   that.   We're   gonna   start   with   two.   We   can   always   add   more.   Now,   we're   gonna   add   xanthan   gum,   which   is   the   key   ingredient   to   make   everything   explode,   I   guess.   I'm   always   really   careful   with   it.   I   know   a   lot   of   people   use   a   lot   more   than   I   do,   but   my   stomach   just   kinda   gets   upset   if   I   use   too   much.   So   for   this   recipe,   we're   gonna   just   use   three   gram.   Last   thing   before   we   add   a   little   bit   of   water   is   two   tablespoons   of   unsweetened   almond   milk.   Now,   to   start   off   with,   I'm   just   gonna   add   a   quarter   of   water,   and   then   I'm   gonna   start   blending   it.   Then   eventually   it'll   need   more   water.   We're   gonna   add   some   more   water,   blend   a   little   bit,   add   a   little   bit   of   water.   But   don't   add   too   much,   because   sometimes   I'll   do   that   and   then   it   turns   into...   It   gets   too   watery.   So   be   careful.   Are   you   excited?   I'm   excited.   Let's   go.   (ice cubes rattling)   So   as   you   can   see   now,   it   got   a   little   stuck,   so   we're   gonna   add   some   water.   Maybe   even   get   this   off   of   the   corners   a   little   bit   to   help   it   out.   (blender roaring)   I'm   just   gonna   mix   it   again   around.   (ice cubes rattling)   (blender roaring)   What   is   this?   But   now   you   may   be   wondering,   there's   no   caramel   or   chocolate   chip   stuff   in   here.   Well,   let   me   tell   you,   Build   Bar   has   these   130   calorie   protein   bars,   which   is   very   unheard   of.   They're   probably   the   lowest   calorie,   highest   protein   bars   out   there.   17   grams   of   protein   each.   So   we're   gonna   be   using   one   bar,   but   instead   of   just   using   one   'cause   in   this   ice   cream   there's   both,   like,   a   caramel   and   a   chocolatey   kind   of   thing.   So   we're   gonna   be   using   both,   so   we'll   use   half   of   each.   What   I   actually   did   is   I   put   them   in   the   freezer   just   for   30   to   40   to   50,   60   minutes.   I   don't   know   how   long   I've   had   it   in   there.   But   I   had   them   in   there   for   a   little   bit   just   to   cool   them   up   so   that   when   I   put   them   in   the   ice   cream,   they're,   like,   the   same   texture   and   it'll   just   fit   right   in   in   the   scoop   of   ice   cream   that   we're   about   to   have.   We   are   using   the   double   chocolate,   which   just   has   the   perfect,   like,   chocolate   flavor.   100%   real   chocolate.   And   then   we're   also   gonna   be   using   the   salted   caramel,   just   because   that's   so   delicious   in   ice   cream.   Chop   it   up,   put   it   in   the   ice   cream,   and   enjoy.   I   love   Build   Bar   so   much   that   I   partnered   up   with   them.   And   if   you   guys   want   a   discount,   you   can   use   my   code,   PRUNELLA10,   to   get   10%   off.   (upbeat music) ...   is   fluid   again   because   I   did   the   same   as   last   time   where   I   took   a   thumbnail   and   a   little   TikTok   video   with   this   ice   cream   and   it's   kinda   melting.   I'm   sorry   guys.   (instrumental music plays)   I'm   sorry.   The   difference   in   sugar,   the   difference   in   protein,   the   difference   in   volume   is   insane.   So   I'm   not   saying   that   you   shouldn't   have   your   Ben   &   Jerry's   ice   cream   whenever   that's   what   you   feel   like,   I   just   want   you   to   know   that   you   have   the   option   to   recreate   whatever   it   is   that   you   love   in,   and   turn   it   into   something   that   will   help   you   match   your   goals,   stay   more   full,   get   your   protein   intake.   Thank   you   again,   Greg,   for   coming   up   with   protein   ice   cream   so   that   I   can   play   around   with   these,   these   different   recipes   'cause   I   find   that   so   fun   and   I   hope   that   you're   gonna   love   this   as   much   as   I   do,   'cause   it's   really   delicious.   Sorry,   but   I've   also   tasted   it   for   my   TikTok,   but   we're   gonna   do   a,   a   second   taste   test   'cause   I'm   gonna   eat   this   whole   thing   anyway.   So   might   as   well   (instrumental music plays)   eat   some   more.   The   Built   Bar   in   there   is   so   good.   I've   seen   people   before   do   brownies,   which   I've   done   before   too,   like,   put   brownies   in   there,   but   there's   like   a   caramel   thing   which   you   get   in   regular   ice   cream   when   you   use   these   bars   in   here.   It's   really   freaking   good   and   it's   still   only   300   calories.   How   is   that   possible?   I   wish   I'd   known   about   these   recipes   my   entire   life   and   that's   why   I   feel   so   happy   that   I   can   play   around   now   and   share   it   with   you   guys.   There's   like,   what,   five   ingredients   is   in   here?   Easy,   simple   takes   no   time.   (clicks tongue)   Delicious,   filling,   goodies.   I   hope   you   liked   this   video.   I   hope   you   wanna   make   this   recipe   and   I   hope   (claps)   that   you   have   a   beautiful   day   and   I   also   hope   that   you   wanna   help   me   out.   Comment   below   what   you   want   me   to   make   next   and   give   me   a   thumbs   up   if   you   did.   Hit   that   subscribe   button   if   you're   new.   Check   out   my   app   and   my   e-books   if   you   want.   I   just,   am   so   grateful   that   you're   here.   I   feel   like   there's   new   people   coming   and   joining   the   family,   hanging   out   with   us   here   and   I   just   find   it   so   fun   and   I   am   grateful   for   you   all.   Thank   you   again   for   watching.   I   hope   you   have   a   beautiful   day.   Bye.   (blows kiss)   (instrumental music plays)
+
+
+
+
+---
+
+
+### Whisper Local
+
+
+
+This Ben and Jerry ice cream has 12 heavy calories and not that much protein and a lot of sugar. But this protein ice cream has only 300 calories. It's packed with deliciousness and it has the same like chocolate chip, salted caramel vanilla chocolate, peanut butter, coconut flavor. It's absolutely delicious so I'm excited to share it with you. Hey guys, welcome back to my channel. Today we're gonna be making a recreating this Ben and Jerry's the tonight dough ice cream. This recipe I just kind of mixed together last night and it was just kind of a mess of a bunch of different things and it turned out really good. So I thought we got to make this on YouTube and I think you're gonna love it too. If you've watched my channel before, you know that I love break-to-set protein ice cream creation and I love to play around with different recipes using the sun you can go to get that explosive feel of a nice delicious creamy ice cream. This recipe is really fun. It takes one minute to mix together so let's get into it. But before we do that, please hit the thumbs up, hit that subscribe button, check out my e-books, check out my app. If you want, let's do this. Today we're just gonna mix it together as quick as possible. We're just gonna get it right into the blender straight away. That's what I do most of the time when I do it by myself. So why do we have to be fancy on YouTube when we can really just do what's real? Do what I actually would do. Or would you guys rather than I do the right way? We're gonna do this one. Today we're gonna start off with some ice. I don't usually weigh my ice, but for the sake of this video, let's do it anyway. Nice. Now we got ice everywhere. I just steamed the table, is this disgusting? I don't think this will do it. That should be good. 700 grams. The tonight though, there is a bunch of things. There's caramel chocolate ice cream with chocolate cookie swirls of chocolate chip cookie dough and peanut butter dough. A bunch of things. So what we're gonna do is we're gonna use three different protein powders. You can use whatever protein powders that you just have available to you. This is supposed to be easy. We're just gonna mix a match with what we have. And I think what I like about cooking is being creative, trying different things. And sometimes it doesn't turn out that well, but that's when we learn, right? It's just like life. When we screw up, we learn, we grow, we get better. And then the next time we are just gonna keep growing. And my point on that entire rant is that we are going to use three different protein powders. And I just mix a match. We're gonna use vanilla and chocolate peanut butter blast and a coconut flavor. They have so many different flavors in this. I thought these three would be a good mix. And you know what? It turned out my work. But you use whatever protein powders that you have available to you. Just have fun with it. And in total, we need one scoop. So that means I'm gonna use a third of each of these scoops. I'm using one of nutrition. They're delicious. They're awesome to make these recipes with. But you use whatever protein powder you've got. Perfect. I think I got like three ingredients as left. And we're good. So I got seven. It's so easy. Next up, we got our sugar-free, fast-free jello. And usually I use vanilla because I love it. But today, we're mixing it up. We're gonna use white chocolate. I think seven gram. Whoa, that was spot on. Nailed it. No, we need half a teaspoon of vanilla extract. And this is a quarter because I can't find my half. We're gonna add some sweet to that. And I'm gonna use Truvia, CVL because it's delicious. Like I always say, if you're using something different, the sweetness that will maybe different. So just be aware of that. We're gonna start with two. We can only add more. Now we're gonna add a spline fun gum, which is the key ingredients. It's made everything explode, I guess. I've always really careful with it. I know a lot of people use a lot more than I do, but my stomach just kinda gets upset. They use too much. So for this recipe, we're gonna just use three grams. Last thing, before we add a little bit of water, is two tablespoons of unsweetened almond milk. Now to start off with, I'm just gonna add a quarter of water, and then I'm gonna start blending it. And then eventually, it'll need more water. We're gonna add some more water, blend a little bit. Add a little bit of water, but don't add too much because sometimes I do that, and then it turns into, it gets too watery, so be careful. Are you excited? I'm excited. Let's go. So as you can see, now we've got a little stock, so we're gonna add some water. Maybe even get this off of the corner until all that's gonna help it out. I'm just gonna mix it again around. What is it? But now you may be wondering, there's no caramel or chocolate chip stuff in here. Well, let me tell you, Bill Barr has these 130 calorie protein bars, which is very unheard of. They're probably the lowest calorie, highest protein bars out there. 17 grams of proteins each. So we're gonna be using one bar, but instead of just using one, it's in this ice cream, there's both like caramel and a chocolatey kind of thing, so we're gonna be using both. So we'll use half of each. What I actually did is I put them in the freezer just for 30 to 40 to 50, 60 minutes. I don't know how long I've had it in there, but I have them in there for a little bit, just hold them up so that when I put them in the ice cream, they're like the same texture. It'll just fit right in in the scoop of ice cream that we're about to have. We're using the double chocolate, which just has the perfect, like, chocolate flavor. 100% real chocolate, and then we're also gonna be using the salted caramel, just because that's so delicious in ice cream. Chop that up, put it in the ice cream, and enjoy it. I love Bill Barr so much that I've put it up with him, and if you guys want a discount, you can use my clothes for no less than to get 10% off. [♪ OUTRO MUSIC PLAYING [♪ I totally just flew it again, because I did the same slush I'm where I took a thumbnail and a little TikTok video with this ice cream and it's kind of melting. I'm sorry guys, I'm sorry. The difference in sugar, the difference in protein, the difference in volume is insane. So I'm not saying that you shouldn't have your Ben and Jerry's ice cream whenever that's what you feel like. I just want you to know that you have the option to recreate whatever it is that you love and turn it into something that will help you match your goals, stay more full, get your protein intake. Thank you again, Greg, for coming up with protein ice cream so that I can play around with these different recipes because I find that so fun and I hope that you're going to love this as much as I do because it's really delicious already, but I've also tasted it for my TikTok. But we're going to do a second taste test because I'm going to eat this whole thing anyway. So might as well eat some more. The belt bar in there is so good. I've seen people before do brownies, which I've done before to like put brownies in there, but there's like a caramel thing which you get in regular ice cream when you use these bars in here. It's really freaking good. And you're still on these 300 calories. How is it possible? I wish I had known about these recipes my entire life and that's why I feel so happy that I can play around now and share with you guys. There's like what, five ingredients in here. Easy, simple, takes no time, delicious, filling goodies. I hope you like this video. I hope you want to make this recipe and I hope that you have a beautiful day and I also hope that you want to help me out. Comment below what you want me to make next and give me a thumbs up if you did. Hit that subscribe button if you're new. Check out my app and my e-books if you want. I just am so grateful that you're here. I feel like there's new people coming and joining the family hanging out with us here and I just find it so fun and I am grateful for you all. Thank you again for watching. I hope you have a beautiful day. Bye. Bye.
+
+
+---
+
+

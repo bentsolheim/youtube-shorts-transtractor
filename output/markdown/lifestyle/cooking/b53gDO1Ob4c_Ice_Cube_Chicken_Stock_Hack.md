@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["chicken stock", "homemade broth", "ice cube tray", "freezer organization", "food waste reduction", "whole chicken utilization", "cooking hacks", "kitchen tips", "meal preparation", "stock cubes"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Ice Cube Chicken Stock Hack

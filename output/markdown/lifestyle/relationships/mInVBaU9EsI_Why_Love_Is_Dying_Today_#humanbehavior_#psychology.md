@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["human behavior", "psychology", "love", "trust", "relationships", "vulnerability", "modern society", "emotional connection", "romance", "personal growth"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Why Love Is Dying Today #humanbehavior #psychology #love #trust

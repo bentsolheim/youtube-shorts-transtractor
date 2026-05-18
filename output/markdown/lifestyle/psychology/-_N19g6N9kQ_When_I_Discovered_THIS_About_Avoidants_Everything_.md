@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "psychology"
 tags: ["avoidant attachment", "psychology", "relationships", "self-awareness", "personal growth", "coaching", "mental health", "interpersonal dynamics", "attachment theory", "self-improvement"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # When I Discovered THIS About Avoidants Everything Changed

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "dating", "self-worth", "self-respect", "settling", "priorities", "rejection", "lifestyle", "personal growth", "interpersonal dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # She wanted to "settle" for me. I said NO. 🚫💍 #shorts

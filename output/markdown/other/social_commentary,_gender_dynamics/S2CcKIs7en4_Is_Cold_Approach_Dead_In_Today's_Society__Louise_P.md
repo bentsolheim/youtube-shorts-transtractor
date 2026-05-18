@@ -10,7 +10,7 @@ category: "other"
 subcategory: "social commentary, gender dynamics"
 tags: ["dating", "social commentary", "gender dynamics", "societal norms", "free speech", "cultural shifts"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Is Cold Approach Dead In Today's Society? | Louise Perry & Mary Harrington

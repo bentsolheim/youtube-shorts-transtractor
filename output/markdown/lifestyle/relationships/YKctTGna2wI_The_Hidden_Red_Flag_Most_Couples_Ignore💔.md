@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "red flags", "relationship advice", "communication", "mutual support", "healthy partnerships", "relationship dynamics", "interpersonal skills", "emotional intelligence", "self-awareness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:09:33"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The Hidden Red Flag Most Couples Ignore💔

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "intimacy", "passion", "communication", "date night", "bedroom rules", "self-care", "planning", "discussion", "couple\u0027s dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # The 5 Rules of Passion In Relationships #intimacy

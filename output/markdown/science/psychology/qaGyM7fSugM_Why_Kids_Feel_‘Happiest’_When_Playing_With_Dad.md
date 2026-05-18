@@ -10,7 +10,7 @@ category: "science"
 subcategory: "psychology"
 tags: ["parenting", "child psychology", "parent-child bonding", "gender roles", "play and development", "oxytocin", "fathers", "mothers", "child-rearing", "family dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Why Kids Feel ‘Happiest’ When Playing With Dad

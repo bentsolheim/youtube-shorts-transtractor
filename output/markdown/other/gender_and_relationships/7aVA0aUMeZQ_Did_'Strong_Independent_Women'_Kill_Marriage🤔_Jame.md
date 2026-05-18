@@ -10,7 +10,7 @@ category: "other"
 subcategory: "gender and relationships"
 tags: ["gender", "relationships", "marriage", "women\u0027s empowerment", "societal trends", "gender roles", "independence", "feminism", "traditional values", "social commentary"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Did 'Strong Independent Women' Kill Marriage?🤔| James Sexton

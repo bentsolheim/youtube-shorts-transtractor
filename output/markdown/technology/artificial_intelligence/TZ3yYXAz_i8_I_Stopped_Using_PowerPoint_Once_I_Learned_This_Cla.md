@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "artificial intelligence"
 tags: ["ai", "presentations", "powerpoint", "claude", "visual design", "code", "language-models", "tutorials", "workflow", "productivity"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # I Stopped Using PowerPoint Once I Learned This Claude Method

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "men\u0027s emotional needs", "romantic phrases", "communication in relationships", "gender dynamics", "life coach", "relationship tips", "self-improvement", "personal development", "love and romance"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # 10 POWERFUL Phrases Every Man NEEDS to Hear from a Woman

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "partner selection", "romantic choices", "familiarity and suffering", "psychology of love", "self-sabotage in relationships", "unhealthy relationship patterns", "personal growth", "healthy love", "relationship advice"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Why We Keep Choosing The Wrong Partner ⛔️

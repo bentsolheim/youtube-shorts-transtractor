@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "emotional intimacy", "non-verbal communication", "love languages", "Tony Robbins", "dating advice", "romance", "self-improvement", "lifestyle", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:09:53"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # How To Make Her "Feel" You (Without Words) @TonyRobbinsLive 

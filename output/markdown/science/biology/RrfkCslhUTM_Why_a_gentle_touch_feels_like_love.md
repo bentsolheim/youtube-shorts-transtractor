@@ -10,7 +10,7 @@ category: "science"
 subcategory: "biology"
 tags: ["neuroscience", "biology", "touch", "maternal instinct", "parent-child", "evolution", "sensory perception", "physical touch", "stress reduction", "preterm infants"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:11:57"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Why a gentle touch feels like love

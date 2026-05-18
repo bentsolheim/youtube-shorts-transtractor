@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "film"
 tags: ["relationship advice", "about time", "bill nighy", "movie quote", "marriage", "kindness", "aging", "storytelling", "film analysis", "entertainment"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The best relationship advice ever said out loud on screen. Bill Nighy in About Time (2013)

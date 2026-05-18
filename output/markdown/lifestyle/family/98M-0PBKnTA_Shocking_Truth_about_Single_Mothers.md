@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "family"
 tags: ["single mother", "parenting", "family structure", "social support", "societal norms", "lifestyle", "family dynamics", "motherhood"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Shocking Truth about Single Mothers

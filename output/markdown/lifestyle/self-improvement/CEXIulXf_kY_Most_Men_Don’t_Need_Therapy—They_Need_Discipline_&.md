@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "self-improvement"
 tags: ["men\u0027s mental health", "masculinity", "self-improvement", "discipline", "purpose", "therapy alternatives", "motivation for young men", "Kingpin\u0027s Mindset"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Most Men Don’t Need Therapy—They Need Discipline & Purpose | Motivation for Young Men #Shorts

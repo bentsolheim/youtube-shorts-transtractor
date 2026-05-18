@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "cooking"
 tags: ["mini pizzas", "burger buns", "caramelized onions", "gruyere cheese", "burger design", "french-style burgers", "dry-aged rib eye", "simple seasoning", "cornichons", "creative cooking"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Mini Pizzas as burger buns with caramelised onions and Gruyère is an absolute delight #pizza #burger

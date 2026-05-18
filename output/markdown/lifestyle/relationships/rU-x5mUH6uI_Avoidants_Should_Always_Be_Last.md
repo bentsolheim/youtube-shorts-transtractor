@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "avoidant attachment", "dating advice", "relationship dynamics", "personal growth", "emotional intelligence", "psychology", "self-improvement", "interpersonal skills", "social interaction"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Avoidants Should Always Be Last

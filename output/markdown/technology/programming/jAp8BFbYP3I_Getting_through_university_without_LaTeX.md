@@ -10,7 +10,7 @@ category: "technology"
 subcategory: "programming"
 tags: ["Typst", "LaTeX", "academic writing", "university", "productivity", "programming tools", "technical writing", "document preparation", "typesetting"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Getting through university without LaTeX

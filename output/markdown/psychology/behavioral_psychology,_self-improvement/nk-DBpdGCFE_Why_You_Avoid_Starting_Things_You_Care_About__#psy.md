@@ -10,7 +10,7 @@ category: "psychology"
 subcategory: "behavioral psychology, self-improvement"
 tags: ["psychology", "motivation", "procrastination", "fear of failure", "self-improvement", "personal growth", "mental blocks", "avoidance", "behavioral psychology", "emotional regulation"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Why You Avoid Starting Things You Care About  #psychology

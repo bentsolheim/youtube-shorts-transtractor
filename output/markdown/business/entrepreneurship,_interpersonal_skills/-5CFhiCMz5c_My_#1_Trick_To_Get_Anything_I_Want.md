@@ -10,7 +10,7 @@ category: "business"
 subcategory: "entrepreneurship, interpersonal skills"
 tags: ["negotiation", "communication", "persuasion", "interpersonal skills", "influence", "business strategy", "sales techniques", "conversational tactics", "questioning techniques", "Chris Voss"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:19"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # My #1 Trick To Get Anything I Want

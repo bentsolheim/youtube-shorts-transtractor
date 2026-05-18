@@ -10,7 +10,7 @@ category: "education"
 subcategory: "psychology"
 tags: ["anxiety", "psychology", "mental health", "decision-making", "aimlessness", "purpose", "Jordan Peterson", "self-help", "personal development", "Aimlessness #shorts"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # Jordan Peterson Explains Anxiety in 30 Seconds | Aimlessness #shorts

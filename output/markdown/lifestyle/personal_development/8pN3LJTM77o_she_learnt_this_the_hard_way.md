@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["women", "happiness", "feminism", "traditional values", "motherhood", "personal growth", "gender equality", "success", "biological differences", "lifestyle"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:09:57"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # she learnt this the hard way

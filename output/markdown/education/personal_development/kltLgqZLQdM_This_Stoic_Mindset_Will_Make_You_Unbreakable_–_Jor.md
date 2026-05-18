@@ -10,7 +10,7 @@ category: "education"
 subcategory: "personal development"
 tags: ["stoicism", "jordan peterson", "personal development", "resilience", "mindset", "ethics", "adversity", "self-improvement", "philosophy", "mental toughness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # This Stoic Mindset Will Make You Unbreakable – Jordan Peterson

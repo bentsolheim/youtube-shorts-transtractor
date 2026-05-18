@@ -10,7 +10,7 @@ category: "personal development"
 subcategory: "psychology, social skills"
 tags: ["personal development", "risk-taking", "social skills", "peer influence", "confidence", "empathy", "popularity", "success", "young men", "character building"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # What Risk Builds Men? | Scott Galloway

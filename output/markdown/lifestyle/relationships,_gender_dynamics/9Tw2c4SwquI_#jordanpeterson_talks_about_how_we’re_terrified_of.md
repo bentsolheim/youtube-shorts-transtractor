@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships, gender dynamics"
 tags: ["jordan peterson", "gender dynamics", "relationships", "male psychology", "fear of rejection", "idealized feminine forms", "chivalry", "sleeping beauty", "male-female interactions", "gender studies"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # #jordanpeterson talks about how we’re terrified of women and all of our sacrifices we make

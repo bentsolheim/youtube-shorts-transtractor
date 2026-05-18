@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal growth"
 tags: ["Kintsugi", "personal growth", "self-acceptance", "scars", "imperfections", "Japanese philosophy", "healing", "survival", "strength", "character"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:19"
 ---
 
 # Each scar carries a story of survival, strength, and healing. | He Said, She Said

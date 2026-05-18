@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "mental health"
 tags: ["social media", "mental health", "comparison", "self-esteem", "personal growth", "mindfulness", "happiness", "lifestyle", "wellness", "personal development"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # ✨ Stop Comparing Your Life to Their Highlight Reel ✨

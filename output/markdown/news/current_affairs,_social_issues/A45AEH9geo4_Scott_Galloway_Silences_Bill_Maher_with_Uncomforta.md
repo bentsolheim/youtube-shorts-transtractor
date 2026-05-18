@@ -10,7 +10,7 @@ category: "news"
 subcategory: "current affairs, social issues"
 tags: ["young men", "mental health", "technology addiction", "social isolation", "relationships", "self-medication", "big tech", "conspiracy theories", "political tensions", "societal trends", "current affairs"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Scott Galloway Silences Bill Maher with Uncomfortable Facts of Men in Crisis

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["marriage", "relationships", "gender roles", "expectations", "self-care", "double standards", "love", "commitment", "priorities", "communication"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Women expect unconditional love without giving it #love #marriage #men #relationship #divorce

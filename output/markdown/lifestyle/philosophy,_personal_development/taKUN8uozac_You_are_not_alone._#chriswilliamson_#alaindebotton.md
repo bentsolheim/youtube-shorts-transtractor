@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "philosophy, personal development"
 tags: ["philosophy", "personal development", "mindset", "motivation", "Stoicism", "Seneca", "Schopenhauer", "life challenges", "human experience", "not alone"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:16"
 ---
 
 # You are not alone. #chriswilliamson #alaindebotton #inspire #motivation #mindset #god

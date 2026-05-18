@@ -10,7 +10,7 @@ category: "entertainment"
 subcategory: "political commentary"
 tags: ["masculinity", "military", "war", "civilian life", "societal expectations", "empathy", "understanding", "personal struggles", "political commentary"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # “War Sucks… But That Sucks Worse.” - Nick Freitas

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["personal development", "self-improvement", "addiction recovery", "authenticity", "resilience", "rock bottom", "life lessons", "motivation", "inspirational", "mental health"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # Rock Bottom: Your Strongest Foundation for Life! #shorts

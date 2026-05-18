@@ -10,7 +10,7 @@ category: "education"
 subcategory: "philosophy, psychology"
 tags: ["love", "relationships", "communication", "mindreading", "philosophy of love", "psychology of relationships", "interpersonal dynamics", "personal growth", "the school of life"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # A Mistaken Idea of Love

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationship advice", "marriage counseling", "divorce prevention", "behavioral changes", "emotional independence", "unpredictability", "counter-intuitive strategies", "saving a relationship", "emotional detachment", "spousal disinterest"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # How to Win Back Your Wife When Everything Is Falling Apart

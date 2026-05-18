@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "personal development"
 tags: ["personal development", "self-improvement", "growth mindset", "resilience", "overcoming obstacles", "limits", "constraints", "success strategies", "motivation", "mental toughness"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:29"
+processed_at: "2026-01-29T19:59:17"
 ---
 
 # Why Limits Make You Stronger

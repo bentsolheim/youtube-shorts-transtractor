@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["gender relations", "relationship advice", "intelligence", "stereotypes", "controversial claims", "dating", "romance", "human behavior"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:12:17"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # The One Thing Women Really Want in a Man ❤️

@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "relationships"
 tags: ["relationships", "human behavior", "psychology", "attraction", "boundaries", "self-control", "discipline", "masculine energy", "dating advice", "gender dynamics"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # The Secret Women Never Say #relationships #humanbehavior #psychology #attraction

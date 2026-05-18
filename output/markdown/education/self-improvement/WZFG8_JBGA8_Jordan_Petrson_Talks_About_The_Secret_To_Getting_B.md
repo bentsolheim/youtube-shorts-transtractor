@@ -10,7 +10,7 @@ category: "education"
 subcategory: "self-improvement"
 tags: ["self-improvement", "personal growth", "Jordan Peterson", "motivation", "self-comparison", "humility", "personal responsibility", "meaning of life", "transcendence", "education"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T10:50:30"
+processed_at: "2026-01-29T19:59:20"
 ---
 
 # Jordan Petrson Talks About The Secret To Getting Better Every Day

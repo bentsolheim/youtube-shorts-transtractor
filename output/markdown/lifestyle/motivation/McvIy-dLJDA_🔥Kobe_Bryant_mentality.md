@@ -10,7 +10,7 @@ category: "lifestyle"
 subcategory: "motivation"
 tags: ["Kobe Bryant", "Mamba mentality", "Achilles injury", "Motivation", "Perseverance", "Resilience", "Mindset", "Overcoming obstacles", "Inspirational", "Sports psychology"]
 transcript_sources: ["elevenlabs_api", "whisper_local"]
-processed_at: "2026-01-16T21:10:52"
+processed_at: "2026-01-29T19:59:18"
 ---
 
 # 🔥Kobe Bryant mentality
